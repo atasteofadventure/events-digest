@@ -1,58 +1,32 @@
 {
-  "generated": "2026-11-24T22:31:39",
-  "verdictsApplied": 7,
+  "generated": "2026-12-01T22:28:15",
+  "verdictsApplied": 3,
   "merges": [
     {
-      "day": "2026-11-24",
-      "kept": "Humanist Modernity: Maciej and Stanisława Nowicki",
-      "keptVia": [
-        "AIANY"
-      ],
-      "dup": "Dark Matter U: Justice, Pedagogy, Design",
-      "dupVia": [
-        "AIANY"
-      ],
-      "reason": "same-url",
-      "score": 1
-    },
-    {
-      "day": "2026-11-24",
-      "kept": "Humanist Modernity: Maciej and Stanisława Nowicki",
-      "keptVia": [
-        "AIANY"
-      ],
-      "dup": "Why Design?",
-      "dupVia": [
-        "AIANY"
-      ],
-      "reason": "same-url",
-      "score": 1
-    },
-    {
-      "day": "2026-11-24",
-      "kept": "AIANY Architecture Boat Tour",
-      "keptVia": [
-        "AIANY"
-      ],
-      "dup": "Climate Change, Architecture, and the Future of NYC Tour",
-      "dupVia": [
-        "AIANY"
-      ],
-      "reason": "same-url",
-      "score": 1
-    },
-    {
-      "day": "2026-12-05",
-      "kept": "12th Annual Fort Greene Holiday Tree Lighting",
+      "day": "2026-12-12",
+      "kept": "Leaf No Trace (Community Leaf Raking)",
       "keptVia": [
         "Fort Greene Park Conservancy"
       ],
-      "dup": "Fort Greene Tree Lighting",
+      "dup": "Volunteer Day: Leaf No Trace",
       "dupVia": [
         "feed: Fort Greene Park Conservancy"
       ],
       "reason": "jaccard",
-      "score": 0.67
+      "score": 0.6
+    },
+    {
+      "day": "2026-12-20",
+      "kept": "An Evening of Remembrance: Pet Memorial Service",
+      "keptVia": [
+        "feed: Green-Wood Cemetery"
+      ],
+      "dup": "An Evening of Remembrance: Community Memorial Service",
+      "dupVia": [
+        "feed: Green-Wood Cemetery"
+      ],
+      "reason": "dice",
+      "score": 0.83
     }
   ]
 }

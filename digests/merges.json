@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-01T22:28:15",
-  "verdictsApplied": 3,
+  "generated": "2026-12-08T22:27:06",
+  "verdictsApplied": 0,
   "merges": [
     {
       "day": "2026-12-12",
-      "kept": "Leaf No Trace (Community Leaf Raking)",
+      "kept": "Leaf No Trace: Park Volunteer Leaf Raking",
       "keptVia": [
         "Fort Greene Park Conservancy"
       ],
@@ -12,21 +12,8 @@
       "dupVia": [
         "feed: Fort Greene Park Conservancy"
       ],
-      "reason": "jaccard",
-      "score": 0.6
-    },
-    {
-      "day": "2026-12-20",
-      "kept": "An Evening of Remembrance: Pet Memorial Service",
-      "keptVia": [
-        "feed: Green-Wood Cemetery"
-      ],
-      "dup": "An Evening of Remembrance: Community Memorial Service",
-      "dupVia": [
-        "feed: Green-Wood Cemetery"
-      ],
-      "reason": "dice",
-      "score": 0.83
+      "reason": "containment",
+      "score": 0.8
     }
   ]
 }

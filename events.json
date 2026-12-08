@@ -1,1098 +1,218 @@
 [
   {
-    "id": "cv-2026-deep-tech-founders-summit",
-    "name": "2026 Deep Tech Founders & Investors Summit",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "TBD",
-    "venue": "Newlab",
-    "neighborhood": "Brooklyn",
-    "price": "",
-    "url": "https://luma.com/rfrr11la?utm_source=cv-events&utm_medium=cerebralvalley",
-    "category": "tech_ai",
-    "source": "Volumes / Doozy Robotics",
-    "via": [
-      "Cerebral Valley"
-    ],
-    "why": "Summit for founders and investors in robotics, world models, and AI infrastructure at Newlab, with a fireside on safe physical AGI."
-  },
-  {
-    "id": "cv-2026-health-frontier-nyc-hackathon",
-    "name": "Health Frontier NYC Hackathon",
-    "dateISO": "2026-12-04T00:00:00",
-    "time": "All day",
-    "venue": "TBD (New York, NY)",
-    "neighborhood": "New York",
-    "price": "",
-    "url": "https://luma.com/6bwgvqrc?utm_source=cv-events&utm_medium=cerebralvalley",
-    "category": "tech_ai",
-    "source": "Healthcare AI Guy Media / General Catalyst",
-    "via": [
-      "Cerebral Valley"
-    ],
-    "why": "1.5-day AI × health × bio hackathon for ~100 builders, with partners including Hippocratic AI, Cognition, Modal and ElevenLabs; runs Dec 4–5."
-  },
-  {
-    "id": "cv-2026-agentic-finance-hack",
-    "name": "Agentic Finance Hack",
-    "dateISO": "2026-12-05T00:00:00",
-    "time": "All day",
-    "venue": "tokens& (New York, NY)",
-    "neighborhood": "New York",
-    "price": "",
-    "url": "https://luma.com/financehack?utm_source=cv-events&utm_medium=cerebralvalley",
-    "category": "tech_ai",
-    "source": "tokens&",
-    "via": [
-      "Cerebral Valley"
-    ],
-    "why": "One-day hackathon for finance agents across markets and trading, agentic payments, compliance, and finance ops; teams of 2–4."
-  },
-  {
-    "id": "mas-tour-morningside-heights-dec5",
-    "name": "MAS Walking Tour: Morningside Heights",
-    "dateISO": "2026-12-05T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Morningside Heights (meeting point TBD)",
-    "neighborhood": "Morningside Heights",
-    "price": "",
-    "url": "https://www.mas.org/events/morningside-heights-3/",
-    "category": "tours_experiences",
-    "source": "Municipal Art Society",
-    "via": [
-      "Municipal Art Society"
-    ],
-    "why": "MAS docent-led walking tour of Morningside Heights, exploring the neighborhood's architecture, institutions, and urban history."
-  },
-  {
-    "id": "mas-tour-churches-stuyvesant-heights-dec5",
-    "name": "MAS Walking Tour: A Mighty Fortress — Churches of Stuyvesant Heights",
-    "dateISO": "2026-12-05T14:00:00",
-    "time": "2:00 PM",
-    "venue": "Stuyvesant Heights (meeting point TBD)",
-    "neighborhood": "Stuyvesant Heights / Bed-Stuy",
-    "price": "",
-    "url": "https://www.mas.org/events/chruches-stuyvesant-heights/",
-    "category": "tours_experiences",
-    "source": "Municipal Art Society",
-    "via": [
-      "Municipal Art Society"
-    ],
-    "why": "MAS walking tour of the remarkable concentration of historic churches in Stuyvesant Heights, Brooklyn."
-  },
-  {
-    "id": "mas-tour-fifth-to-first-dec6",
-    "name": "MAS Walking Tour: Fifth to First in the East 60s",
-    "dateISO": "2026-12-06T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Upper East Side (meeting point TBD)",
-    "neighborhood": "Upper East Side",
-    "price": "",
-    "url": "https://www.mas.org/events/fifth-to-first/",
-    "category": "tours_experiences",
-    "source": "Municipal Art Society",
-    "via": [
-      "Municipal Art Society"
-    ],
-    "why": "MAS docent-led tour from Fifth Avenue to First Avenue along the East 60s, examining architecture and neighborhood character."
-  },
-  {
-    "id": "mas-tour-grand-central",
-    "name": "MAS Tour: Grand Central Terminal",
-    "dateISO": "2026-12-04T00:00:00",
-    "time": "TBD",
-    "venue": "Grand Central Terminal",
-    "neighborhood": "Midtown East",
-    "price": "",
-    "url": "https://www.mas.org/tours/",
-    "category": "tours_experiences",
-    "source": "Municipal Art Society",
-    "via": [
-      "Municipal Art Society"
-    ],
-    "why": "MAS in-person guided tour of Grand Central Terminal; multiple dates available through the holidays."
-  },
-  {
-    "id": "nypl-jazz-tribute-michal-urbaniak-dec1",
-    "name": "This Polish Fiddler's Got That Sound: A Jazz Tribute to Michał Urbaniak",
-    "dateISO": "2026-12-01T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Stephen A. Schwarzman Building (SNFL Midtown)",
-    "neighborhood": "Midtown",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "music_nightlife",
-    "source": "New York Public Library",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Live jazz tribute concert celebrating the music of Polish jazz violinist and fusion pioneer Michał Urbaniak."
-  },
-  {
-    "id": "nypl-black-freedom-music-revolution-dec3",
-    "name": "Conversations in Black Freedom Studies: Music Is the Revolution",
-    "dateISO": "2026-12-03T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Schomburg Center for Research in Black Culture",
-    "neighborhood": "Harlem",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "talks_lectures",
-    "source": "New York Public Library / Schomburg Center",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Public conversation exploring the intersection of music and Black freedom struggles, part of the Schomburg Center's ongoing lecture series."
-  },
-  {
-    "id": "nypl-arthur-szyk-talk-dec4",
-    "name": "Arthur Szyk: Art, Freedom & the Fight Against Tyranny",
-    "dateISO": "2026-12-04T14:00:00",
-    "time": "2:00 PM",
-    "venue": "Stephen A. Schwarzman Building",
-    "neighborhood": "Midtown",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "talks_lectures",
-    "source": "New York Public Library",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Talk examining the illuminated art and anti-fascist political satire of Polish-Jewish artist Arthur Szyk, who used his work to fight tyranny in the 1930s–40s."
-  },
-  {
-    "id": "nypl-shelf-life-new-music-dec7",
-    "name": "Shelf Life: New Music Compositions Made at and Inspired by the Library",
-    "dateISO": "2026-12-07T18:00:00",
+    "id": "cv-2026-12-08-ai-healthcare",
+    "name": "From Pilot to Patient: Deploying AI Agents in Healthcare",
+    "dateISO": "2026-12-08T18:00:00",
     "time": "6:00 PM",
-    "venue": "Library for the Performing Arts (Lincoln Center)",
-    "neighborhood": "Lincoln Center / Upper West Side",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "music_nightlife",
-    "source": "New York Public Library",
+    "venue": "New York, NY",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://luma.com/5v1cdywh",
+    "category": "tech_ai",
+    "source": "Cerebral Valley",
     "via": [
-      "New York Public Library"
+      "Cerebral Valley"
     ],
-    "why": "Live performance of new compositions created by musicians in residence at or inspired by the NYPL Library for the Performing Arts collections."
+    "why": "Clinicians, health-system leaders, and compliance experts discuss why healthcare AI agents stall at pilot: accountability, what buyers need to see, and how patient data stays protected."
   },
   {
-    "id": "nypl-meg-booker-noyes-school-rhythm-dec9",
-    "name": "Meg Booker on the Noyes School of Rhythm",
-    "dateISO": "2026-12-09T13:00:00",
-    "time": "1:00 PM",
-    "venue": "Library for the Performing Arts (Lincoln Center)",
-    "neighborhood": "Lincoln Center / Upper West Side",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "talks_lectures",
-    "source": "New York Public Library",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Lecture by Meg Booker on the Noyes School of Rhythm, exploring the history and legacy of this American movement and dance education tradition."
-  },
-  {
-    "id": "nypl-virginia-woolf-lost-stories-dec11",
-    "name": "Virginia Woolf's Lost Stories: The Life of Violet",
-    "dateISO": "2026-12-11T14:00:00",
-    "time": "2:00 PM",
-    "venue": "Stephen A. Schwarzman Building",
-    "neighborhood": "Midtown",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "talks_lectures",
-    "source": "New York Public Library",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Scholar presents the discovery and significance of previously unpublished Virginia Woolf stories, examining what they reveal about her development as a writer."
-  },
-  {
-    "id": "nypl-film-club-suburbia-dec14",
-    "name": "Library for the Performing Arts Film Club: Suburbia",
-    "dateISO": "2026-12-14T18:00:00",
+    "id": "cv-2026-12-10-daytona-ai-builders",
+    "name": "Daytona AI Builders, with MongoDB and Nimble",
+    "dateISO": "2026-12-10T18:00:00",
     "time": "6:00 PM",
-    "venue": "Library for the Performing Arts (Lincoln Center)",
-    "neighborhood": "Lincoln Center / Upper West Side",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "film_screenings",
-    "source": "New York Public Library",
+    "venue": "New York, NY",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://luma.com/ai-builders-nyc-dec",
+    "category": "tech_ai",
+    "source": "Daytona",
     "via": [
-      "New York Public Library"
+      "Cerebral Valley"
     ],
-    "why": "Screening of Richard Linklater's Suburbia (1996) for the LPAC Film Club, followed by discussion."
+    "why": "AI engineering evening with Daytona, MongoDB and Nimble covering forkable sandboxes for long-running agents, short talks, and drinks with people building the runtime layer."
   },
   {
-    "id": "nypl-exhibition-martha-graham",
-    "name": "Martha Graham: The Mother of Psychological Dance (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During library hours",
-    "venue": "Library for the Performing Arts (Lincoln Center)",
-    "neighborhood": "Lincoln Center / Upper West Side",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "art_exhibitions",
-    "source": "New York Public Library",
+    "id": "cv-2026-12-11-madison-ave-hackathon",
+    "name": "Madison Avenue: The Media and Advertising Hackathon",
+    "dateISO": "2026-12-11T09:00:00",
+    "time": "All day",
+    "venue": "New York, NY",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://luma.com/media-hack-nyc",
+    "category": "tech_ai",
+    "source": "localhost:nyc / Plug and Play",
     "via": [
-      "New York Public Library"
+      "Cerebral Valley"
     ],
-    "why": "Exhibition on Martha Graham's revolutionary contribution to modern dance and her use of movement to externalize psychological states; runs through Jan 2, 2027."
+    "why": "One-day hackathon on AI rebuilding advertising, with four tracks: media-buying agents, ads inside AI answers, the publisher problem, and AI creative."
   },
   {
-    "id": "nypl-exhibition-schomburg-library",
-    "name": "To Uncover and Reveal to the World: Arturo Schomburg's Library (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During library hours",
-    "venue": "Schomburg Center for Research in Black Culture",
-    "neighborhood": "Harlem",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "art_exhibitions",
-    "source": "New York Public Library / Schomburg Center",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Exhibition on Arturo Alfonso Schomburg's private library of African and African-diasporic materials, the foundation of the Schomburg Center's collections; closing Dec 5."
-  },
-  {
-    "id": "nypl-exhibition-declaring-america",
-    "name": "Declaring America: 1776 and Beyond (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During library hours",
-    "venue": "Stephen A. Schwarzman Building",
-    "neighborhood": "Midtown",
-    "price": "Free",
-    "url": "https://www.nypl.org/events",
-    "category": "art_exhibitions",
-    "source": "New York Public Library",
-    "via": [
-      "New York Public Library"
-    ],
-    "why": "Exhibition exploring the Declaration of Independence and its contested meanings from 1776 to the present, using NYPL's rare documents and collections; runs through Jan 10, 2027."
-  },
-  {
-    "id": "mcny-after-dark-tour-dec2",
-    "name": "After Dark: Tommy Kha Artist-Led Tour (Photography Triennial)",
-    "dateISO": "2026-12-02T18:30:00",
+    "id": "mcny-2026-12-09-raise-your-voice-tour",
+    "name": "Raise Your Voice: Curator-led Tour (Gloria Steinem focus with Jill Heller)",
+    "dateISO": "2026-12-09T18:30:00",
     "time": "6:30 PM",
     "venue": "Museum of the City of New York",
     "neighborhood": "East Harlem / Museum Mile",
-    "price": "",
-    "url": "https://www.mcny.org/events",
+    "price": "Free with admission",
+    "url": "https://www.mcny.org/event/raise-your-voice-curator-led-tour-1",
     "category": "tours_experiences",
     "source": "Museum of the City of New York",
     "via": [
-      "Museum of the City of New York"
+      "MCNY"
     ],
-    "why": "Photographer Tommy Kha leads an after-hours tour of The Photography Triennial: After Dark, sharing his perspective on the exhibition's themes of night, darkness, and urban photography."
+    "why": "Curator Jill Heller leads a tour of Raise Your Voice, spotlighting Gloria Steinem and the exhibition's multimedia portrait of activism across five decades."
   },
   {
-    "id": "mcny-after-dark-tour-dec16",
-    "name": "After Dark: Artist-Led Tour (Photography Triennial)",
-    "dateISO": "2026-12-16T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Museum of the City of New York",
-    "neighborhood": "East Harlem / Museum Mile",
-    "price": "",
-    "url": "https://www.mcny.org/events",
-    "category": "tours_experiences",
-    "source": "Museum of the City of New York",
-    "via": [
-      "Museum of the City of New York"
-    ],
-    "why": "Artist-led after-hours tour of The Photography Triennial: After Dark at MCNY; second in the series."
-  },
-  {
-    "id": "mcny-sugar-plum-ball-dec11",
-    "name": "Sugar Plum Ball: Fabulous Winter Waacking Battle",
+    "id": "mcny-2026-12-11-waacking-battle",
+    "name": "The Sugar Plum Ball: Fabulous Winter Waacking Battle",
     "dateISO": "2026-12-11T18:00:00",
     "time": "6:00 PM",
     "venue": "Museum of the City of New York",
     "neighborhood": "East Harlem / Museum Mile",
-    "price": "$30 general / $25 members",
+    "price": "$30",
     "url": "https://www.mcny.org/event/sugar-plum-ball-fabulous-winter-waacking-battle",
     "category": "music_nightlife",
     "source": "Museum of the City of New York",
     "via": [
-      "Museum of the City of New York"
+      "MCNY"
     ],
-    "why": "Waacking competition and performance night at MCNY — waacking is a queer-originating street dance form rooted in NYC's 1970s underground ballroom scene."
+    "why": "Holiday edition of the underground-to-museum circuit: Princess Lockerooo hosts a Waacking battle inside MCNY, with competition, judging, and performances."
   },
   {
-    "id": "mcny-holiday-market-dec5",
-    "name": "MCNY Holiday Market",
-    "dateISO": "2026-12-05T10:00:00",
-    "time": "10:00 AM–5:00 PM (Sat–Sun, Dec 5–6)",
-    "venue": "Museum of the City of New York",
-    "neighborhood": "East Harlem / Museum Mile",
-    "price": "Free to browse",
-    "url": "https://www.mcny.org/event/holiday-market-saturday-2026",
-    "category": "festivals_parties",
-    "source": "Museum of the City of New York",
-    "via": [
-      "Museum of the City of New York"
-    ],
-    "why": "Weekend holiday market at MCNY featuring local makers, artists, and vendors selling gifts and crafts, free to browse."
-  },
-  {
-    "id": "mcny-free-late-night-wednesdays",
-    "name": "Free Late-Night Wednesdays at MCNY",
-    "dateISO": "2026-12-02T17:30:00",
-    "time": "5:30–9:00 PM (every Wednesday)",
+    "id": "mcny-2026-12-12-free-night",
+    "name": "Free Night at MCNY with Manhattan BP Brad Hoylman-Sigal",
+    "dateISO": "2026-12-12T18:00:00",
+    "time": "6:00–9:00 PM",
     "venue": "Museum of the City of New York",
     "neighborhood": "East Harlem / Museum Mile",
     "price": "Free",
-    "url": "https://www.mcny.org/free-late-night-wednesdays",
-    "category": "tours_experiences",
+    "url": "https://www.mcny.org/event/free-night-manhattan-borough-president-brad-hoylman-sigal",
+    "category": "miscellaneous",
     "source": "Museum of the City of New York",
     "via": [
-      "Museum of the City of New York"
+      "MCNY"
     ],
-    "why": "MCNY is free every Wednesday evening 5:30–9 PM, with access to all current exhibitions including the Photography Triennial, Gingerbread NYC, and Halumii Ktapihna."
+    "why": "Free evening at all exhibitions; Manhattan Borough President Hoylman-Sigal in conversation — good excuse to see the Photography Triennial and Raise Your Voice at no cost."
   },
   {
-    "id": "mcny-exhibition-photography-triennial-after-dark",
-    "name": "The Photography Triennial: After Dark (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During museum hours",
+    "id": "mcny-2026-12-16-after-dark-artist-tour",
+    "name": "After Dark: Artist-led Tour with Landon Nordeman",
+    "dateISO": "2026-12-16T18:30:00",
+    "time": "6:30 PM",
     "venue": "Museum of the City of New York",
     "neighborhood": "East Harlem / Museum Mile",
-    "price": "Included with admission",
-    "url": "https://www.mcny.org/exhibition/photography-triennial-after-dark",
-    "category": "art_exhibitions",
+    "price": "Free with admission",
+    "url": "https://www.mcny.org/event/after-dark-artist-led-tour-0",
+    "category": "tours_experiences",
     "source": "Museum of the City of New York",
     "via": [
-      "Museum of the City of New York"
+      "MCNY"
     ],
-    "why": "Triennial survey of contemporary photography centered on night, darkness, and the nocturnal city, featuring work by Drift (Isaac Wright) and others; ongoing."
+    "why": "Photographer Landon Nordeman leads a tour of his own work in MCNY's Photography Triennial: After Dark — discussing the technical and conceptual challenge of shooting NYC at night."
   },
   {
-    "id": "mcny-exhibition-gingerbread-nyc-2026",
-    "name": "Gingerbread NYC: The Great Borough Bake-Off 2026 (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During museum hours",
-    "venue": "Museum of the City of New York",
-    "neighborhood": "East Harlem / Museum Mile",
-    "price": "Included with admission",
-    "url": "https://www.mcny.org/exhibition/gingerbread-nyc-2026",
-    "category": "art_exhibitions",
-    "source": "Museum of the City of New York",
-    "via": [
-      "Museum of the City of New York"
-    ],
-    "why": "Annual exhibition of gingerbread recreations of NYC landmarks and neighborhoods by bakers from across the five boroughs; fifth year of the tradition."
-  },
-  {
-    "id": "mcny-exhibition-halumii-ktapihna",
-    "name": "Halumii Ktapihna: Lenape Legacies and Futures (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During museum hours",
-    "venue": "Museum of the City of New York",
-    "neighborhood": "East Harlem / Museum Mile",
-    "price": "Included with admission",
-    "url": "https://www.mcny.org/exhibition/halumii-ktapihna",
-    "category": "art_exhibitions",
-    "source": "Museum of the City of New York",
-    "via": [
-      "Museum of the City of New York"
-    ],
-    "why": "Exhibition exploring Lenape history, culture, and contemporary identity in and around New York City, centering Indigenous voices and ongoing presence; ongoing."
-  },
-  {
-    "id": "mcny-exhibition-occupied-city",
-    "name": "The Occupied City: New York and the American Revolution (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During museum hours",
-    "venue": "Museum of the City of New York",
-    "neighborhood": "East Harlem / Museum Mile",
-    "price": "Included with admission",
-    "url": "https://www.mcny.org/exhibition/occupied-city",
-    "category": "art_exhibitions",
-    "source": "Museum of the City of New York",
-    "via": [
-      "Museum of the City of New York"
-    ],
-    "why": "Exhibition on the British occupation of New York City during the Revolutionary War and its lasting impact on the city's character and population; ongoing."
-  },
-  {
-    "id": "nyac-schmalberg-dec3",
-    "name": "M&S Schmalberg: NYC's Last Artificial Flower Factory",
-    "dateISO": "2026-12-03T09:30:00",
-    "time": "9:30 AM",
-    "venue": "M&S Schmalberg",
-    "neighborhood": "Midtown, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004292176855",
+    "id": "momi-2026-12-10-lab-tour",
+    "name": "MoMI LAB Public Tour",
+    "dateISO": "2026-12-10T17:00:00",
+    "time": "5:00 PM (Thursdays through Dec)",
+    "venue": "Museum of the Moving Image",
+    "neighborhood": "Astoria, Queens",
+    "price": "Free",
+    "url": "https://movingimage.org/momi-lab/programs-events/",
     "category": "tours_experiences",
-    "source": "NY Adventure Club",
+    "source": "Museum of the Moving Image",
     "via": [
-      "NY Adventure Club"
+      "MoMI"
     ],
-    "why": "Behind-the-scenes tour of M&S Schmalberg, New York City's last remaining artificial flower factory, still hand-crafting silk and fabric flowers in Midtown."
+    "why": "Free weekly educator-led demos inside MoMI's emerging-tech creativity lab — recurring every Thursday 5pm through December."
   },
   {
-    "id": "nyac-secret-world-flowers-dec4",
-    "name": "The Secret World of Flowers at the NYC Flower Market",
-    "dateISO": "2026-12-04T09:30:00",
-    "time": "9:30 AM",
-    "venue": "NYC Flower District",
-    "neighborhood": "Chelsea, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004302050387",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Early-morning guided tour of the NYC Flower Market in Chelsea, exploring the history, vendors, and variety of one of the last great wholesale flower districts in the US."
-  },
-  {
-    "id": "nyac-port-wine-wavertree-dec4",
-    "name": "Port Wine Tasting Aboard the Tall Ship Wavertree",
-    "dateISO": "2026-12-04T18:45:00",
-    "time": "6:45 PM",
-    "venue": "South Street Seaport Museum — Tall Ship Wavertree",
-    "neighborhood": "Seaport, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004013723995",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Port wine tasting event aboard the 19th-century tall ship Wavertree at South Street Seaport, blending maritime history with a curated tasting experience."
-  },
-  {
-    "id": "nyac-woolworth-holiday-dec5",
-    "name": "Woolworth Building Holiday Edition: Gilded Vaults & Secret Passages",
-    "dateISO": "2026-12-05T00:00:00",
-    "time": "Various times (recurring through Dec 22)",
-    "venue": "Woolworth Building",
-    "neighborhood": "Lower Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://nyadventureclub.com/event/2003350003790",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Special holiday-edition tour of the Woolworth Building's gilded vaults and secret passages, one of NYC's most architecturally ornate skyscrapers, running through December 22."
-  },
-  {
-    "id": "nyac-wooden-water-towers-dec5",
-    "name": "NYC's Iconic Wooden Water Towers",
-    "dateISO": "2026-12-05T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Various Rooftops, Manhattan",
-    "neighborhood": "Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004023477167",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Rooftop tour exploring NYC's distinctive wooden water towers — a living piece of 19th-century infrastructure still used by thousands of buildings across the city."
-  },
-  {
-    "id": "nyac-sinatras-new-york-dec5",
-    "name": "Sinatra's New York: A Musical Walking Tour",
-    "dateISO": "2026-12-05T13:00:00",
+    "id": "momi-2026-12-12-wonderful-life",
+    "name": "It's a Wonderful Life 80th Anniversary (with Emily St. James + Lauren Theisen, book signing)",
+    "dateISO": "2026-12-12T13:00:00",
     "time": "1:00 PM",
-    "venue": "Midtown Manhattan",
-    "neighborhood": "Midtown, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/1990484660201",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Musical walking tour retracing Frank Sinatra's New York haunts — the clubs, hotels, and streets that shaped his sound and legend."
-  },
-  {
-    "id": "nyac-grand-apartments-uws-dec5",
-    "name": "The Grand Apartments of the Upper West Side",
-    "dateISO": "2026-12-05T14:00:00",
-    "time": "2:00 PM",
-    "venue": "Upper West Side",
-    "neighborhood": "Upper West Side, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004023078976",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of the Upper West Side's grandest pre-war apartment buildings — the Dakota, Ansonia, Apthorp, and others — exploring their architecture, history, and famous residents."
-  },
-  {
-    "id": "nyac-beatnik-greenwich-village-dec5",
-    "name": "Beatnik Greenwich Village",
-    "dateISO": "2026-12-05T12:00:00",
-    "time": "12:00 PM",
-    "venue": "Greenwich Village",
-    "neighborhood": "Greenwich Village, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of the Greenwich Village haunts that defined the Beat Generation — coffeehouses, jazz clubs, and tenements that shaped Kerouac, Ginsberg, and the bohemian 1950s."
-  },
-  {
-    "id": "nyac-secret-parlor-jazz-dec6",
-    "name": "Secret Parlor Jazz: An Intimate House Concert",
-    "dateISO": "2026-12-06T14:00:00",
-    "time": "2:00 PM (recurring Sundays)",
-    "venue": "Private Location (revealed upon booking)",
-    "neighborhood": "Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004380688596",
-    "category": "music_nightlife",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Intimate jazz concert in a private parlor setting, location revealed upon booking — a recurring Sunday series offering close-up access to live jazz in an unconventional NYC space."
-  },
-  {
-    "id": "nyac-gilded-age-ues-dec6",
-    "name": "The Gilded Age of the Upper East Side",
-    "dateISO": "2026-12-06T14:00:00",
-    "time": "2:00 PM",
-    "venue": "Upper East Side",
-    "neighborhood": "Upper East Side, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004483612444",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of the Upper East Side's Gilded Age mansions and institutions — the Frick, the Vanderbilt houses, and the Metropolitan Museum's neighborhood in its 19th-century heyday."
-  },
-  {
-    "id": "nyac-queens-food-expo-dec7",
-    "name": "Queens International Food Expo",
-    "dateISO": "2026-12-07T18:00:00",
-    "time": "6:00 PM",
-    "venue": "Queens",
-    "neighborhood": "Queens",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Guided food exploration in Queens, one of the most ethnically diverse counties in the country — tasting dishes from multiple cuisines and learning the stories behind the restaurants."
-  },
-  {
-    "id": "nyac-japanese-tea-ceremony-dec9",
-    "name": "Japanese Tea Ceremony",
-    "dateISO": "2026-12-09T15:15:00",
-    "time": "3:15 PM",
-    "venue": "Private Location (revealed upon booking)",
-    "neighborhood": "Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004293379452",
-    "category": "workshops_classes",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Intimate Japanese tea ceremony — a hands-on introduction to chado, the Way of Tea, with a certified practitioner in a private NYC setting."
-  },
-  {
-    "id": "nyac-caviar-tasting-dec9",
-    "name": "Caviar Tasting at Urbani Truffle Lab",
-    "dateISO": "2026-12-09T18:00:00",
-    "time": "6:00 PM",
-    "venue": "Urbani Truffle Lab",
-    "neighborhood": "Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004302378368",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Behind-the-scenes caviar tasting at the Urbani Truffle Lab, exploring origins, grading, and pairing from one of the world's leading truffle and caviar importers."
-  },
-  {
-    "id": "nyac-city-speaks-nyc-slang-dec10",
-    "name": "The City Speaks: A History of NYC Slang",
-    "dateISO": "2026-12-10T19:00:00",
-    "time": "7:00 PM",
-    "venue": "TBD",
-    "neighborhood": "Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "talks_lectures",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Evening talk on the history and evolution of New York City slang — tracing how language from immigrant communities, jazz clubs, street culture, and hip-hop shaped the way New Yorkers talk."
-  },
-  {
-    "id": "nyac-akc-museum-pastel-dec11",
-    "name": "After-Hours Pastel Painting at the AKC Museum of the Dog",
-    "dateISO": "2026-12-11T18:00:00",
-    "time": "6:00 PM",
-    "venue": "AKC Museum of the Dog",
-    "neighborhood": "Midtown, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004302046375",
-    "category": "workshops_classes",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "After-hours pastel painting workshop at the AKC Museum of the Dog — create a portrait inspired by the museum's collection of canine art, surrounded by historic breed paintings."
-  },
-  {
-    "id": "nyac-charles-dickens-christmas-carol-dec12",
-    "name": "Charles Dickens' A Christmas Carol Walking Tour",
-    "dateISO": "2026-12-12T19:00:00",
-    "time": "7:00 PM",
-    "venue": "Lower Manhattan",
-    "neighborhood": "Lower Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Evening walking tour tracing the NYC connections to Charles Dickens and A Christmas Carol — the streets, pubs, and neighborhoods that resonated with Dickens during his American visits."
-  },
-  {
-    "id": "nyac-secret-eats-arthur-avenue-dec12",
-    "name": "Secret Eats of Arthur Avenue",
-    "dateISO": "2026-12-12T10:45:00",
-    "time": "10:45 AM",
-    "venue": "Arthur Avenue, The Bronx",
-    "neighborhood": "Belmont, The Bronx",
-    "price": "Members / ticket required",
-    "url": "https://nyadventureclub.com/event/2004768995031",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Guided food tour of Arthur Avenue in the Bronx — the real Little Italy — tasting pasta, cheese, pastries, and charcuterie at family-owned shops that have operated for generations."
-  },
-  {
-    "id": "nyac-toms-sons-pleating-dec12",
-    "name": "Tom's Sons: Historic Pleating Workshop",
-    "dateISO": "2026-12-12T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Tom's Sons",
-    "neighborhood": "Garment District, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2004498144911",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Behind-the-scenes visit to Tom's Sons, a multigenerational pleating workshop in the Garment District — one of the last businesses in NYC still executing the century-old craft of fabric pleating."
-  },
-  {
-    "id": "nyac-alexander-hamilton-dec12",
-    "name": "Alexander Hamilton's New York",
-    "dateISO": "2026-12-12T11:30:00",
-    "time": "11:30 AM",
-    "venue": "Lower Manhattan",
-    "neighborhood": "Lower Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://nyadventureclub.com/event/1999695589338",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of Alexander Hamilton's New York — the Wall Street counting houses, Trinity Church, and Federal Hall sites that shaped his career and legacy in the city."
-  },
-  {
-    "id": "nyac-secret-eats-chinatown-dec13",
-    "name": "Secret Eats of Chinatown",
-    "dateISO": "2026-12-13T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Chinatown",
-    "neighborhood": "Chinatown, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Guided tasting tour of Manhattan's Chinatown — dim sum, dumplings, roast duck, and herbal shops — with a guide who knows the hidden spots locals actually eat."
-  },
-  {
-    "id": "nyac-neirs-tavern-brunch-dec13",
-    "name": "Neir's Tavern Historic Brunch",
-    "dateISO": "2026-12-13T11:00:00",
-    "time": "11:00 AM",
-    "venue": "Neir's Tavern",
-    "neighborhood": "Woodhaven, Queens",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2003913249473",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Brunch at Neir's Tavern in Woodhaven, Queens — one of the oldest bars in NYC (est. 1829), with deep ties to Mae West and the Goodfellas film, in a neighborhood rarely visited by tourists."
-  },
-  {
-    "id": "nyac-society-of-illustrators-dec18",
-    "name": "Inside the Society of Illustrators",
-    "dateISO": "2026-12-18T15:00:00",
-    "time": "3:00 PM",
-    "venue": "Society of Illustrators",
-    "neighborhood": "Upper East Side, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2003350238492",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Behind-the-scenes tour of the Society of Illustrators on 63rd Street — exploring galleries, the historic townhouse, and the archives of one of the oldest illustration organizations in the US."
-  },
-  {
-    "id": "nyac-lincoln-center-behind-scenes-dec18",
-    "name": "Behind-the-Scenes at Lincoln Center",
-    "dateISO": "2026-12-18T14:45:00",
-    "time": "2:45 PM",
-    "venue": "Lincoln Center for the Performing Arts",
-    "neighborhood": "Lincoln Square, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/event/2003733944166",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Behind-the-scenes tour of Lincoln Center — backstage at the Met Opera, the David Geffen Hall, and the Alice Tully Hall, with stories about the complex's construction and cultural legacy."
-  },
-  {
-    "id": "nyac-brooklyn-heights-dec19",
-    "name": "Exploring Brooklyn Heights",
-    "dateISO": "2026-12-19T00:00:00",
-    "time": "TBD",
-    "venue": "Brooklyn Heights",
-    "neighborhood": "Brooklyn Heights, Brooklyn",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of Brooklyn Heights, NYC's first historic district — brownstones, the Promenade, and the stories of the writers, artists, and activists who lived here."
-  },
-  {
-    "id": "nyac-jewish-harlem-dec19",
-    "name": "Exploring Jewish Harlem",
-    "dateISO": "2026-12-19T00:00:00",
-    "time": "TBD",
-    "venue": "Harlem",
-    "neighborhood": "Harlem, Manhattan",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of Harlem's Jewish history — the synagogues, settlement houses, and cultural institutions that made Harlem a major center of Jewish life in the early 20th century."
-  },
-  {
-    "id": "nyac-brooklyn-heights-twilight-dec20",
-    "name": "Brooklyn Heights at Twilight",
-    "dateISO": "2026-12-20T00:00:00",
-    "time": "Twilight (TBD)",
-    "venue": "Brooklyn Heights",
-    "neighborhood": "Brooklyn Heights, Brooklyn",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Evening tour of Brooklyn Heights at twilight — the Promenade, landmark brownstones, and harbor views as the Manhattan skyline lights up, with stories of the neighborhood's literary and architectural history."
-  },
-  {
-    "id": "nyac-grand-mansions-park-slope-dec27",
-    "name": "Grand Mansions of Park Slope",
-    "dateISO": "2026-12-27T00:00:00",
-    "time": "TBD",
-    "venue": "Park Slope",
-    "neighborhood": "Park Slope, Brooklyn",
-    "price": "Members / ticket required",
-    "url": "https://www.nyadventureclub.com/",
-    "category": "tours_experiences",
-    "source": "NY Adventure Club",
-    "via": [
-      "NY Adventure Club"
-    ],
-    "why": "Walking tour of Park Slope's grandest Victorian and Romanesque Revival mansions — the gold-plated era of Brooklyn's most architecturally ambitious residential neighborhood."
-  },
-  {
-    "id": "aiany-designing-across-lifetime-dec3",
-    "name": "Designing Across a Lifetime (Design for Aging panel)",
-    "dateISO": "2026-12-03T18:00:00",
-    "time": "6:00–8:00 PM",
-    "venue": "Center for Architecture",
-    "neighborhood": "Greenwich Village",
-    "price": "",
-    "url": "https://aiany.org/events/",
-    "category": "talks_lectures",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "Panel discussion on architecture and design for aging populations, examining how the built environment can serve people across all stages of life."
-  },
-  {
-    "id": "aiany-reuse-as-repair-dec4",
-    "name": "Reuse as Repair: Reframing the Cultural Legacy of Complex Spaces",
-    "dateISO": "2026-12-04T09:00:00",
-    "time": "9:00 AM–1:00 PM",
-    "venue": "Center for Architecture",
-    "neighborhood": "Greenwich Village",
-    "price": "",
-    "url": "https://aiany.org/events/",
-    "category": "talks_lectures",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "Half-day symposium on adaptive reuse as an act of repair, examining how reframing the cultural legacy of complex buildings and sites can shape their future use."
-  },
-  {
-    "id": "aiany-walking-tour-how-to-read-city-dec5",
-    "name": "AIA Walking Tour: How to Read the City",
-    "dateISO": "2026-12-05T09:00:00",
-    "time": "9:00 AM–1:00 PM",
-    "venue": "Manhattan (meeting point TBD)",
-    "neighborhood": "Manhattan",
-    "price": "",
-    "url": "https://aiany.org/events/",
-    "category": "tours_experiences",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "AIA continuing education walking tour teaching participants how to interpret urban architecture and read the city's built environment."
-  },
-  {
-    "id": "aiany-exhibition-humanist-modernity-nowicki",
-    "name": "Humanist Modernity: Maciej and Stanisława Nowicki (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During gallery hours",
-    "venue": "Center for Architecture",
-    "neighborhood": "Greenwich Village",
-    "price": "Free",
-    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNTgsInQiOjc3MjcsInMiOjd9AAcAAAAACUABs4reue5ryNDP0utA0vq_lTsL1kt3l6RLkxe6wQKMuHJ5moBvmf6Rz9tI7JiAL4qVoWYNGof-UgOUFPm5GfceKp9X",
-    "category": "art_exhibitions",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "Exhibition on the visionary careers of Polish-American architects Maciej and Stanisława Nowicki, exploring their humanist approach to modernism; runs through March 27, 2027."
-  },
-  {
-    "id": "aiany-exhibition-dark-matter-u",
-    "name": "Dark Matter U: Justice, Pedagogy, Design (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During gallery hours",
-    "venue": "Center for Architecture",
-    "neighborhood": "Greenwich Village",
-    "price": "Free",
-    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNTgsInQiOjc3MjcsInMiOjd9AAcAAAAACUABs4riXnDUv8HHYUZJtwchJ2s7WIabryvLNMqMbnL_Efa6-7PzVU5R41zUWlbJxe_DvsXsL2U83A9RtyoaQJo04d6T",
-    "category": "art_exhibitions",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "Exhibition exploring the relationship between architecture education, design practice, and justice, with a focus on equitable pedagogy; runs through March 27, 2027."
-  },
-  {
-    "id": "aiany-exhibition-why-design",
-    "name": "Why Design? (Exhibition)",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "During gallery hours",
-    "venue": "Center for Architecture",
-    "neighborhood": "Greenwich Village",
-    "price": "Free",
-    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNTgsInQiOjc3MjcsInMiOjd9AAcAAAAACUABs4rlQeUrE7CWsY7Lf-kfrtG1U_5qrK0edhcAhizckJTiT4EML0vaCzpcrjuYpFIEL1TdCTzIvYcqxdFkH-HKZ52w",
-    "category": "art_exhibitions",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "Exhibition investigating the fundamental purposes of design and its role in shaping society, place, and civic life; runs through January 2, 2027."
-  },
-  {
-    "id": "aiany-boat-tour-architecture",
-    "name": "AIANY Architecture Boat Tour",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "Various times",
-    "venue": "New York Harbor (boarding TBD)",
-    "neighborhood": "Lower Manhattan / Harbor",
-    "price": "",
-    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNTgsInQiOjc3MjcsInMiOjd9AAcAAAAACUABs4rqK85Mpozy0C11l8jW1rXgOnDbFC_qUXeP28dJNkJjya4ysa6EmpmrWWdoUWz1kIKX7tjnLRfMtNO4Fn1QE8KP",
-    "category": "tours_experiences",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "AIA continuing education boat tour of New York's waterfront architecture; 2 or 2.75 hour options available on multiple dates."
-  },
-  {
-    "id": "aiany-boat-tour-climate-change",
-    "name": "AIANY Climate Change, Architecture, and the Future of NYC Tour",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "Various times",
-    "venue": "New York Harbor (boarding TBD)",
-    "neighborhood": "Lower Manhattan / Harbor",
-    "price": "",
-    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNTgsInQiOjc3MjcsInMiOjd9AAcAAAAACUABs4rsBsqVWu5WUhRSlCWJw3BEu8tBu1wWHnToreDevh_CFmTaM9gwO5M6N4e50Rqq2n2bfg8xIzecLF4oM-uYHcQW",
-    "category": "tours_experiences",
-    "source": "AIA New York / Center for Architecture",
-    "via": [
-      "AIA New York | Center for Architecture"
-    ],
-    "why": "AIA boat tour examining NYC's climate vulnerabilities and the architectural and urban design responses shaping the city's future resilience."
-  },
-  {
-    "id": "archleague-current-work-forms-intelligence-labor-dec1",
-    "name": "Current Work | Forms of Intelligence: Labor",
-    "dateISO": "2026-12-01T00:00:00",
-    "time": "Evening (TBD)",
-    "venue": "Architectural League of New York",
-    "neighborhood": "Midtown",
-    "price": "Free for members & Cooper Union community / $20 general admission",
-    "url": "https://archleague.org/event/current-work-forms-of-intelligence-labor/",
-    "category": "talks_lectures",
-    "source": "The Architectural League of New York",
-    "via": [
-      "The Architectural League"
-    ],
-    "why": "In-person presentation in the Forms of Intelligence series focused on labor — examining how AI and emerging technology reshape work in the architectural and design professions."
-  },
-  {
-    "id": "archleague-after-hours-arup-dec10",
-    "name": "After Hours: Arup (League Members Only)",
-    "dateISO": "2026-12-10T18:00:00",
-    "time": "6:00 PM",
-    "venue": "Arup New York Office",
-    "neighborhood": "Midtown",
-    "price": "Members only",
-    "url": "https://www.eventbrite.com/e/1997910818039",
-    "category": "tours_experiences",
-    "source": "The Architectural League of New York",
-    "via": [
-      "The Architectural League"
-    ],
-    "why": "League members tour Arup's New York office, the final in-person studio visit of the season at the global built environment consultancy known for sustainable and complex design."
-  },
-  {
-    "id": "archleague-design-work-city-dec17",
-    "name": "Design Work in the City: Listening Session with NYC Cultural Affairs",
-    "dateISO": "2026-12-17T18:00:00",
-    "time": "6:00 PM",
-    "venue": "Architectural League of New York",
-    "neighborhood": "Midtown",
-    "price": "Free",
-    "url": "https://archleague.org/event/design-work-in-the-city/",
-    "category": "talks_lectures",
-    "source": "The Architectural League of New York",
-    "via": [
-      "The Architectural League"
-    ],
-    "why": "Public listening session between designers and NYC's Department of Cultural Affairs on the conditions, challenges, and future of design work in the city."
-  },
-  {
-    "id": "momi-anitomo-nye-anime-rewind-dec5",
-    "name": "AniTOMO NYE Anime Rewind",
-    "dateISO": "2026-12-05T15:30:00",
-    "time": "3:30 PM",
     "venue": "Museum of the Moving Image",
     "neighborhood": "Astoria, Queens",
     "price": "",
-    "url": "https://movingimage.org/whats-on/",
+    "url": "https://movingimage.org/event/its-a-wonderful-life-80th-anniversary/",
+    "category": "film_screenings",
+    "source": "Museum of the Moving Image",
+    "via": [
+      "MoMI"
+    ],
+    "why": "80th anniversary screening introduced by critics Emily St. James and Lauren Theisen, followed by a signing of their new book on the film's afterlife as an American holiday ritual."
+  },
+  {
+    "id": "momi-2026-12-12-the-clock",
+    "name": "The Clock (35mm) introduced by Karina Longworth",
+    "dateISO": "2026-12-12T16:00:00",
+    "time": "4:00 PM",
+    "venue": "Museum of the Moving Image",
+    "neighborhood": "Astoria, Queens",
+    "price": "",
+    "url": "https://movingimage.org/event/the-clock/",
+    "category": "film_screenings",
+    "source": "Museum of the Moving Image",
+    "via": [
+      "MoMI"
+    ],
+    "why": "Christian Marclay's 24-hour film clock screened in a rare 35mm format, introduced by Karina Longworth (You Must Remember This)."
+  },
+  {
+    "id": "momi-2026-12-12-miigreet",
+    "name": "Mii&Greet: Nintendo 3DS Social",
+    "dateISO": "2026-12-12T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Museum of the Moving Image",
+    "neighborhood": "Astoria, Queens",
+    "price": "Free",
+    "url": "https://movingimage.org/event/miigreet-nintendo-3ds-social/",
     "category": "miscellaneous",
     "source": "Museum of the Moving Image",
     "via": [
-      "Museum of the Moving Image"
+      "MoMI"
     ],
-    "why": "New Year's Eve-themed anime screening and community event at MoMI."
+    "why": "Local multiplayer gaming meetup for Nintendo 3DS/2DS — StreetPass battles, tournaments, and on-site system repair from community experts."
   },
   {
-    "id": "momi-gunpla-builders-day-dec6",
-    "name": "GUNPLA Builders Day",
-    "dateISO": "2026-12-06T13:00:00",
-    "time": "1:00–6:00 PM",
-    "venue": "Museum of the Moving Image",
-    "neighborhood": "Astoria, Queens",
-    "price": "Free RSVP for guided session",
-    "url": "https://movingimage.org/event/gunpla-builders-day-2026/",
-    "category": "workshops_classes",
-    "source": "Museum of the Moving Image",
-    "via": [
-      "Museum of the Moving Image"
-    ],
-    "why": "Second annual GUNPLA Builders Day at MoMI: build model kits inspired by Mobile Suit Gundam, Pokémon, One Piece, and other anime series."
-  },
-  {
-    "id": "momi-lab-public-tours-thursdays",
-    "name": "MoMI LAB Public Tours & Demos",
-    "dateISO": "2026-12-03T17:00:00",
-    "time": "5:00 PM (Thursdays)",
+    "id": "momi-2026-12-13-in-camera-effects",
+    "name": "In-Camera Effects with Oscar Hudson and Christopher Ripley",
+    "dateISO": "2026-12-13T13:00:00",
+    "time": "1:00 PM",
     "venue": "Museum of the Moving Image",
     "neighborhood": "Astoria, Queens",
     "price": "Free",
-    "url": "https://movingimage.org/whats-on/",
+    "url": "https://movingimage.org/event/in-camera-effects-with-oscar-hudson/",
+    "category": "talks_lectures",
+    "source": "Museum of the Moving Image",
+    "via": [
+      "MoMI"
+    ],
+    "why": "Director Oscar Hudson and cinematographer Christopher Ripley break down the practical in-camera visual effects behind Hudson's distinctive music videos and short films."
+  },
+  {
+    "id": "fgpc-2026-12-08-archive-scanning",
+    "name": "Fort Greene Park Community Archive Scanning Day",
+    "dateISO": "2026-12-08T17:00:00",
+    "time": "5:00–7:00 PM",
+    "venue": "Walt Whitman Library",
+    "neighborhood": "Fort Greene, Brooklyn",
+    "price": "Free",
+    "url": "https://pro.gofundme.com/event/the-fort-greene-park-community-archive-project-scanning-day/e871827",
     "category": "tours_experiences",
-    "source": "Museum of the Moving Image",
+    "source": "Fort Greene Park Conservancy",
     "via": [
-      "Museum of the Moving Image"
+      "Fort Greene Park Conservancy"
     ],
-    "why": "Free weekly public tour and demo of MoMI LAB, the museum's co-creation space for technology and culture, every Thursday at 5 PM."
+    "why": "Bring old photos of Fort Greene Park — the Conservancy will scan them on-site for a permanent community archive. First scanning session of the project."
   },
   {
-    "id": "momi-marvels-of-media-festival-2027",
-    "name": "2027 Marvels of Media Festival (Celebrating Autistic Media-Makers)",
-    "dateISO": "2027-04-01T00:00:00",
-    "time": "April 1–3, 2027",
-    "venue": "Museum of the Moving Image",
-    "neighborhood": "Astoria, Queens",
-    "price": "",
-    "url": "https://movingimage.org/marvels-of-media-open-call-2027/",
-    "category": "festivals_parties",
-    "source": "Museum of the Moving Image",
-    "via": [
-      "Museum of the Moving Image"
-    ],
-    "why": "Three-day festival celebrating autistic media-makers across film, video, and other moving-image forms; open call for submissions closes December 31, 2026."
-  },
-  {
-    "id": "fgpc-leaf-no-trace-dec12",
-    "name": "Leaf No Trace (Community Leaf Raking)",
+    "id": "fgpc-2026-12-12-leaf-no-trace",
+    "name": "Leaf No Trace: Park Volunteer Leaf Raking",
     "dateISO": "2026-12-12T10:00:00",
     "time": "10:00 AM–1:00 PM",
-    "venue": "Fort Greene Park (meet at Visitors Center)",
+    "venue": "Fort Greene Park",
     "neighborhood": "Fort Greene, Brooklyn",
     "price": "Free",
     "url": "https://cerv.is/0133x181",
@@ -1101,70 +221,735 @@
     "via": [
       "Fort Greene Park Conservancy"
     ],
-    "why": "Annual community leaf-raking event in Fort Greene Park; collected leaves are stored to become nutrient-rich leaf mould for the park's trees."
+    "why": "Community volunteer morning to clear leaves from park paths and green spaces — rakes provided, all welcome."
   },
   {
-    "id": "fgpc-artisans-bazaar-dec5",
-    "name": "Fort Greene Artisans Bazaar",
-    "dateISO": "2026-12-05T09:00:00",
+    "id": "fgpc-weekly-artisans-bazaar",
+    "name": "Fort Greene Artisans Bazaar (weekly)",
+    "dateISO": "2026-12-13T09:00:00",
     "time": "9:00 AM–4:00 PM (every Saturday)",
-    "venue": "Fort Greene Park (DeKalb Ave between S. Oxford & Washington Park)",
+    "venue": "DeKalb Ave, Fort Greene Park",
     "neighborhood": "Fort Greene, Brooklyn",
-    "price": "Free to attend",
+    "price": "Free entry",
     "url": "https://www.brooklynpop-up.com/market-details/fort-greene-park-artisans-bazaar/r/recJUr0FbK4XTYISB",
     "category": "festivals_parties",
-    "source": "Fort Greene Park Conservancy / Brooklyn Pop-Up",
+    "source": "Fort Greene Park Conservancy",
     "via": [
       "Fort Greene Park Conservancy"
     ],
-    "why": "Weekly outdoor market with 30+ local designers, artisans, and makers along DeKalb Ave: up-cycled fashion, jewelry, apothecary, candles, accessories, and local food; every Saturday."
+    "why": "30+ local designers and makers every Saturday; recurring weekly market along DeKalb Ave at the park's edge."
   },
   {
-    "id": "fgpc-kings-county-fitness-dec2",
-    "name": "King's County Fitness Club (Free Community Workout)",
-    "dateISO": "2026-12-02T06:30:00",
-    "time": "6:30 AM (every Wednesday)",
-    "venue": "Fort Greene Park (Monument Plaza)",
+    "id": "fgpc-2026-12-12-plant-parenthood",
+    "name": "Plant Parenthood: Library Plant Swap",
+    "dateISO": "2026-12-12T11:00:00",
+    "time": "11:00 AM–4:00 PM",
+    "venue": "Walt Whitman Library",
     "neighborhood": "Fort Greene, Brooklyn",
     "price": "Free",
-    "url": "https://www.instagram.com/kingscountyfitnessclub/",
-    "category": "sports_fitness",
-    "source": "King's County Fitness Club",
+    "url": "https://www.bklynlibrary.org/calendar/plant-parenthood-walt-whitman-library-20261212-1100am",
+    "category": "workshops_classes",
+    "source": "Fort Greene Park Conservancy",
     "via": [
       "Fort Greene Park Conservancy"
     ],
-    "why": "Free weekly outdoor community workout at Fort Greene Park's Monument Plaza, open to all ages and abilities, dogs welcome; coffee outing follows."
+    "why": "Bring a plant, take a plant — open swap at the library with care tips and soil talk from fellow plant people."
   },
   {
-    "id": "skint-92ny-ceramics-sale-dec5",
-    "name": "92NY Ceramics Studio Annual Sale & Exhibition",
-    "dateISO": "2026-12-05T12:00:00",
-    "time": "Sat Dec 5 12–7:30 PM / Sun Dec 6 11 AM–5 PM / Mon Dec 7 10 AM–2 PM",
-    "venue": "92NY Warburg Lounge",
-    "neighborhood": "Upper East Side, Manhattan",
-    "price": "Free admission",
-    "url": "https://www.92ny.org/culture-arts/school-of-the-arts/art-center/ceramics/m/ceramics-annual-sale",
-    "category": "art_exhibitions",
-    "source": "The Skint",
+    "id": "fgpc-2026-12-15-sound-bath",
+    "name": "Guided Meditation & Sound Bath (Indian music therapy)",
+    "dateISO": "2026-12-15T18:00:00",
+    "time": "6:00–7:00 PM",
+    "venue": "Walt Whitman Library",
+    "neighborhood": "Fort Greene, Brooklyn",
+    "price": "Free",
+    "url": "https://www.bklynlibrary.org/node/855274",
+    "category": "workshops_classes",
+    "source": "Fort Greene Park Conservancy",
     "via": [
-      "The Skint"
+      "Fort Greene Park Conservancy"
     ],
-    "why": "Three-day ceramics sale at the 92NY featuring handcrafted works by 92NY students and instructors — holiday gifts, one-of-a-kind objects; Saturday opening reception 5–7:30 PM; Sunday studio tour 2:30–3 PM."
+    "why": "Paul Wellington leads a guided sound bath using Indian classical instruments and therapeutic techniques — free drop-in at the library."
   },
   {
-    "id": "skint-hot-sardines-holiday-stomp-dec10",
-    "name": "The Hot Sardines Holiday Stomp",
+    "id": "aiany-2026-12-08-retail-design-institute",
+    "name": "Retail Design Institute 55th International Design Competition",
+    "dateISO": "2026-12-08T18:00:00",
+    "time": "6:00–8:00 PM",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNzksInQiOjc3MjcsInMiOjd9AAcAAAAACqZBvJGBKXpHNAAoGFYCfqMHZSa1zwBi0tNDe5lHRMA_Ac3_pHAQ5Co7LwUiho9j3gvMx_8fFMjKfJxXNMO-mqyWmWD_",
+    "category": "talks_lectures",
+    "source": "AIA New York",
+    "via": [
+      "AIA New York"
+    ],
+    "why": "Annual RDI competition reception and awards presentation at the Center for Architecture — this year's theme focused on adaptive retail spaces in post-pandemic downtowns."
+  },
+  {
+    "id": "aiany-2026-12-10-procrastinators-day1",
+    "name": "Procrastinators' Days 2026 — Day 1 (In-Person CEU Day)",
+    "dateISO": "2026-12-10T08:30:00",
+    "time": "8:30 AM–7:10 PM",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNzksInQiOjc3MjYsInMiOjd9AAUAAAAA1W1vqd6RqzKXkGNGVGIE9Z7bGO6rDHr8SrN3ZEfKZXk3fYaVSWj5lULxIMzRDHfIB-82-vHXmq3iG_UkMB0m1ZECagKn",
+    "category": "workshops_classes",
+    "source": "AIA New York",
+    "via": [
+      "AIA New York"
+    ],
+    "why": "Full-day in-person continuing education marathon at the Center for Architecture — multiple lectures earn AIA learning units in one shot before year-end deadlines."
+  },
+  {
+    "id": "aiany-2026-12-10-women-in-arch-mentoring",
+    "name": "Women in Architecture 2026 Speed Mentoring",
+    "dateISO": "2026-12-10T18:00:00",
+    "time": "6:00–8:30 PM",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNzksInQiOjc3MjUsInMiOjd9AAUAAAAAbKo1bFY1G3mON6mGaFHZeT2T_1N8bKz8eZDdlJR8p6W2jHSiMd4V7MCEJjjX6_G4BpJ5hyvTDT1i7n7L91r4R2sMZ8M9",
+    "category": "talks_lectures",
+    "source": "AIA New York",
+    "via": [
+      "AIA New York"
+    ],
+    "why": "Round-robin speed mentoring between architecture students and mid-career/senior practitioners — WiA's signature networking format at the Center for Architecture."
+  },
+  {
+    "id": "aiany-2026-12-12-cocktails-conversation",
+    "name": "Cocktails & Conversation: Justin Garrett Moore and Keri Butler",
+    "dateISO": "2026-12-12T18:00:00",
+    "time": "6:00–8:00 PM",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNzksInQiOjc3MjMsInMiOjd9AAUAAAAAxZjWuMXjVHJnPqfWx9X12VQiX6OJEh2BHoLUqtAFJT5nt3H7VbeFZFoT7Np7jBvH73UCFZbH-RuqvW_9TmomGf0dEDVT",
+    "category": "talks_lectures",
+    "source": "AIA New York",
+    "via": [
+      "AIA New York"
+    ],
+    "why": "Evening conversation between Justin Garrett Moore (Mellon Foundation) and Keri Butler (Municipal Art Society) on civic design, public space, and the role of architecture in New York's recovery."
+  },
+  {
+    "id": "nyac-2026-12-09-tea-ceremony",
+    "name": "Exclusive Japanese Tea Ceremony @ Authentic Kyoto-Crafted Teahouse",
+    "dateISO": "2026-12-09T15:15:00",
+    "time": "3:15 PM",
+    "venue": "Private teahouse, NYC",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004293379452",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Small-group ceremony inside a Kyoto-crafted teahouse; instruction in matcha preparation and the philosophy of wabi-sabi."
+  },
+  {
+    "id": "nyac-2026-12-09-caviar-tasting",
+    "name": "Exclusive Caviar Tasting Experience @ The Urbani Truffle Lab NYC",
+    "dateISO": "2026-12-09T18:00:00",
+    "time": "6:00 PM",
+    "venue": "Urbani Truffle Lab NYC",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004302378368",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Behind-scenes at Urbani's Manhattan truffle lab: guided caviar flight tasting with pairings, production history, and sourcing from the team's import experts."
+  },
+  {
+    "id": "nyac-2026-12-10-woolworth-holiday",
+    "name": "Exclusive Tour Inside the Woolworth Building: Holiday Edition",
+    "dateISO": "2026-12-10T18:00:00",
+    "time": "6:00 PM (also weekends through Dec 22)",
+    "venue": "Woolworth Building",
+    "neighborhood": "Lower Manhattan",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/2003350003790",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Access to the normally closed upper floors of Cass Gilbert's 1913 Gothic cathedral of commerce — holiday edition includes decorated common spaces and rooftop views. Weekday 6pm and weekend slots through Dec 22."
+  },
+  {
+    "id": "nyac-2026-12-10-floral-district",
+    "name": "The Secret World of Flowers: Behind-the-Scenes NYC Floral District Tour",
+    "dateISO": "2026-12-10T09:30:00",
+    "time": "9:30 AM",
+    "venue": "NYC Flower District",
+    "neighborhood": "Chelsea",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2005432388258",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Early-morning tour of the 28th St flower district before it opens to the public — wholesale buyers, importers, and the logistics behind Manhattan's daily bloom supply."
+  },
+  {
+    "id": "nyac-2026-12-10-city-speaks",
+    "name": "The City Speaks: An Interactive One-Man Show of New York Slang & Speech",
     "dateISO": "2026-12-10T19:00:00",
     "time": "7:00 PM",
-    "venue": "Symphony Space",
-    "neighborhood": "Upper West Side, Manhattan",
-    "price": "Paid (discount code SKINT10)",
-    "url": "https://www.symphonyspace.org/events/the-hot-sardines-holiday-stomp",
-    "category": "music_nightlife",
-    "source": "The Skint",
+    "venue": "NYC venue TBA",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004891145386",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
     "via": [
-      "The Skint"
+      "NY Adventure Club"
     ],
-    "why": "Jazz revivalists The Hot Sardines perform a festive holiday show at Symphony Space — vintage swing and holiday favorites with nods to Louis Armstrong, Edith Piaf, and Duke Ellington."
+    "why": "One-man interactive show tracing the immigrant, borough-by-borough, and subcultural roots of New York slang — audience calls out words and the performer riffs on origin and use."
+  },
+  {
+    "id": "nyac-2026-12-11-pastel-painting-museum-dog",
+    "name": "After-Hours Pastel Painting Workshop @ AKC Museum of the Dog",
+    "dateISO": "2026-12-11T18:00:00",
+    "time": "6:00 PM",
+    "venue": "AKC Museum of the Dog",
+    "neighborhood": "Midtown",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004302046375",
+    "category": "workshops_classes",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Private after-hours pastel workshop inside the AKC Museum of the Dog — draw your own dog (or borrow one of theirs) using museum portraits as reference, with materials provided."
+  },
+  {
+    "id": "nyac-2026-12-12-arthur-avenue-crawl",
+    "name": "The Secret Eats of Arthur Avenue Food Crawl: The Bronx's Little Italy",
+    "dateISO": "2026-12-12T10:45:00",
+    "time": "10:45 AM",
+    "venue": "Arthur Avenue, The Bronx",
+    "neighborhood": "Belmont, The Bronx",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/2004768995031",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Guided food crawl through Arthur Avenue's Italian-American market corridor — cured meats, fresh pasta, hand-rolled cigars, and the deli that inspired a mob scene in Goodfellas."
+  },
+  {
+    "id": "nyac-2026-12-12-toms-sons-pleating",
+    "name": "Behind-the-Scenes @ Tom's Sons: NYC's Historic Pleating Workshop",
+    "dateISO": "2026-12-12T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Tom's Sons, Garment District",
+    "neighborhood": "Garment District",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004498144911",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Access inside Tom's Sons, one of the last Garment District pleating shops — four generations of knife, accordion, and sunburst pleating techniques still done by hand."
+  },
+  {
+    "id": "nyac-2026-12-12-hamilton-tour",
+    "name": "Alexander Hamilton's New York Walking Tour",
+    "dateISO": "2026-12-12T11:30:00",
+    "time": "11:30 AM",
+    "venue": "Lower Manhattan",
+    "neighborhood": "Lower Manhattan",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/1999695589338",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of Hamilton's Manhattan haunts — his law office, dueling ground proxies, and the Trinity Church grave site — with political and financial history woven in."
+  },
+  {
+    "id": "nyac-2026-12-12-italian-village",
+    "name": "The Italian Village: Uncovering Greenwich Village's Forgotten Italian Roots",
+    "dateISO": "2026-12-12T12:00:00",
+    "time": "12:00 PM",
+    "venue": "Greenwich Village",
+    "neighborhood": "Greenwich Village",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953011429",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of the Italian immigrant neighborhood that predated the bohemian Greenwich Village — the remaining storefronts, social clubs, and food institutions that survived gentrification."
+  },
+  {
+    "id": "nyac-2026-12-12-christmas-carol",
+    "name": "Charles Dickens' A Christmas Carol: Interactive One-Man Performance",
+    "dateISO": "2026-12-12T19:00:00",
+    "time": "7:00 PM",
+    "venue": "NYC venue",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/2005394286294",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "One-man interactive staging of A Christmas Carol — the performer plays all roles and brings the audience inside the story; second performance Dec 18."
+  },
+  {
+    "id": "nyac-2026-12-12-woolworth-regular",
+    "name": "Exclusive Tour Inside the Woolworth Building: NYC's Cathedral of Commerce",
+    "dateISO": "2026-12-12T10:00:00",
+    "time": "10:00 AM (weekend slots)",
+    "venue": "Woolworth Building",
+    "neighborhood": "Lower Manhattan",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/1981585342101",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Access to the Woolworth Building's normally closed upper floors — terra cotta mosaics, the original banking hall, and history of Cass Gilbert's 1913 skyscraper. Recurring weekends."
+  },
+  {
+    "id": "nyac-2026-12-13-neirs-tavern",
+    "name": "Exclusive Tour & Brunch @ Neir's Tavern: NYC's Oldest Tavern",
+    "dateISO": "2026-12-13T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Neir's Tavern",
+    "neighborhood": "Woodhaven, Queens",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2003913249473",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Before-hours tour and brunch inside Neir's Tavern, which opened in 1829 and appeared in Goodfellas — the owner walks through 190+ years of Queens history and narrow escapes from demolition."
+  },
+  {
+    "id": "nyac-2026-12-13-chinatown-crawl",
+    "name": "The Secret Eats of Chinatown Food Crawl",
+    "dateISO": "2026-12-13T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Chinatown, Manhattan",
+    "neighborhood": "Chinatown",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953013435",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Guided food crawl through Chinatown's off-menu back kitchens and stalls — regional Chinese cuisines beyond the tourist path, with stops at a live seafood market and bubble tea master."
+  },
+  {
+    "id": "nyac-2026-12-13-battle-brooklyn",
+    "name": "Tracing the Battle of Brooklyn: A Revolutionary War Battlefield Walk",
+    "dateISO": "2026-12-13T12:00:00",
+    "time": "12:00 PM",
+    "venue": "Prospect Park / Park Slope, Brooklyn",
+    "neighborhood": "Park Slope, Brooklyn",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2003011240540",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of the 1776 Battle of Brooklyn's actual terrain in Prospect Park and surrounding streets — the largest battle of the Revolutionary War and the event that almost ended the American cause."
+  },
+  {
+    "id": "nyac-2026-12-13-parlor-jazz",
+    "name": "Secret Parlor Jazz: Home-Cooked Tunes & BBQ Dinner on the Upper East Side",
+    "dateISO": "2026-12-13T14:00:00",
+    "time": "2:00 PM (recurring Sundays)",
+    "venue": "Private home, Upper East Side",
+    "neighborhood": "Upper East Side",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/1996989633752",
+    "category": "music_nightlife",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Jazz in a private Upper East Side parlor with home-cooked BBQ — 20-person capacity; recurring every Sunday. Dec 13, 20, and 27 all available."
+  },
+  {
+    "id": "nyac-2026-12-16-explorers-club",
+    "name": "Behind-the-Scenes Tour @ The Explorers Club's 1910 Clubhouse",
+    "dateISO": "2026-12-16T18:30:00",
+    "time": "6:30 PM",
+    "venue": "The Explorers Club",
+    "neighborhood": "Upper East Side",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/2004777734170",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Private evening tour of the Explorers Club's 1910 Tudor mansion — expedition flags, Antarctic sledges, taxidermy from past expeditions, and the club's archive of 100+ years of exploration."
+  },
+  {
+    "id": "nyac-2026-12-18-lincoln-center",
+    "name": "Behind-the-Scenes @ Lincoln Center: Extended Tour Inside Iconic Halls",
+    "dateISO": "2026-12-18T14:45:00",
+    "time": "2:45 PM",
+    "venue": "Lincoln Center",
+    "neighborhood": "Upper West Side",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953017447",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Extended backstage tour of Lincoln Center — dressing rooms, the loading dock flyways of the Met Opera, acoustic design secrets, and the story of the neighborhood demolition that built the complex."
+  },
+  {
+    "id": "nyac-2026-12-18-society-of-illustrators",
+    "name": "Inside the Society of Illustrators: Norman Rockwell Painting to Archives",
+    "dateISO": "2026-12-18T15:00:00",
+    "time": "3:00 PM",
+    "venue": "Society of Illustrators",
+    "neighborhood": "Upper East Side",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953024468",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Private tour of the Society of Illustrators' clubhouse, permanent collection, and working archives — a Norman Rockwell original, century of satirical magazine illustration, and bar built from an old galleon."
+  },
+  {
+    "id": "nyac-2026-12-18-christmas-carol-2",
+    "name": "Charles Dickens' A Christmas Carol: Interactive One-Man Performance (Second Show)",
+    "dateISO": "2026-12-18T19:00:00",
+    "time": "7:00 PM",
+    "venue": "NYC venue",
+    "neighborhood": "NYC",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/2005486883254",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Second performance of the interactive one-man A Christmas Carol — if Dec 12 is sold out, this is the second run."
+  },
+  {
+    "id": "nyac-2026-12-19-brooklyn-heights",
+    "name": "Exploring Brooklyn Heights: Authors, Abolitionism, Amazing Views",
+    "dateISO": "2026-12-19T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Brooklyn Heights Promenade",
+    "neighborhood": "Brooklyn Heights",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2003350280618",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of Brooklyn Heights linking the abolition movement's safe houses, Hart Crane's and Truman Capote's former addresses, and the promenade's secret history as a highway lid."
+  },
+  {
+    "id": "nyac-2026-12-19-jewish-harlem",
+    "name": "Exploring Jewish Harlem",
+    "dateISO": "2026-12-19T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Harlem",
+    "neighborhood": "Harlem",
+    "price": "",
+    "url": "https://nyadventureclub.com/event/1996100492306",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of the century-old Jewish immigrant neighborhood in East Harlem — the synagogues, settlement houses, and food institutions that survive from when this was the largest Jewish community in the city."
+  },
+  {
+    "id": "nyac-2026-12-19-east-river",
+    "name": "Secrets of the East River: NYC's Hidden Infrastructure by Ferry",
+    "dateISO": "2026-12-19T11:30:00",
+    "time": "11:30 AM",
+    "venue": "East River Ferry",
+    "neighborhood": "Various (East River)",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953316341",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Ferry tour of East River infrastructure with a water-history expert — sewer outfall locations, the flood barrier system, forgotten island histories, and what's under the FDR Drive."
+  },
+  {
+    "id": "nyac-2026-12-20-brooklyn-heights-twilight",
+    "name": "Brooklyn Heights at Twilight: The Weird, Wonderful, and In-Between",
+    "dateISO": "2026-12-20T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Brooklyn Heights",
+    "neighborhood": "Brooklyn Heights",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953054558",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Twilight version of the Brooklyn Heights tour focused on the strange and liminal: the building that survived the BQE on stilts, the tiny alley neighborhood, and Henry Ward Beecher's scandals."
+  },
+  {
+    "id": "nyac-2026-12-27-park-slope-mansions",
+    "name": "Exploring the Grand Mansions & Hidden Histories of Park Slope",
+    "dateISO": "2026-12-27T12:00:00",
+    "time": "12:00 PM",
+    "venue": "Park Slope, Brooklyn",
+    "neighborhood": "Park Slope, Brooklyn",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004953066594",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of Park Slope's Gilded Age brownstone row — the architects, the robber baron families who built them, and the block-by-block stories of the neighborhood's slide and return."
+  },
+  {
+    "id": "nyac-2027-01-29-port-wine-wavertree",
+    "name": "Port Wine Tasting & Tour Aboard the Historic Ship Wavertree",
+    "dateISO": "2027-01-29T18:30:00",
+    "time": "6:30 PM",
+    "venue": "Ship Wavertree, South Street Seaport",
+    "neighborhood": "South Street Seaport",
+    "price": "",
+    "url": "https://www.nyadventureclub.com/event/2004867990271",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Evening port tasting aboard the 1885 iron sailing ship Wavertree at South Street Seaport — guided flight of ports with the ship's history and a tour below decks."
+  },
+  {
+    "id": "nypl-exhibition-martha-graham",
+    "name": "Martha Graham: The Mother of Psychological Dance (Exhibition)",
+    "dateISO": "2026-12-08T12:00:00",
+    "time": "Open daily through Jan 2, 2027",
+    "venue": "Library for the Performing Arts, Lincoln Center",
+    "neighborhood": "Upper West Side",
+    "price": "Free",
+    "url": "https://click.email.nypl.org/?qs=ABl7ImQiOjUwNzgsInQiOjYzNTIsInMiOjZ9AAYAAAAACEpH-MSHA4Dko5ZfJGXwmRCQ9CYKRGjLahyggKz3IPzERbjS57wiMdUqsSpUM1XnQyoZYURIPLA_47_3iUQubxqtHIF1",
+    "category": "art_exhibitions",
+    "source": "NYPL",
+    "via": [
+      "NYPL Connect"
+    ],
+    "why": "Large-scale exhibition on Martha Graham drawing from the Jerome Robbins Dance Division archive — Isamu Noguchi set pieces and Graham-designed costumes on display; extended through Jan 2."
+  },
+  {
+    "id": "nypl-exhibition-declaring-america",
+    "name": "Declaring America: 1776 and Beyond (Exhibition)",
+    "dateISO": "2026-12-08T10:00:00",
+    "time": "Open daily through Jan 10, 2027",
+    "venue": "Stephen A. Schwarzman Building (5th Ave & 42nd St)",
+    "neighborhood": "Midtown",
+    "price": "Free",
+    "url": "https://click.email.nypl.org/?qs=ABl7ImQiOjUwNzgsInQiOjYzNTIsInMiOjZ9AAYAAAAACEpH-MSJWM1baVuy2lZTTzarN0YXgCUsKYmsrWc9d7gZHdC45uUm3bJoB-kCvaz2_ZowFyP0bsztPHy9tVBxmF8389Rs",
+    "category": "art_exhibitions",
+    "source": "NYPL",
+    "via": [
+      "NYPL Connect"
+    ],
+    "why": "Broadsides, founding documents, protest ephemera, and artworks from NYPL, the Schomburg Center, and Library for the Performing Arts spanning multiple galleries at the Schwarzman Building; through Jan 10."
+  },
+  {
+    "id": "nypl-holiday-displays-2026",
+    "name": "Holiday Displays at the Stephen A. Schwarzman Building (A Dickens Christmas + more)",
+    "dateISO": "2026-12-08T10:00:00",
+    "time": "Open daily through Jan 3, 2027",
+    "venue": "Stephen A. Schwarzman Building (5th Ave & 42nd St)",
+    "neighborhood": "Midtown",
+    "price": "Free",
+    "url": "https://click.email.nypl.org/?qs=ABl7ImQiOjUwNzgsInQiOjYzNTIsInMiOjZ9AAYAAAAACEpH-MRyt_hZLF8FPjIjEq2jkyH9_A_NMCLY5pFTK4Oy3WDEMRznPSucyHV3OJ0uKeCanDA96cZSqC99oZ1_-k3TvXRh",
+    "category": "art_exhibitions",
+    "source": "NYPL",
+    "via": [
+      "NYPL Connect"
+    ],
+    "why": "Astor Hall has the 22-foot Christmas tree and an 18th-century brass Hanukkah lamp; third floor features A Dickens Christmas and holiday greeting card collection from the Picture Collection; through Jan 3."
+  },
+  {
+    "id": "archleague-2026-12-17-design-work-city",
+    "name": "Design Work in the City: Listening Session with NYC Cultural Affairs Commissioner Diya Vij",
+    "dateISO": "2026-12-17T18:00:00",
+    "time": "6:00 PM",
+    "venue": "The Architectural League of New York",
+    "neighborhood": "NYC",
+    "price": "Free",
+    "url": "https://www.eventbrite.com/e/design-work-in-the-city-listening-session-with-nyc-cultural-affairs-tickets-2004973133615",
+    "category": "talks_lectures",
+    "source": "The Architectural League",
+    "via": [
+      "The Architectural League"
+    ],
+    "why": "The Architectural League and Public Design Alliance convene a listening session with DCLA Commissioner Diya Vij on social infrastructure, arts/culture as civic connective tissue, and the challenges facing NYC's creative workforce. Advance registration required."
+  },
+  {
+    "id": "archleague-2026-12-15-new-city-critics",
+    "name": "New City Critics 2026–27 Launch: Place Perspectives (with Open House New York)",
+    "dateISO": "2026-12-15T18:00:00",
+    "time": "6:00 PM",
+    "venue": "151 Lafayette Street, Floor 5",
+    "neighborhood": "Tribeca/SoHo",
+    "price": "Free with RSVP",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScAI0n-WubuKpt_4Cxd7HGPXmfa-t3cwBoOovJAexJskWA3Cw/viewform",
+    "category": "talks_lectures",
+    "source": "Urban Omnibus / The Architectural League",
+    "via": [
+      "Urban Omnibus"
+    ],
+    "why": "Celebratory launch of the first batch of essays from this year's New City Critics cohort, covering six NYC places in transition — in collaboration with Open House New York."
+  },
+  {
+    "id": "nypl-meg-booker-dec9",
+    "name": "Meg Booker on the Noyes School of Rhythm",
+    "dateISO": "2026-12-09",
+    "time": "1:00 PM",
+    "venue": "Library for the Performing Arts",
+    "neighborhood": "Lincoln Center",
+    "price": "Free",
+    "url": "https://www.nypl.org/events",
+    "category": "talks_lectures",
+    "source": "NYPL",
+    "via": "email"
+  },
+  {
+    "id": "nypl-suburbia-screening-dec14",
+    "name": "Library Film Club: Suburbia (1983) 16mm Screening",
+    "dateISO": "2026-12-14",
+    "time": "6:00 PM",
+    "venue": "Library for the Performing Arts",
+    "neighborhood": "Lincoln Center",
+    "price": "Free",
+    "url": "https://www.nypl.org/events",
+    "category": "film_screenings",
+    "source": "NYPL",
+    "via": "email"
+  },
+  {
+    "id": "cfa-nowicki-exhibition",
+    "name": "Humanist Modernity: Maciej and Stanisława Nowicki",
+    "dateISO": "2026-12-08",
+    "time": "Gallery hours",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "Free",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNjQsInQiOjc3MjcsInMiOjd9AAcAAAAACZjFag7tsF543OOu2_AVP7U5KbjxzggcVKZGynV3NaIHRDDoPVn_HnRDOKGLKx_vfJeATCI3pRDNa52X_dr8gQpmGuBB",
+    "category": "art_exhibitions",
+    "source": "AIANY",
+    "via": "email",
+    "why": "On view through March 27, 2027"
+  },
+  {
+    "id": "cfa-dark-matter-exhibition",
+    "name": "Dark Matter U: Justice, Pedagogy, Design",
+    "dateISO": "2026-12-08",
+    "time": "Gallery hours",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "Free",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNjQsInQiOjc3MjcsInMiOjd9AAcAAAAACZjFag7wzyLBIFUwxU1QQxyVyHK_MYTc6cI0eGSMAW6iLp4a5-p1rRPPdYbGqSLwvTZONsJPmRy-ZLPiErcqVrtEzTI",
+    "category": "art_exhibitions",
+    "source": "AIANY",
+    "via": "email",
+    "why": "On view through March 27, 2027"
+  },
+  {
+    "id": "cfa-why-design-exhibition",
+    "name": "Why Design?",
+    "dateISO": "2026-12-08",
+    "time": "Gallery hours",
+    "venue": "Center for Architecture",
+    "neighborhood": "Greenwich Village",
+    "price": "Free",
+    "url": "https://click.email.aiany.org/?qs=ABl7ImQiOjUwNjQsInQiOjc3MjcsInMiOjd9AAcAAAAACZjFag7zRd6zr0EbbzeYdGEMy7S8eq5Sul19Kl3Q1U9g2sA83qMq91XaE0vxKiyc-Axm8XjZicgGnRux4kvVH1QETorj",
+    "category": "art_exhibitions",
+    "source": "AIANY",
+    "via": "email",
+    "why": "On view through January 2, 2027"
+  },
+  {
+    "id": "mas-grand-central-tour",
+    "name": "MAS Grand Central Terminal Tour",
+    "dateISO": "2026-12-13",
+    "time": "Multiple times",
+    "venue": "Grand Central Terminal",
+    "neighborhood": "Midtown East",
+    "price": "Paid (member discounts available)",
+    "url": "https://www.mas.org/tours",
+    "category": "tours_experiences",
+    "source": "MAS",
+    "via": "email",
+    "why": "Recurring in-person docent-led tour of Grand Central Terminal; mostly indoors"
+  },
+  {
+    "id": "bb-collage-cards-dec19",
+    "name": "Collage Greeting Cards Workshop",
+    "dateISO": "2026-12-19",
+    "time": "TBD (see website)",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Prospect Heights",
+    "price": "Paid",
+    "url": "https://brooklynbrainery.com/courses/collage-greeting-cards",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": "email"
+  },
+  {
+    "id": "bb-gouache-dec19",
+    "name": "Introduction to Gouache Painting",
+    "dateISO": "2026-12-19",
+    "time": "TBD (see website)",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Prospect Heights",
+    "price": "Paid",
+    "url": "https://brooklynbrainery.com/courses/introduction-to-gouache-painting",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": "email"
+  },
+  {
+    "id": "bb-improv-dec19",
+    "name": "Improv for Communication Skills",
+    "dateISO": "2026-12-19",
+    "time": "TBD (see website)",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Prospect Heights",
+    "price": "Paid",
+    "url": "https://brooklynbrainery.com/courses/improv-for-communication-skills",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": "email"
   }
 ]

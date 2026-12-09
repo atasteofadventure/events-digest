@@ -1,38 +1,6 @@
 {
-  "generated": "2026-12-02T16:55:10.338Z",
+  "generated": "2026-12-09T05:58:33.368Z",
   "events": [
-    {
-      "id": "feed-fort-greene-park-conservancy-2026-12-05-fort-greene-tree-lighting",
-      "name": "Fort Greene Tree Lighting",
-      "dateISO": "2026-12-05T16:00:00",
-      "time": "4:00 PM",
-      "venue": "Fort Greene Park Conservancy",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.fortgreenepark.org/calendar/annual-tree-lighting-2026",
-      "category": "miscellaneous",
-      "source": "Fort Greene Park Conservancy",
-      "via": [
-        "feed: Fort Greene Park Conservancy"
-      ],
-      "why": "Mark your calendars and join us for the 12th Annual Tree Lighting Ceremony in partnership with Myrtle Avenue Brooklyn Partnership. Meet us at Myrtle Ave and St Edwards Street entrance on Saturday…"
-    },
-    {
-      "id": "feed-fort-greene-park-conservancy-2026-12-07-meet-fort-greene-park-s-urban-park-range",
-      "name": "Meet Fort Greene Park's Urban Park Rangers",
-      "dateISO": "2026-12-07T15:00:00",
-      "time": "3:00 PM",
-      "venue": "Fort Greene Park Conservancy",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.fortgreenepark.org/calendar/urbanparkrangers120726",
-      "category": "miscellaneous",
-      "source": "Fort Greene Park Conservancy",
-      "via": [
-        "feed: Fort Greene Park Conservancy"
-      ],
-      "why": "Join the Urban Park Rangers as we do firebuilding demonstrations, discuss history, answer your questions, and more! No registration required."
-    },
     {
       "id": "feed-fort-greene-park-conservancy-2026-12-12-volunteer-day-leaf-no-trace",
       "name": "Volunteer Day: Leaf No Trace",
@@ -64,54 +32,6 @@
         "feed: Fort Greene Park Conservancy"
       ],
       "why": "Join NYC Parks in the holiday tradition of recycling your Christmas tree. We’ll chip your tree into wood chips to nourish trees and make NYC even greener. Drop off your tree at the Myrtle Ave and…"
-    },
-    {
-      "id": "feed-gowanus-dredgers-2026-12-02-the-boathouse-jam-winter-edition",
-      "name": "The Boathouse Jam: Winter Edition",
-      "dateISO": "2026-12-02T18:00:00",
-      "time": "6:00 PM",
-      "venue": "Gowanus Dredgers Canoe Club Boathouse, 165 2nd St, Brooklyn, NY, 11231, United States",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://gowanusdredgers.org/event/the-boathouse-jam-winter-edition/2026-12-02/",
-      "category": "music_nightlife",
-      "source": "Gowanus Dredgers",
-      "via": [
-        "feed: Gowanus Dredgers"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-gowanus-dredgers-2026-12-05-refuge-with-nora-almeida-alma-hutter-and",
-      "name": "Refuge with Nora Almeida, Alma Hutter, and Mattie Brubaker",
-      "dateISO": "2026-12-05T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Gowanus Dredgers Canoe Club Boathouse, 165 2nd St, Brooklyn, NY, 11231, United States",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://gowanusdredgers.org/event/refuge-with-nora-almeida-alma-hutter-and-mattie-brubaker/",
-      "category": "art_exhibitions",
-      "source": "Gowanus Dredgers",
-      "via": [
-        "feed: Gowanus Dredgers"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-gowanus-dredgers-2026-12-06-2026-end-of-season-dredgers-party",
-      "name": "2026 End of Season Dredgers Party",
-      "dateISO": "2026-12-06T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Gowanus Dredgers Canoe Club Boathouse, 165 2nd St, Brooklyn, NY, 11231, United States",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://gowanusdredgers.org/event/2026-end-of-season-dredgers-party/",
-      "category": "sports_fitness",
-      "source": "Gowanus Dredgers",
-      "via": [
-        "feed: Gowanus Dredgers"
-      ],
-      "why": ""
     },
     {
       "id": "feed-gowanus-dredgers-2026-12-16-the-boathouse-jam-winter-edition",
@@ -194,20 +114,258 @@
       "why": ""
     },
     {
-      "id": "feed-ny-mycological-society-2026-12-05-nyms-pop-up-walk-inwood-hill-park-manhat",
-      "name": "NYMS pop-up walk, Inwood Hill Park, Manhattan, Saturday, December 5th",
-      "dateISO": "2026-12-05T11:00:00",
-      "time": "11:00 AM",
-      "venue": "Inwood Hill Park, Isham Street & Seaman Ave, New York, NY, New York, NY, 10034",
+      "id": "feed-gowanus-dredgers-2027-03-03-the-boathouse-jam-winter-edition",
+      "name": "The Boathouse Jam: Winter Edition",
+      "dateISO": "2027-03-03T18:00:00",
+      "time": "6:00 PM",
+      "venue": "Gowanus Dredgers Canoe Club Boathouse, 165 2nd St, Brooklyn, NY, 11231, United States",
       "neighborhood": "",
       "price": "",
-      "url": "https://www.newyorkmyc.org/event/nyms-pop-up-walk-inwood-hill-park-manhattan-saturday-december-5th/",
-      "category": "tours_experiences",
-      "source": "NY Mycological Society",
+      "url": "https://gowanusdredgers.org/event/the-boathouse-jam-winter-edition/2027-03-03/",
+      "category": "music_nightlife",
+      "source": "Gowanus Dredgers",
       "via": [
-        "feed: NY Mycological Society"
+        "feed: Gowanus Dredgers"
       ],
-      "why": "Join us for a walk in Inwood Hill Park, Manhattan this Saturday, December 5th. In Inwood, two winters ago we found Lamproderma nigrescens a myxomycete that had not been observed east of the Rockies…"
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-18-simple-plywood-storage",
+      "name": "Simple Plywood Storage",
+      "dateISO": "2027-01-18T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2026-12-23-carve-your-ornaments-kids-you",
+      "name": "Carve Your Ornaments - Kids + You",
+      "dateISO": "2026-12-23T14:00:00",
+      "time": "2:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-09-furniture-making-step-stool-jan",
+      "name": "Furniture Making: Step Stool JAN",
+      "dateISO": "2027-01-09T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-12-lathe-101",
+      "name": "Lathe 101",
+      "dateISO": "2027-01-12T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-04-router-101-cutting-board",
+      "name": "Router 101 - Cutting Board",
+      "dateISO": "2027-01-04T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2026-12-14-hand-tools-mallet",
+      "name": "Hand Tools: Mallet",
+      "dateISO": "2026-12-14T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-11-tiny-box-in-two-days",
+      "name": "Tiny Box in Two Days",
+      "dateISO": "2027-01-11T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2026-12-14-2-furniture-making-table-kj",
+      "name": "#2 Furniture Making: Table - KJ",
+      "dateISO": "2026-12-14T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2026-12-20-wood-shop-basics-coat-hanger-bc",
+      "name": "Wood Shop Basics - Coat Hanger BC",
+      "dateISO": "2026-12-20T14:00:00",
+      "time": "2:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-11-2-start-woodworking-cutting-board-kj",
+      "name": "#2 Start Woodworking - Cutting Board KJ",
+      "dateISO": "2027-01-11T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-13-bowls-level-ii",
+      "name": "Bowls - Level II",
+      "dateISO": "2027-01-13T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-10-2-furniture-making-table-sc",
+      "name": "#2 Furniture Making: Table - SC",
+      "dateISO": "2027-01-10T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-08-1-start-woodworking-cutting-board-kj",
+      "name": "#1 Start Woodworking - Cutting Board KJ",
+      "dateISO": "2027-01-08T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2026-12-13-wood-shop-basics-chopping-block-bc",
+      "name": "Wood Shop Basics - Chopping Block - BC",
+      "dateISO": "2026-12-13T14:00:00",
+      "time": "2:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
     },
     {
       "id": "feed-makeville-studio-2026-12-21-tiny-box-in-two-days",
@@ -244,9 +402,26 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2026-12-20-wood-shop-basics-coat-hanger-bc",
-      "name": "Wood Shop Basics - Coat Hanger BC",
-      "dateISO": "2026-12-20T14:00:00",
+      "id": "feed-makeville-studio-2026-12-12-1-holiday-turning",
+      "name": "#1 Holiday Turning",
+      "dateISO": "2026-12-12T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-09-decorative-boxes-intermediate",
+      "name": "Decorative Boxes: Intermediate",
+      "dateISO": "2027-01-09T14:00:00",
       "time": "2:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -261,44 +436,10 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2026-12-02-wood-shop-basics-utensils",
-      "name": "Wood Shop Basics - Utensils",
-      "dateISO": "2026-12-02T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-10-carve-your-ornaments",
-      "name": "Carve Your Ornaments",
-      "dateISO": "2026-12-10T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-11-2-start-woodworking-cutting-board-kj",
-      "name": "#2 Start Woodworking - Cutting Board KJ",
-      "dateISO": "2027-01-11T19:00:00",
-      "time": "7:00 PM",
+      "id": "feed-makeville-studio-2027-01-10-plant-stand-workshop-bc",
+      "name": "Plant Stand Workshop - BC",
+      "dateISO": "2027-01-10T14:00:00",
+      "time": "2:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
       "price": "",
@@ -329,9 +470,60 @@
       "why": ""
     },
     {
+      "id": "feed-makeville-studio-2027-01-11-bowls-for-beginners",
+      "name": "Bowls for Beginners",
+      "dateISO": "2027-01-11T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
       "id": "feed-makeville-studio-2027-01-06-carving-for-beginners",
       "name": "Carving for Beginners",
       "dateISO": "2027-01-06T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-13-wood-shop-basics-chopping-block-my",
+      "name": "Wood Shop Basics: Chopping Block - MY",
+      "dateISO": "2027-01-13T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-07-1-furniture-making-table-kj",
+      "name": "#1 Furniture Making: Table - KJ",
+      "dateISO": "2027-01-07T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -363,94 +555,9 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2026-12-06-wood-shop-basics-candle-holders-sc",
-      "name": "Wood Shop Basics - Candle Holders SC",
-      "dateISO": "2026-12-06T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-07-1-furniture-making-table-kj",
-      "name": "#1 Furniture Making: Table - KJ",
-      "dateISO": "2027-01-07T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-12-1-holiday-turning",
-      "name": "#1 Holiday Turning",
-      "dateISO": "2026-12-12T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-04-router-101-cutting-board",
-      "name": "Router 101 - Cutting Board",
-      "dateISO": "2027-01-04T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-07-1-furniture-making-table-kj",
-      "name": "#1 Furniture Making: Table - KJ",
-      "dateISO": "2026-12-07T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-12-lathe-101",
-      "name": "Lathe 101",
-      "dateISO": "2027-01-12T19:00:00",
+      "id": "feed-makeville-studio-2026-12-10-carve-your-ornaments",
+      "name": "Carve Your Ornaments",
+      "dateISO": "2026-12-10T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -468,295 +575,6 @@
       "id": "feed-makeville-studio-2027-01-18-intro-to-hand-tools-mallet",
       "name": "Intro to Hand Tools: Mallet",
       "dateISO": "2027-01-18T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-23-carve-your-ornaments-kids-you",
-      "name": "Carve Your Ornaments - Kids + You",
-      "dateISO": "2026-12-23T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-14-hand-tools-mallet",
-      "name": "Hand Tools: Mallet",
-      "dateISO": "2026-12-14T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-10-2-furniture-making-table-sc",
-      "name": "#2 Furniture Making: Table - SC",
-      "dateISO": "2027-01-10T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-11-tiny-box-in-two-days",
-      "name": "Tiny Box in Two Days",
-      "dateISO": "2027-01-11T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-07-simple-plywood-boxes",
-      "name": "Simple Plywood Boxes",
-      "dateISO": "2026-12-07T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-09-decorative-boxes-intermediate",
-      "name": "Decorative Boxes: Intermediate",
-      "dateISO": "2027-01-09T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-08-1-start-woodworking-cutting-board-kj",
-      "name": "#1 Start Woodworking - Cutting Board KJ",
-      "dateISO": "2027-01-08T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-06-2-start-woodworking-cutting-board-sc",
-      "name": "#2 Start Woodworking: Cutting Board SC",
-      "dateISO": "2026-12-06T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-13-wood-shop-basics-chopping-block-my",
-      "name": "Wood Shop Basics: Chopping Block - MY",
-      "dateISO": "2027-01-13T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-09-furniture-making-step-stool-jan",
-      "name": "Furniture Making: Step Stool JAN",
-      "dateISO": "2027-01-09T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-13-bowls-level-ii",
-      "name": "Bowls - Level II",
-      "dateISO": "2027-01-13T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-05-1-start-woodworking-cutting-board",
-      "name": "#1 Start Woodworking: Cutting Board",
-      "dateISO": "2026-12-05T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-18-simple-plywood-storage",
-      "name": "Simple Plywood Storage",
-      "dateISO": "2027-01-18T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-10-plant-stand-workshop-bc",
-      "name": "Plant Stand Workshop - BC",
-      "dateISO": "2027-01-10T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-14-2-furniture-making-table-kj",
-      "name": "#2 Furniture Making: Table - KJ",
-      "dateISO": "2026-12-14T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2026-12-13-wood-shop-basics-serving-board-bc",
-      "name": "Wood Shop Basics - Serving Board - BC",
-      "dateISO": "2026-12-13T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-11-bowls-for-beginners",
-      "name": "Bowls for Beginners",
-      "dateISO": "2027-01-11T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -851,221 +669,6 @@
       "why": ""
     },
     {
-      "id": "feed-club-free-time-2026-12-02-exploring-the-mathematical-ideas-behind-",
-      "name": "Exploring the Mathematical Ideas Behind the Words of M.C. Escher",
-      "dateISO": "2026-12-02T16:00:00",
-      "time": "4:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2026-12-02/event/773101",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "Dr. Jurgen Richter-Gebert, Professor of Geometry and Visualization at Technical University Munich, leads a tour of the interactive installations created for the exhibition Mathematics and the Art of…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-02-quiet-reading-meet-up",
-      "name": "Quiet Reading Meet Up",
-      "dateISO": "2026-12-02T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-02/event/771409",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-02-award-winning-podcast-host-shares-her-ne",
-      "name": "Award-Winning Podcast Host Shares Her New Book",
-      "dateISO": "2026-12-02T19:00:00",
-      "time": "7:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-02/event/772435",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "An event celebrating the release of Simple Acts of Care: How to Help When Loved Ones Are Hurting, with the author, Natalie Silverstein. She will be joined in conversation by Meghan Riordan…",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-02-exploring-the-mathematical-ideas-behind-",
-      "name": "Exploring the Mathematical Ideas Behind the Words of M.C. Escher",
-      "dateISO": "2026-12-02T19:00:00",
-      "time": "7:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2026-12-02/event/773104",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "Dr. Jurgen Richter-Gebert, Professor of Geometry and Visualization at Technical University Munich, leads a tour of the interactive installations created for the exhibition Mathematics and the Art of…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-03-reflecting-on-2026-in-music-with-grammy-",
-      "name": "Reflecting on 2026 in Music with GRAMMY-Nominated Writer & More",
-      "dateISO": "2026-12-03T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-03/event/773146",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "A panel discussion about the music, the artists, and the moments that shaped jazz in 2026. Joining the panel this year will be WRTI's editorial director Nate Chinen, writer, podcaster, DJ, and…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-03-sculptural-public-installation-artist-di",
-      "name": "Sculptural & Public Installation Artist Discusses His New Monograph with Molly Ringwald",
-      "dateISO": "2026-12-03T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-03/event/772522",
-      "category": "art_exhibitions",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "On the occasion of the release of Will Ryman’s monograph the artist will be in conversation with actress, writer, and catalogue contributor.",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-03-end-of-year-literary-fiction-celebration",
-      "name": "End-of-Year Literary Fiction Celebration: Author Panel, Giveaways, & More (with Valeria Luiselli, Douglas Stewart, & Vincent Yu) (In Person AND Online!)",
-      "dateISO": "2026-12-03T18:30:00",
-      "time": "6:30 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-03/event/771334",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "Isaac Fitzgerald chats with the authors of the year's buzziest fiction at this literary wrap party. Literary fiction is having a moment. Page-turning drama, unforgettable characters, well-crafted…",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-04-expert-discusses-literary-figure-nbsp-ar",
-      "name": "Expert Discusses Literary Figure Arthur Szyk's Body of Art",
-      "dateISO": "2026-12-04T14:00:00",
-      "time": "2:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-04/event/771835",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "Irvin Ungar, considered the foremost expert on Polish Jewish artist and illustrator Arthur Szyk, explores his life and legacy. Drawing from an extensive collection of Szyk’s work—the largest…",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-07-art-scholar-discusses-crises-confronting",
-      "name": "Art Scholar Discusses Crises Confronting the Contemporary Art School",
-      "dateISO": "2026-12-07T18:30:00",
-      "time": "6:30 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-07/event/769780",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "Michael Stone-Richards speaks on the unfinished conversation on--and the crisis of--art pedagogy and the art school today. Richards is the Executive Director of the DDD Detroit Independent Study…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-08-award-winning-arts-scholar-discusses-art",
-      "name": "Award-Winning Arts Scholar Discusses Artist Lotty Rosenfeld",
-      "dateISO": "2026-12-08T15:00:00",
-      "time": "3:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2026-12-08/event/769783",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "A talk by Julia Bryan-Wilson, professor of contemporary art and LGBTQ+ studies at Columbia University. Bryan-Wilson's award-winning books include Art Workers: Radical Practice in the Vietnam War Era…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-08-artist-nbsp-conversation-on-nbsp-storyte",
-      "name": "Artist Conversation on Storytelling, Materiality, & the Emotional Resonance of Form.",
-      "dateISO": "2026-12-08T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-08/event/772153",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "The evening’s program will feature a conversation between Karon Davis and Thelma Golden, Ford Foundation Director and Chief Curator of the Studio Museum in Harlem.In this conversation, Davis and…"
-    },
-    {
-      "id": "feed-club-free-time-2026-12-08-historians-discuss-the-history-of-techno",
-      "name": "Historians Discuss the History of Technology & Invention in the Middle Ages",
-      "dateISO": "2026-12-08T18:30:00",
-      "time": "6:30 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-08/event/772888",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "A conversation between Elly R. Truitt (Janice and Julian Bers Professor of the History of Science and Department Chair, Department of the History and Sociology of Science, University of…",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-08-street-photographers-discuss-new-book-do",
-      "name": "Street Photographers Discuss New Book Documenting Moments of Connection between Communities",
-      "dateISO": "2026-12-08T19:00:00",
-      "time": "7:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-08/event/769786",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "A special presentation with internationally acclaimed photographers Alex Webb and Rebecca Norris Webb, as they place the new photo book Alex Webb: Walking Blues (2026), into the context of their…",
-      "literary": true
-    },
-    {
       "id": "feed-club-free-time-2026-12-09-dance-scholar-discusses-the-intersection",
       "name": "Dance Scholar Discusses the Intersection of Dance & Women's Suffrage (In Person AND Online!)",
       "dateISO": "2026-12-09T13:00:00",
@@ -1116,6 +719,22 @@
       "literary": true
     },
     {
+      "id": "feed-club-free-time-2026-12-10-tarot-card-discussion-deck-launch-with-a",
+      "name": "Tarot Card Discussion & Deck Launch with Artist & Culture Critic",
+      "dateISO": "2026-12-10T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-gallery-talk/2026-12-10/event/774472",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "A conversation between artist Adam Putnam and writer and cultural critic Jennifer Krasinski. For this event, Putnam and Krasinski will discuss Putnam’s relationship to tarot and its role in relation…"
+    },
+    {
       "id": "feed-club-free-time-2026-12-10-clarice-lispector-retrospective-discussi",
       "name": "Clarice Lispector Retrospective Discussion & Multilingual Reading",
       "dateISO": "2026-12-10T19:00:00",
@@ -1129,8 +748,41 @@
       "via": [
         "feed: Club Free Time"
       ],
-      "why": "Celebrate the birthday of a prize-winning novelist and short story writer and the paperback release of Covert Joy with a reading and a talk aboutLispector’s work.Clarice Lispector was born in 1920 to…",
+      "why": "Celebrate the birthday of a prize-winning novelist and short story writer and the paperback release of Covert Joy with a reading and a talk about Lispector's work.Clarice Lispector was born in 1920…",
       "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2026-12-10-english-black-studies-scholar-launches-h",
+      "name": "English & Black Studies Scholar Launches Her New Book, Flight Lines",
+      "dateISO": "2026-12-10T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-10/event/774838",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Celebrate the release of Flight Lines: A Poetics of Black Space with the author, Elleza Kelley. She will be joined in conversation by Farah Jasmine Griffin and Brent Hayes Edwards.About the book: In…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2026-12-10-entertainment-journalists-cinema-scholar",
+      "name": "Entertainment Journalists & Cinema Scholars Discuss This Year's High Points in Film (+ Reception)",
+      "dateISO": "2026-12-10T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-10/event/774970",
+      "category": "film_screenings",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Film Comment magazine gives its annual overview of contemporary film culture as editors Devika Girish and Clinton Krute are joined by Michael Koresky (Museum of the Moving Image) and Alison Willmore…"
     },
     {
       "id": "feed-club-free-time-2026-12-10-poetry-collection-launch-register-the-mi",
@@ -1200,6 +852,22 @@
       "why": "An informal, group-directed discussion of death with no agenda, objectives or themes. The purpose of Death Cafe is \"to increase awareness of death with a view to helping people make the most of their…"
     },
     {
+      "id": "feed-club-free-time-2026-12-12-internationally-acclaimed-author-and-her",
+      "name": "Internationally-Acclaimed Author and her New Novel",
+      "dateISO": "2026-12-12T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-12/event/775045",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Internationally-Acclaimed Author and her New Novel"
+    },
+    {
       "id": "feed-club-free-time-2026-12-13-child-psychologist-shares-insights-from-",
       "name": "Child Psychologist Shares Insights from Her New Book, Girlhood, Translated",
       "dateISO": "2026-12-13T14:00:00",
@@ -1230,7 +898,7 @@
       "via": [
         "feed: Club Free Time"
       ],
-      "why": "A reading and conversation with about Every Time A Bell Rings by Emily St. James and Lauren Theisen, followed by a film screening.Book synopsis: A fond and nostalgic cultural history of It's a…",
+      "why": "A reading and conversation about Every Time A Bell Rings by Emily St. James and Lauren Theisen, followed by a film screening.Book synopsis: A fond and nostalgic cultural history of It's a Wonderful…",
       "literary": true
     },
     {
@@ -1369,6 +1037,22 @@
       "literary": true
     },
     {
+      "id": "feed-club-free-time-2026-12-17-power-and-modern-fame",
+      "name": "Power and Modern Fame",
+      "dateISO": "2026-12-17T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2026-12-17/event/775048",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Power and Modern Fame"
+    },
+    {
       "id": "feed-club-free-time-2026-12-17-live-onstage-conversation-with-notable-f",
       "name": "Live Onstage Conversation with Notable Figures in Hip-Hop",
       "dateISO": "2026-12-17T19:30:00",
@@ -1435,25 +1119,223 @@
       "literary": true
     },
     {
-      "id": "feed-nyc-resistor-2026-12-02-soldering-workshop-make-an-led-tile",
-      "name": "Soldering Workshop: Make an LED Tile",
-      "dateISO": "2026-12-02T18:00:00",
-      "time": "6:00 PM",
-      "venue": "NYC Resistor",
+      "id": "feed-club-free-time-2027-01-07-peabody-award-winner-shares-his-latest-n",
+      "name": "Peabody Award-Winner Shares His Latest Novel, The Breakup",
+      "dateISO": "2027-01-07T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
       "neighborhood": "",
-      "price": "$97.88",
-      "url": "https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2004867478598",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-07/event/774097",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
       "via": [
-        "feed: NYC Resistor"
+        "feed: Club Free Time"
       ],
-      "why": "Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder"
+      "why": "Kurt Andersen, co-founder of Spy magazine and former editor of New York, will be speaking about his fifth novel, The Breakup. It tells a dystopian tale, set in 2045, after America has survived a…",
+      "literary": true
     },
     {
-      "id": "feed-nyc-resistor-2026-12-03-public-craft-night-mondays-and-thursdays",
+      "id": "feed-club-free-time-2027-01-08-2026-bird-of-the-year-awards-live-readin",
+      "name": "2026 Bird of the Year Awards: Live Reading + Photography Showcase",
+      "dateISO": "2027-01-08T17:00:00",
+      "time": "5:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talk/2027-01-08/event/774466",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Celebrate the Bird of the Year Awards with naturalist Keith Michael. During the awards, Keith Michael, local photographer and bird enthusiast, will showcase his beautiful photography of NYC birds…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-12-keeping-up-with-your-2027-new-year-s-res",
+      "name": "Keeping Up with Your 2027 New Year's Resolutions",
+      "dateISO": "2027-01-12T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-12/event/774814",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Marketing executive turned author Jobert E. Abueva will go over the origin story of The Janus Plan, provide an overview of the six steps, and walk you through a quick exercise in walking this new…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-14-exploring-the-changing-role-of-the-archi",
+      "name": "Exploring the Changing Role of the Architect through History",
+      "dateISO": "2027-01-14T19:30:00",
+      "time": "7:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2027-01-14/event/774106",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Tomas Rossant, Design Principal and founding principal of Ennead Architects, leads a provocative exploration of architecture's past, present, and future. Drawing on his firm's work, Tomas will trace…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-15-prize-winning-photographer-discusses-her",
+      "name": "Prize-Winning Photographer DIscusses Her New Book of Photos (+ Signing)",
+      "dateISO": "2027-01-15T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-15/event/775039",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Yolanda del Amo celebrates her new book, Archipelago. She will be in conversation with Jean Dykstra, followed by a signing. Staged photographs address the social constructions that define how people…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-16-death-cafe-discussion-group",
+      "name": "Death Cafe Discussion Group",
+      "dateISO": "2027-01-16T15:30:00",
+      "time": "3:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-16/event/774181",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "An informal, group-directed discussion of death with no agenda, objectives or themes. The purpose of Death Cafe is \"to increase awareness of death with a view to helping people make the most of their…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-19-national-book-award-winning-poet-s-work-",
+      "name": "National Book Award-Winning Poet's Work: Reading & Analyzing Frank O'Hara",
+      "dateISO": "2027-01-19T14:30:00",
+      "time": "2:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-club/2027-01-19/event/774697",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Poetry enthusiasts unpack how poetry expresses meaning and makes readers feel emotions differently through an informal group discussion. Each session focuses on the life and work of a New York poet…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-21-artists-discuss-new-work-nbsp-of-digital",
+      "name": "Artists Discuss New Work of Digital Photography, Tactile Objects, & Mixed Media",
+      "dateISO": "2027-01-21T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-21/event/774112",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Unseen Crucible is an artistic interpretation of a visual artist at the frontier of loss. Utilizing an intensive process of digital photography, tactile objects, and mixed media, portraitist…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-25-comedian-author-tv-historian-discusses-h",
+      "name": "Comedian, Author, & TV Historian Discusses His New Book on Johnny Carson",
+      "dateISO": "2027-01-25T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-25/event/774115",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "An evening with Mark Malkoff as he discusses his bestselling book, Love Johnny Carson: One Obsessive Fan's Journey to Find the Genius Behind the Legend. Drawing on years of meticulous research and…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-26-new-york-times-featured-writer-shares-he",
+      "name": "New York Times-Featured Writer Shares Her New Book",
+      "dateISO": "2027-01-26T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-26/event/775036",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Award-winning artist Molly Crabapple discusses her new book, Here Where We Live is Our Country, which brings to life the extraordinary story of the secular Jewish Labor Bund.Through vivid portraits…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-26-vogue-food-wine-food-network-magazine-fo",
+      "name": "Vogue, Food & Wine, & Food Network Magazine Food Stylists Discuss Their Craft",
+      "dateISO": "2027-01-26T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-26/event/774118",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "A conversation with three professionals who transform food into compelling images. Victoria Granof is a legendary food stylist whose career began with a decade-long collaboration with the late Irving…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-27-archaeology-scholar-explores-mercantile-",
+      "name": "Archaeology Scholar Explores Mercantile Trade in the Mediterranean & Climate Change",
+      "dateISO": "2027-01-27T18:30:00",
+      "time": "6:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2027-01-27/event/774124",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "At Kommos in Crete, excavations uncovered one of the great ancient maritime hubs of the Mediterranean. Today it is threatened by climate change. Research indicates its role as the Minoan port to 18th…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-29-curator-discusses-andy-warhol-s-use-of-i",
+      "name": "Curator Discusses Andy Warhol's Use of Images To Create Iconography",
+      "dateISO": "2027-01-29T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-29/event/774127",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "How did Andy Warhol transform the instant, seemingly disposable Polaroid snapshot into something timeless? This event features a conversation with collector and curator Jim Hedges IV, exploring the…"
+    },
+    {
+      "id": "feed-nyc-resistor-2026-12-10-public-craft-night-mondays-and-thursdays",
       "name": "Public Craft Night Mondays and Thursdays!",
-      "dateISO": "2026-12-03T18:30:00",
+      "dateISO": "2026-12-10T18:30:00",
       "time": "6:30 PM",
       "venue": "NYC Resistor",
       "neighborhood": "",
@@ -1465,86 +1347,6 @@
         "feed: NYC Resistor"
       ],
       "why": "Learn, make and share at NYC Resistor (all events18+)"
-    },
-    {
-      "id": "feed-nyc-resistor-2026-12-04-public-craft-night-1st-fridays-and-3rd-w",
-      "name": "Public Craft Night 1st Fridays and 3rd Wednesdays of the Month",
-      "dateISO": "2026-12-04T18:30:00",
-      "time": "6:30 PM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/public-craft-night-1st-fridays-and-3rd-wednesdays-of-the-month-masks-on-tickets-623419182557",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": "Learn, make, and share at NYC Resistor (18+; high quality masks required and provided on request)"
-    },
-    {
-      "id": "feed-nyc-resistor-2026-12-05-resistor-holiday-market-paper-day",
-      "name": "Resistor Holiday Market: PAPER DAY",
-      "dateISO": "2026-12-05T11:00:00",
-      "time": "11:00 AM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/resistor-holiday-market-paper-day-tickets-2004676333879",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-resistor-2026-12-06-resistor-holiday-market-craft-day",
-      "name": "Resistor Holiday Market: CRAFT DAY",
-      "dateISO": "2026-12-06T11:00:00",
-      "time": "11:00 AM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/resistor-holiday-market-craft-day-tickets-2004676600677",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-resistor-2026-12-09-religious-robots-already-among-us",
-      "name": "Religious Robots - Already Among Us!",
-      "dateISO": "2026-12-09T19:00:00",
-      "time": "7:00 PM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/religious-robots-already-among-us-tickets-2005671675974",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": "While the automation of religion may sound like science fiction, come hear a talk about religious robots already out working in the world."
-    },
-    {
-      "id": "feed-nyc-resistor-2026-12-12-sewing-machines-how-to-make-a-tote-bag",
-      "name": "Sewing Machines: How to Make a Tote Bag",
-      "dateISO": "2026-12-12T10:00:00",
-      "time": "10:00 AM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "$103.22",
-      "url": "https://www.eventbrite.com/e/sewing-machines-how-to-make-a-tote-bag-tickets-2005278273296",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": "Absolute beginners are welcome. Learn how to thread and use a Sewing Machine. Make a Tote bag at NYC Resistor!"
     },
     {
       "id": "feed-nyc-resistor-2026-12-12-jewelry-making-intro-to-wire-wrapping",
@@ -1611,52 +1413,52 @@
       "why": "Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder"
     },
     {
-      "id": "feed-greenlight-bookstore-2026-12-02-young-adult-book-group",
-      "name": "Young Adult Book Group",
-      "dateISO": "2026-12-02T18:00:00",
+      "id": "feed-nyc-resistor-2027-01-03-soldering-workshop-make-an-led-tile",
+      "name": "Soldering Workshop: Make an LED Tile",
+      "dateISO": "2027-01-03T11:00:00",
+      "time": "11:00 AM",
+      "venue": "NYC Resistor",
+      "neighborhood": "",
+      "price": "$97.88",
+      "url": "https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2006137482213",
+      "category": "workshops_classes",
+      "source": "NYC Resistor",
+      "via": [
+        "feed: NYC Resistor"
+      ],
+      "why": "Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder"
+    },
+    {
+      "id": "feed-nyc-resistor-2027-01-13-learn-to-use-a-laser-cutter-to-cut-and-e",
+      "name": "Learn to Use a Laser Cutter to Cut and Etch Your Own Designs",
+      "dateISO": "2027-01-13T18:00:00",
       "time": "6:00 PM",
-      "venue": "Greenlight Bookstore in Fort Greene",
+      "venue": "NYC Resistor",
       "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/young-adult-book-group-tickets-2003739423555",
-      "category": "talks_lectures",
-      "source": "Greenlight Bookstore",
+      "price": "$85",
+      "url": "https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2006137040893",
+      "category": "workshops_classes",
+      "source": "NYC Resistor",
       "via": [
-        "feed: Greenlight Bookstore"
+        "feed: NYC Resistor"
       ],
-      "why": "Our YA Book Group is a space for the curious young reader interested in a curated, intentionally diverse selection of books."
+      "why": "Harness the power of an Epilog 60 Watt Laser! In this class you'll learn everything you need."
     },
     {
-      "id": "feed-greenlight-bookstore-2026-12-08-queer-book-group",
-      "name": "Queer Book Group",
-      "dateISO": "2026-12-08T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Hops Hill At Atlantic",
+      "id": "feed-nyc-resistor-2027-01-30-mask-chains-101-masks-on",
+      "name": "Mask Chains 101",
+      "dateISO": "2027-01-30T14:00:00",
+      "time": "2:00 PM",
+      "venue": "NYC Resistor",
       "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/queer-book-group-tickets-2003739647224",
-      "category": "talks_lectures",
-      "source": "Greenlight Bookstore",
+      "price": "$25",
+      "url": "https://www.eventbrite.com/e/mask-chains-101-masks-on-tickets-2004486179121",
+      "category": "workshops_classes",
+      "source": "NYC Resistor",
       "via": [
-        "feed: Greenlight Bookstore"
+        "feed: NYC Resistor"
       ],
-      "why": "Our Queer Book Group meets monthly to discuss contemporary fiction and nonfiction titles that relate to queer identity and more."
-    },
-    {
-      "id": "feed-greenlight-bookstore-2026-12-08-squawkin-sports-mike-sielski-and-lauren-",
-      "name": "Squawkin' Sports: Mike Sielski and Lauren Theisen (at DSK)",
-      "dateISO": "2026-12-08T19:00:00",
-      "time": "7:00 PM",
-      "venue": "DSK Brooklyn",
-      "neighborhood": "",
-      "price": "$12.54",
-      "url": "https://www.eventbrite.com/e/squawkin-sports-mike-sielski-and-lauren-theisen-at-dsk-tickets-2003740234982",
-      "category": "talks_lectures",
-      "source": "Greenlight Bookstore",
-      "via": [
-        "feed: Greenlight Bookstore"
-      ],
-      "why": "Sports and media journalists Mike Sielski and Laura Theisen join our hosts David and Patrick for this year's holiday Squawkin'!"
+      "why": "You will learn the basics of wire wrapping your own mask chain and go home with your own wire wrapped flower mask chain."
     },
     {
       "id": "feed-greenlight-bookstore-2026-12-12-fab-fulton-holiday-stroll-festivities-at",
@@ -1771,14 +1573,14 @@
       "why": "Our YA Book Group is a space for the curious young reader interested in a curated, intentionally diverse selection of books."
     },
     {
-      "id": "feed-greenlight-bookstore-2027-01-11-new-releases-book-group",
-      "name": "New Releases Book Group",
+      "id": "feed-greenlight-bookstore-2027-01-11-new-release-book-group",
+      "name": "New Release Book Group",
       "dateISO": "2027-01-11T19:00:00",
       "time": "7:00 PM",
       "venue": "Black Forest Brooklyn",
       "neighborhood": "",
       "price": "Free",
-      "url": "https://www.eventbrite.com/e/new-releases-book-group-tickets-2004975305110",
+      "url": "https://www.eventbrite.com/e/new-release-book-group-tickets-2004975305110",
       "category": "talks_lectures",
       "source": "Greenlight Bookstore",
       "via": [
@@ -1803,6 +1605,54 @@
       "why": "Celebrate the anticipated seventh book of Sarah J. Maas' #1 bestselling ACOTAR series and receive a copy the moment it's released!"
     },
     {
+      "id": "feed-greenlight-bookstore-2027-01-12-queer-book-group",
+      "name": "Queer Book Group",
+      "dateISO": "2027-01-12T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Hops Hill At Atlantic",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/queer-book-group-tickets-2004976492662",
+      "category": "talks_lectures",
+      "source": "Greenlight Bookstore",
+      "via": [
+        "feed: Greenlight Bookstore"
+      ],
+      "why": "Our Queer Book Group meets monthly to discuss contemporary fiction and nonfiction titles that relate to queer identity and more."
+    },
+    {
+      "id": "feed-greenlight-bookstore-2027-01-12-book-launch-blythe-roberson-with-phoebe-",
+      "name": "Book Launch: Blythe Roberson with Phoebe Robinson",
+      "dateISO": "2027-01-12T19:30:00",
+      "time": "7:30 PM",
+      "venue": "Greenlight Bookstore in Fort Greene",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/book-launch-blythe-roberson-with-phoebe-robinson-tickets-2004975617043",
+      "category": "talks_lectures",
+      "source": "Greenlight Bookstore",
+      "via": [
+        "feed: Greenlight Bookstore"
+      ],
+      "why": "Comedian Blythe Roberson returns, launching the follow-up to her bestselling book How to Date Men When You Hate Men!"
+    },
+    {
+      "id": "feed-greenlight-bookstore-2027-01-13-tween-book-group",
+      "name": "Tween Book Group",
+      "dateISO": "2027-01-13T18:00:00",
+      "time": "6:00 PM",
+      "venue": "Greenlight Bookstore in Fort Greene",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/tween-book-group-tickets-2004976708307",
+      "category": "talks_lectures",
+      "source": "Greenlight Bookstore",
+      "via": [
+        "feed: Greenlight Bookstore"
+      ],
+      "why": "Our Tween Book Group is geared toward kids ages 9 to 12, reading and discussing great contemporary and classic chapter books."
+    },
+    {
       "id": "feed-lectures-on-tap-2026-12-17-lectures-on-tap-the-wild-history-of-rock",
       "name": "Lectures on Tap -“The Wild History of Rocket Science: Sex, Cults & the FBI\"",
       "dateISO": "2026-12-17T18:30:00",
@@ -1819,30 +1669,14 @@
       "why": ""
     },
     {
-      "id": "feed-lectures-on-tap-2026-12-03-lectures-on-tap-what-makes-a-great-team-",
-      "name": "Lectures on Tap - \"What Makes a Great Team? Trust, Leadership & More\"",
-      "dateISO": "2026-12-03T18:30:00",
+      "id": "feed-lectures-on-tap-2026-12-10-lectures-on-tap-why-time-flies-the-neuro",
+      "name": "Lectures on Tap - \"Why Time Flies: The Neuroscience of Time Perception\"",
+      "dateISO": "2026-12-10T18:30:00",
       "time": "6:30 PM",
-      "venue": "Midtown Manhattan",
+      "venue": "Lower East Side, Manhattan",
       "neighborhood": "",
       "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-what-makes-a-great-team-trust-leadership-more-tickets-2004679621713",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-lectures-on-tap-2026-12-08-lectures-on-tap-beyond-test-dummies-insi",
-      "name": "Lectures on Tap-\"Beyond Test Dummies: Inside the World of Test Engineering\"",
-      "dateISO": "2026-12-08T18:30:00",
-      "time": "6:30 PM",
-      "venue": "NoHo, Manhattan",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-beyond-test-dummies-inside-the-world-of-test-engineering-tickets-2004688210402",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-why-time-flies-the-neuroscience-of-time-perception-tickets-2004688940586",
       "category": "talks_lectures",
       "source": "Lectures on Tap",
       "via": [
@@ -1867,38 +1701,6 @@
       "why": ""
     },
     {
-      "id": "feed-lectures-on-tap-2026-12-15-lectures-on-tap-sacred-symmetry-why-life",
-      "name": "Lectures on Tap - \"Sacred Symmetry: Why Life's Molecules Pick a Side\"",
-      "dateISO": "2026-12-15T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Midtown Manhattan",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-sacred-symmetry-why-lifes-molecules-pick-a-side-tickets-2004691043877",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-lectures-on-tap-2026-12-29-lectures-on-tap-dark-medical-history-the",
-      "name": "Lectures on Tap-\"Dark Medical History: The Pseudoscience of Reading Skulls\"",
-      "dateISO": "2026-12-29T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Midtown Manhattan",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-dark-medical-history-the-pseudoscience-of-reading-skulls-tickets-2004692161219",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
       "id": "feed-lectures-on-tap-2026-12-30-lectures-on-tap-organizational-psycholog",
       "name": "Lectures on Tap-\"Organizational Psychologist Explains: Why Workplaces Fail\"",
       "dateISO": "2026-12-30T18:30:00",
@@ -1907,54 +1709,6 @@
       "neighborhood": "",
       "price": "$41.32",
       "url": "https://www.eventbrite.com/e/lectures-on-tap-organizational-psychologist-explains-why-workplaces-fail-tickets-2004718069712",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-lectures-on-tap-2026-12-02-lectures-on-tap-our-majestic-moon",
-      "name": "Lectures on Tap - \"Our Majestic Moon\"",
-      "dateISO": "2026-12-02T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Williamsburg, Brooklyn",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-our-majestic-moon-tickets-2004723265252",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-lectures-on-tap-2026-12-03-lectures-on-tap-reading-minds-the-contro",
-      "name": "Lectures on Tap - \"Reading Minds: The Controversy of the Rorschach Test\"",
-      "dateISO": "2026-12-03T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Williamsburg, Brooklyn",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-reading-minds-the-controversy-of-the-rorschach-test-tickets-2004723618308",
-      "category": "talks_lectures",
-      "source": "Lectures on Tap",
-      "via": [
-        "feed: Lectures on Tap"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-lectures-on-tap-2026-12-08-lectures-on-tap-the-hidden-world-inside-",
-      "name": "Lectures on Tap - The Hidden World Inside a Proton",
-      "dateISO": "2026-12-08T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Williamsburg, Brooklyn",
-      "neighborhood": "",
-      "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-hidden-world-inside-a-proton-tickets-2004724431741",
       "category": "talks_lectures",
       "source": "Lectures on Tap",
       "via": [
@@ -1995,45 +1749,13 @@
       "why": ""
     },
     {
-      "id": "feed-the-wisdom-bar-2026-12-03-where-does-you-live-consciousness-realit",
-      "name": "Where Does ‘You’ Live? Consciousness, Reality & The Brain l The Wisdom Bar",
-      "dateISO": "2026-12-03T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Nook, Brooklyn",
-      "neighborhood": "",
-      "price": "$36.97",
-      "url": "https://www.eventbrite.com/e/where-does-you-live-consciousness-reality-the-brain-l-the-wisdom-bar-tickets-2004017454152",
-      "category": "talks_lectures",
-      "source": "The Wisdom Bar",
-      "via": [
-        "feed: The Wisdom Bar"
-      ],
-      "why": "The Science of Our Consciousness: Physical Reality & The Brain...Expert-led lectures in bars and creative spaces across NYC."
-    },
-    {
-      "id": "feed-the-wisdom-bar-2026-12-07-the-self-we-post-identity-performance-di",
-      "name": "The Self We Post: Identity, Performance, & Digital Public l The Wisdom Bar",
-      "dateISO": "2026-12-07T18:00:00",
-      "time": "6:00 PM",
-      "venue": "The Gin Mill, Manhattan",
-      "neighborhood": "",
-      "price": "$36.97",
-      "url": "https://www.eventbrite.com/e/the-self-we-post-identity-performance-digital-public-l-the-wisdom-bar-tickets-2004018650731",
-      "category": "talks_lectures",
-      "source": "The Wisdom Bar",
-      "via": [
-        "feed: The Wisdom Bar"
-      ],
-      "why": "The Self We Post: Identity, Performance, and Life in the Digital Public. Expert-led lectures in bars and creative spaces across NYC."
-    },
-    {
       "id": "feed-the-wisdom-bar-2026-12-09-a-family-pasta-empire-the-story-of-ronzo",
       "name": "A Family Pasta Empire: The Story of Ronzoni Macaroni l The Wisdom Bar",
       "dateISO": "2026-12-09T18:30:00",
       "time": "6:30 PM",
       "venue": "QED Astoria, Queens",
       "neighborhood": "",
-      "price": "$36.97",
+      "price": "$19.38-36.97",
       "url": "https://www.eventbrite.com/e/a-family-pasta-empire-the-story-of-ronzoni-macaroni-l-the-wisdom-bar-tickets-2004020644695",
       "category": "talks_lectures",
       "source": "The Wisdom Bar",
@@ -2049,7 +1771,7 @@
       "time": "6:00 PM",
       "venue": "The Gin Mill, Manhattan",
       "neighborhood": "",
-      "price": "$36.97",
+      "price": "$19.38-36.97",
       "url": "https://www.eventbrite.com/e/own-the-stage-a-showgirls-guide-to-confidence-l-the-wisdom-bar-tickets-2004023440056",
       "category": "talks_lectures",
       "source": "The Wisdom Bar",
@@ -2081,7 +1803,7 @@
       "time": "6:30 PM",
       "venue": "Room 52, Manhattan",
       "neighborhood": "",
-      "price": "$36.97",
+      "price": "$19.38-36.97",
       "url": "https://www.eventbrite.com/e/the-funny-thing-about-spiritual-life-meditation-truths-l-the-wisdom-bar-tickets-2004024820184",
       "category": "talks_lectures",
       "source": "The Wisdom Bar",
@@ -2097,7 +1819,7 @@
       "time": "6:30 PM",
       "venue": "Threes Brewing Greenpoint, Brooklyn",
       "neighborhood": "",
-      "price": "$36.97",
+      "price": "$19.38-36.97",
       "url": "https://www.eventbrite.com/e/sleigh-bells-the-city-how-new-york-invented-christmas-l-the-wisdom-bar-tickets-2004038647542",
       "category": "talks_lectures",
       "source": "The Wisdom Bar",
@@ -2105,22 +1827,6 @@
         "feed: The Wisdom Bar"
       ],
       "why": "Did New York invent Christmas? Not exactly, but it did invent how we celebrate. Expert-led lectures in bars and creative spaces across NYC."
-    },
-    {
-      "id": "feed-the-wisdom-bar-2026-12-18-a-christmas-noir-existential-dread-at-th",
-      "name": "A Christmas Noir: Existential Dread at the Holidays l The Wisdom Bar",
-      "dateISO": "2026-12-18T18:00:00",
-      "time": "6:00 PM",
-      "venue": "Room 52, Manhattan",
-      "neighborhood": "",
-      "price": "$36.97",
-      "url": "https://www.eventbrite.com/e/a-christmas-noir-existential-dread-at-the-holidays-l-the-wisdom-bar-tickets-2004039027679",
-      "category": "talks_lectures",
-      "source": "The Wisdom Bar",
-      "via": [
-        "feed: The Wisdom Bar"
-      ],
-      "why": "A Christmas Noir: Existential Dread at the Holidays. \"Blast of Silence\" screening.Expert-led lectures in bars & creative spaces across NYC."
     },
     {
       "id": "feed-nerd-nite-nyc-2027-01-09-nerd-nite-nyc",
@@ -2139,14 +1845,14 @@
       "why": "Join us back in Brooklyn at Littlefield for three fun-yet-informative presentations and TRIVIA!"
     },
     {
-      "id": "feed-nerd-nite-nyc-2026-12-03-nerd-nite",
+      "id": "feed-nerd-nite-nyc-2027-02-13-nerd-nite",
       "name": "Nerd Nite",
-      "dateISO": "2026-12-03T19:00:00",
+      "dateISO": "2027-02-13T19:00:00",
       "time": "7:00 PM",
       "venue": "Caveat, Manhattan",
       "neighborhood": "",
       "price": "$20.29-25.54",
-      "url": "https://www.eventbrite.com/e/nerd-nite-tickets-2002678540425",
+      "url": "https://www.eventbrite.com/e/nerd-nite-tickets-2005997516572",
       "category": "talks_lectures",
       "source": "Nerd Nite NYC",
       "via": [

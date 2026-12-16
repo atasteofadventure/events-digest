@@ -1,19 +1,5 @@
 {
-  "generated": "2026-12-08T22:27:06",
+  "generated": "2026-12-16T13:35:20",
   "verdictsApplied": 0,
-  "merges": [
-    {
-      "day": "2026-12-12",
-      "kept": "Leaf No Trace: Park Volunteer Leaf Raking",
-      "keptVia": [
-        "Fort Greene Park Conservancy"
-      ],
-      "dup": "Volunteer Day: Leaf No Trace",
-      "dupVia": [
-        "feed: Fort Greene Park Conservancy"
-      ],
-      "reason": "containment",
-      "score": 0.8
-    }
-  ]
+  "merges": []
 }

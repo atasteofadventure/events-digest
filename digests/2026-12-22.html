@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week of 2026-12-22</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f5f4;
+    color: #1c1917;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  /* Tabs */
+  .tab-nav {
+    display: flex;
+    gap: 24px;
+    border-bottom: 1px solid #e7e5e4;
+    margin-bottom: 28px;
+  }
+
+  .tab {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 8px 0 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #78716c;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  .tab:hover {
+    color: #44403c;
+  }
+
+  .tab.active {
+    color: #1c1917;
+    border-bottom-color: #1c1917;
+  }
+
+  .tab .count {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #a8a29e;
+    margin-left: 4px;
+  }
+
+  .tab.active .count {
+    color: #78716c;
+  }
+
+  /* Tab panels */
+  .tab-panel {
+    display: none;
+  }
+
+  .tab-panel.active {
+    display: block;
+  }
+
+  /* Category sections */
+  .category-section {
+    margin-top: 28px;
+  }
+
+  .category-section:first-child {
+    margin-top: 0;
+  }
+
+  .category-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 4px 0 12px;
+    user-select: none;
+  }
+
+  .category-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #a8a29e;
+  }
+
+  .category-toggle {
+    font-size: 0.7rem;
+    color: #a8a29e;
+    transition: transform 0.2s;
+  }
+
+  .category-section.collapsed .category-toggle {
+    transform: rotate(-90deg);
+  }
+
+  .category-body {
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+  }
+
+  .category-section.collapsed .category-body {
+    max-height: 0 !important;
+    overflow: hidden;
+  }
+
+  /* Event cards */
+  .event-card {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    border-left: 3px solid var(--accent, #a8a29e);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+
+  .event-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+
+  .event-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1c1917;
+    text-decoration: none;
+  }
+
+  .event-name:hover {
+    text-decoration: underline;
+  }
+
+  .price-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  .price-badge.free {
+    background: #ecfdf5;
+    color: #059669;
+  }
+
+  .price-badge.paid {
+    background: #f5f5f4;
+    color: #78716c;
+  }
+
+  .event-meta {
+    font-size: 0.8rem;
+    color: #78716c;
+    margin-bottom: 6px;
+  }
+
+  .event-meta span + span::before {
+    content: "\00b7";
+    margin: 0 6px;
+  }
+
+  .event-why {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #57534e;
+    margin-bottom: 10px;
+  }
+
+  .event-nolink {
+    font-size: 0.72rem;
+    color: #b45309;
+    margin-top: 6px;
+  }
+
+  .event-source {
+    font-size: 0.72rem;
+    color: #a8a29e;
+    margin-top: 8px;
+  }
+
+  .source-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: 1px solid #f0edea;
+    font-size: 0.85rem;
+  }
+  .source-row .count { color: #78716c; white-space: nowrap; }
+  .source-empty { color: #b45309; }
+  .source-kind { color: #a8a29e; font-weight: 400; }
+  .sources-sub {
+    font-size: 0.8rem;
+    color: #78716c;
+    margin: 16px 0 6px;
+  }
+
+  .feedback-row {
+    display: flex;
+    gap: 4px;
+  }
+
+  .feedback-btn {
+    font-family: inherit;
+    font-size: 0.85rem;
+    background: none;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    color: #d6d3d1;
+    transition: color 0.15s;
+    line-height: 1;
+  }
+
+  .feedback-btn:hover {
+    color: #78716c;
+  }
+
+  .feedback-btn.selected-positive {
+    color: #059669;
+  }
+
+  .feedback-btn.selected-negative {
+    color: #dc2626;
+  }
+
+  /* Save button */
+  .save-btn {
+    font-family: inherit;
+    font-size: 0.85rem;
+    background: none;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    color: #d6d3d1;
+    transition: color 0.15s;
+    line-height: 1;
+    margin-left: auto;
+  }
+
+  .save-btn:hover {
+    color: #f59e0b;
+  }
+
+  .save-btn.saved {
+    color: #f59e0b;
+  }
+
+  /* Day filter pills */
+  .day-filter {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+
+  .day-pill {
+    font-family: inherit;
+    font-size: 0.7rem;
+    font-weight: 500;
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 16px;
+    padding: 4px 12px;
+    cursor: pointer;
+    color: #78716c;
+    transition: all 0.15s;
+  }
+
+  .day-pill:hover {
+    border-color: #a8a29e;
+    color: #44403c;
+  }
+
+  .day-pill.active {
+    background: #1c1917;
+    border-color: #1c1917;
+    color: #fff;
+  }
+
+  /* Saved section */
+  .saved-section {
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e7e5e4;
+  }
+
+  .saved-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 4px 0 12px;
+    user-select: none;
+  }
+
+  .saved-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f59e0b;
+  }
+
+  .saved-empty {
+    font-size: 0.8rem;
+    color: #a8a29e;
+    font-style: italic;
+    padding: 8px 0;
+  }
+
+  .saved-card {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .saved-card .event-name {
+    font-size: 0.85rem;
+  }
+
+  .saved-card .saved-meta {
+    font-size: 0.75rem;
+    color: #78716c;
+  }
+
+  .saved-card .unsave-btn {
+    font-family: inherit;
+    font-size: 0.7rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #a8a29e;
+    margin-left: auto;
+  }
+
+  .saved-card .unsave-btn:hover {
+    color: #dc2626;
+  }
+
+  /* Discovered Sources */
+  .sources-section {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #e7e5e4;
+  }
+
+  .sources-title {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #a8a29e;
+    margin-bottom: 12px;
+  }
+
+  .source-item {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+  }
+
+  .source-name {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1c1917;
+    text-decoration: none;
+  }
+
+  .source-name:hover {
+    text-decoration: underline;
+  }
+
+  .source-desc {
+    font-size: 0.8rem;
+    color: #78716c;
+    margin-top: 2px;
+  }
+
+  /* Collection stats */
+  .stats-bar {
+    font-size: 0.8rem;
+    color: #a8a29e;
+    margin-bottom: 16px;
+  }
+
+  .stats-bar a {
+    color: #3b82f6;
+    text-decoration: none;
+  }
+
+  .stats-bar a:hover {
+    text-decoration: underline;
+  }
+
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: #a8a29e;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1 id="digest-title"></h1>
+  <div id="collection-stats"></div>
+  <div id="saved-container"></div>
+  <nav class="tab-nav" id="tab-nav"></nav>
+  <div id="day-filter-container"></div>
+  <div id="tab-panels"></div>
+  <div id="sources-container"></div>
+</div>
+
+<script>
+var EVENTS_DATA = /*__EVENTS_JSON__*/{"meta":{"title":"Week of 2026-12-22","type":"week","total_collected":109,"source_report":{"contributing":18,"empty":["Brooklyn Brainery","Center for Fiction","The Skint","BRIC","Gary's Guide","Cerebral Valley","Green-Wood Cemetery","Creative Coding NYC","NYC Parks","Rooftop Films","Photoville"],"counts":[{"source":"feed: Club Free Time","count":23},{"source":"feed: Makeville Studio","count":21},{"source":"feed: Greenlight Bookstore","count":11},{"source":"feed: The Wisdom Bar","count":11},{"source":"feed: NYC Resistor","count":10},{"source":"feed: Gowanus Dredgers","count":6},{"source":"feed: Gotham Center","count":5},{"source":"The New York Historical","count":4},{"source":"Museum of the Moving Image","count":4},{"source":"feed: Lectures on Tap","count":3},{"source":"Brooklyn Public Library","count":2},{"source":"Tenement Museum","count":2},{"source":"feed: Nerd Nite NYC","count":2},{"source":"Brooklyn Botanic Garden","count":1},{"source":"Thought Gallery","count":1},{"source":"Untapped New York","count":1},{"source":"feed: Fort Greene Park Conservancy","count":1},{"source":"feed: NY Mycological Society","count":1}]}},"generated":"2026-12-22T22:07:36","thisWeek":[{"id":"momi-cozy-consoles","name":"Cozy Classic Consoles","dateISO":"2026-12-23T12:00:00","time":"","venue":"Museum of the Moving Image","neighborhood":"Astoria","price":"Free","url":"https://movingimage.org/event/cozy-classic-consoles/","category":"miscellaneous","source":"Museum of the Moving Image","via":["Museum of the Moving Image"],"why":"Free playable showcase of rotating 80s and 90s video games on classic consoles. Runs through Jan 3.","date":"2026-12-23"},{"id":"momi-strange-bodies","name":"Strange Bodies: Puppetry and the Moving Image","dateISO":"2026-12-23T12:00:00","time":"","venue":"Museum of the Moving Image","neighborhood":"Astoria","price":"","url":"https://movingimage.org/event/strange-bodies/","category":"art_exhibitions","source":"Museum of the Moving Image","via":["Museum of the Moving Image"],"why":"Exhibition of puppets from hand puppets to stop-motion, including Jack and Sally from The Nightmare Before Christmas, with a rotating program of puppetry shorts.","date":"2026-12-23"},{"id":"bbg-lightscape-2026","name":"Lightscape at Brooklyn Botanic Garden","dateISO":"2026-12-23T17:00:00","time":"","venue":"Brooklyn Botanic Garden","neighborhood":"Prospect Heights","price":"","url":"https://enews.bbg.org/q/eK5bzA0tRLDv0XmyO_6vqX9MGAwdeerhKloZcOJc2FyYWguZmVsbGF5QGdtYWlsLmNvbcOIuC-E7K_FfaLOfX5zypovmDr0vgg","category":"festivals_parties","source":"Brooklyn Botanic Garden","via":["Brooklyn Botanic Garden"],"why":"Illuminated evening trail of light installations through the garden, with treats like snowman kits, cookie decorating kits and spiced drinks. Runs through Jan 3.","date":"2026-12-23"},{"id":"tg-christmas-carol-pac","name":"A Christmas Carol (immersive theater-in-the-round)","dateISO":"2026-12-23T19:00:00","time":"","venue":"PAC NYC, Perelman Performing Arts Center","neighborhood":"Financial District","price":"","url":"https://d5j56304.na1.hubspotlinks.com/Ctc/Y+113/d5j56304/VVt9jQ4GddwhW8r6sr09lnt_wW2bnPc75YHwSWMGxfV03lcr6W7lCdLW6lZ3mdW580Hd43-cD49N289wl5wYzsHW4WMPLp3F55PXW176YFd95VBk3Vp67b42W_8RYN1q6BSbd-rnkV4B-rk7HH7jVW735k5W5lFSrsW38RjH062mTPKW5h-XFl6ZJK8MV_hlDt8D07sYW8CpyGh7hWrqhW4zmWP6572CcYVd62px64LNhnW1rptdL8j_KDNW5mcjqV1-W9k3W1JZdDY44gspWW4FQCWM5MlRbSW6JfFbL8Lb9KWW7VKXcf5TGJHKN3ltfFPwy1P0VrZKqY10JDHzN6CnKVsc28-cW2Z55QS8xbmW7f2bhVfz04","category":"miscellaneous","source":"PAC NYC","via":["Thought Gallery"],"why":"Jack Thorne and Matthew Warchus's candlelit staging with Andy Karl as Scrooge, carols and handheld bells. Runs through Jan 3.","date":"2026-12-23"}],"thisWeekend":[{"id":"feed-fort-greene-park-conservancy-2026-12-26-mulchfest","name":"Mulchfest","dateISO":"2026-12-26T06:00:00","time":"6:00 AM","venue":"Fort Greene Park Conservancy","neighborhood":"","price":"","url":"https://www.fortgreenepark.org/calendar/mulchfest-2026-mzy7t","category":"miscellaneous","source":"Fort Greene Park Conservancy","via":["feed: Fort Greene Park Conservancy"],"why":"Join NYC Parks in the holiday tradition of recycling your Christmas tree. We’ll chip your tree into wood chips to nourish trees and make NYC even greener. Drop off your tree at the Myrtle Ave and…","date":"2026-12-26"},{"id":"momi-eyes-wide-shut-2026-12-26","name":"Eyes Wide Shut (35mm)","dateISO":"2026-12-26T19:00:00","time":"","venue":"Museum of the Moving Image","neighborhood":"Astoria","price":"","url":"https://movingimage.org/event/eyes-wide-shut-2026/2026-12-26/","category":"film_screenings","source":"Museum of the Moving Image","via":["Museum of the Moving Image"],"why":"35mm screening of Kubrick's final film as part of the Kubrick retrospective.","date":"2026-12-26"}],"nextWeek":[{"id":"feed-lectures-on-tap-2026-12-28-lectures-on-tap-the-history-of-disney","name":"Lectures on Tap - \"The History of Disney\"","dateISO":"2026-12-28T18:30:00","time":"6:30 PM","venue":"Williamsburg, Brooklyn","neighborhood":"","price":"$41.32","url":"https://www.eventbrite.com/e/lectures-on-tap-the-history-of-disney-tickets-2004727823887","category":"talks_lectures","source":"Lectures on Tap","via":["feed: Lectures on Tap"],"why":"","date":"2026-12-28"},{"id":"momi-80s-getaway-2026-12-29","name":"'80s Getaway Marathon","dateISO":"2026-12-29T10:00:00","time":"","venue":"Museum of the Moving Image","neighborhood":"Astoria","price":"Marathon pass","url":"https://movingimage.org/series/80s-getaway-marathon/","category":"film_screenings","source":"Museum of the Moving Image","via":["Museum of the Moving Image"],"why":"All-day marathon of six 1980s classics: The Great Muppet Caper, Clue, Ferris Bueller's Day Off, Say Anything…, Stand by Me and Risky Business.","date":"2026-12-29"},{"id":"feed-the-wisdom-bar-2026-12-29-the-funny-thing-about-spiritual-life-med","name":"The Funny Thing About Spiritual Life: Meditation Truths l The Wisdom Bar","dateISO":"2026-12-29T18:30:00","time":"6:30 PM","venue":"Room 52, Manhattan","neighborhood":"","price":"$19.38-36.97","url":"https://www.eventbrite.com/e/the-funny-thing-about-spiritual-life-meditation-truths-l-the-wisdom-bar-tickets-2004024820184","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"The Funny Thing About Spiritual Life: Magic and Misadventures in Meditation. Expert-led lectures in bars and creative spaces across NYC.","date":"2026-12-29"}],"nextWeekend":[{"id":"feed-nyc-resistor-2027-01-03-soldering-workshop-make-an-led-tile","name":"Soldering Workshop: Make an LED Tile","dateISO":"2027-01-03T11:00:00","time":"11:00 AM","venue":"NYC Resistor","neighborhood":"","price":"$97.88","url":"https://www.eventbrite.com/e/soldering-workshop-make-an-led-tile-tickets-2006137482213","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Soldering is one of the most important skills you'll need for working with electronics. Come join us for an introductory through-hole solder","date":"2027-01-03"}],"later":[{"id":"feed-the-wisdom-bar-2027-01-04-1942-the-war-on-new-york-city-s-monument","name":"1942: The War on New York City's Monuments l The Wisdom Bar","dateISO":"2027-01-04T18:30:00","time":"6:30 PM","venue":"Flop House Comedy Club, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/1942-the-war-on-new-york-citys-monuments-l-the-wisdom-bar-tickets-2005786398111","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"This lecture focuses on the 1942 scrap metal drive \u0026 the weird effect it had on monuments in NYC. Expert-led lectures in NYC bars","date":"2027-01-04"},{"id":"feed-makeville-studio-2027-01-04-router-101-cutting-board","name":"Router 101 - Cutting Board","dateISO":"2027-01-04T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-04"},{"id":"nyhist-tour-gallery-tour-irish-literature2","name":"Docent-led Gallery Tour: Irish Literature: History \u0026 Myth Since 1798","dateISO":"2027-01-05T15:00:00","time":"3:00 PM","venue":"The New York Historical","neighborhood":"Upper West Side","price":"Free with admission","url":"https://www.nyhistory.org/programs/gallery-tour-irish-literature2?date=2027-01-05","category":"tours_experiences","source":"The New York Historical","via":["The New York Historical"],"why":"Docent-led walk through the galleries on the theme 'Irish Literature: History \u0026 Myth Since 1798'.","date":"2027-01-05"},{"id":"feed-greenlight-bookstore-2027-01-05-fantasy-book-group","name":"Fantasy Book Group","dateISO":"2027-01-05T19:00:00","time":"7:00 PM","venue":"BierWax","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/fantasy-book-group-tickets-2004968892931","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"For both lifelong lovers and burgeoning fans, the Fantasy Book Group meets monthly to explore the realm of magical storytelling!","date":"2027-01-05"},{"id":"feed-makeville-studio-2027-01-05-women-furniture-making-table-bc","name":"Women+ Furniture Making: Table - BC","dateISO":"2027-01-05T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-05"},{"id":"feed-nyc-resistor-2027-01-06-sewing-machines-how-to-make-a-tote-bag","name":"Sewing Machines: How to Make a Tote Bag","dateISO":"2027-01-06T18:00:00","time":"6:00 PM","venue":"NYC Resistor","neighborhood":"","price":"$103.22","url":"https://www.eventbrite.com/e/sewing-machines-how-to-make-a-tote-bag-tickets-2006847544027","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Absolute beginners are welcome. Learn how to thread and use a Sewing Machine. Make a Tote bag at NYC Resistor!","date":"2027-01-06"},{"id":"feed-gowanus-dredgers-2027-01-06-the-boathouse-jam-winter-edition","name":"The Boathouse Jam: Winter Edition","dateISO":"2027-01-06T18:00:00","time":"6:00 PM","venue":"Gowanus Dredgers Canoe Club Boathouse, 165 2nd St, Brooklyn, NY, 11231, United States","neighborhood":"","price":"","url":"https://gowanusdredgers.org/event/the-boathouse-jam-winter-edition/2027-01-06/","category":"music_nightlife","source":"Gowanus Dredgers","via":["feed: Gowanus Dredgers"],"why":"","runsThrough":"2027-03-03","occurrences":5,"date":"2027-01-06"},{"id":"feed-greenlight-bookstore-2027-01-06-young-adult-book-group","name":"Young Adult Book Group","dateISO":"2027-01-06T18:00:00","time":"6:00 PM","venue":"Greenlight Bookstore in Fort Greene","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/young-adult-book-group-tickets-2004973979144","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Our YA Book Group is a space for the curious young reader interested in a curated, intentionally diverse selection of books.","date":"2027-01-06"},{"id":"feed-the-wisdom-bar-2027-01-06-the-scandalous-adventures-of-aaron-burr-","name":"The Scandalous Adventures of Aaron Burr: NYC Scandals l The Wisdom Bar","dateISO":"2027-01-06T18:30:00","time":"6:30 PM","venue":"Downtime, Manhattan","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/the-scandalous-adventures-of-aaron-burr-nyc-scandals-l-the-wisdom-bar-tickets-2005789934689","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Fictions of Slander: The True History Behind the Iconic \"Hamilton\" Character. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-06"},{"id":"feed-makeville-studio-2027-01-06-carving-for-beginners","name":"Carving for Beginners","dateISO":"2027-01-06T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-06"},{"id":"nyhist-tour-gallery-tour-new-york-new-york5","name":"Docent-led Gallery Tour: New York, New York","dateISO":"2027-01-07T15:00:00","time":"3:00 PM","venue":"The New York Historical","neighborhood":"Upper West Side","price":"Free with admission","url":"https://www.nyhistory.org/programs/gallery-tour-new-york-new-york5?date=2027-01-07","category":"tours_experiences","source":"The New York Historical","via":["The New York Historical"],"why":"Docent-led walk through the galleries on the theme 'New York, New York'.","date":"2027-01-07"},{"id":"feed-makeville-studio-2027-01-07-1-furniture-making-table-kj","name":"#1 Furniture Making: Table - KJ","dateISO":"2027-01-07T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-07"},{"id":"feed-makeville-studio-2027-01-08-1-start-woodworking-cutting-board-kj","name":"#1 Start Woodworking - Cutting Board KJ","dateISO":"2027-01-08T10:00:00","time":"10:00 AM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-08"},{"id":"nyhist-tour-gallery-tour-the-weitzman-shoe-museum1","name":"Docent-led Gallery Tour: The Weitzman Shoe Museum","dateISO":"2027-01-08T11:30:00","time":"11:30 AM","venue":"The New York Historical","neighborhood":"Upper West Side","price":"Free with admission","url":"https://www.nyhistory.org/programs/gallery-tour-the-weitzman-shoe-museum1?date=2027-01-08","category":"tours_experiences","source":"The New York Historical","via":["The New York Historical"],"why":"Docent-led walk through the galleries on the theme 'The Weitzman Shoe Museum'.","date":"2027-01-08"},{"id":"feed-club-free-time-2027-01-08-2026-bird-of-the-year-awards-live-readin","name":"2026 Bird of the Year Awards: Live Reading + Photography Showcase","dateISO":"2027-01-08T17:00:00","time":"5:00 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-talk/2027-01-08/event/774466","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"Celebrate the Bird of the Year Awards with naturalist Keith Michael. During the awards, Keith Michael, local photographer and bird enthusiast, will showcase his beautiful photography of NYC birds…","date":"2027-01-08"},{"id":"feed-the-wisdom-bar-2027-01-08-anatomy-of-a-dance-floor-psychedelics-so","name":"Anatomy of a Dance Floor: Psychedelics, Sound, \u0026 Self-Organization l TWB","dateISO":"2027-01-08T18:30:00","time":"6:30 PM","venue":"Nook, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/anatomy-of-a-dance-floor-psychedelics-sound-self-organization-l-twb-tickets-2005791482318","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Anatomy of a Dance Floor: Psychedelics, Sound, and Self-Organization. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-08"},{"id":"feed-makeville-studio-2027-01-09-furniture-making-step-stool-jan","name":"Furniture Making: Step Stool JAN","dateISO":"2027-01-09T10:00:00","time":"10:00 AM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-09"},{"id":"feed-makeville-studio-2027-01-09-decorative-boxes-intermediate","name":"Decorative Boxes: Intermediate","dateISO":"2027-01-09T14:00:00","time":"2:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-09"},{"id":"feed-club-free-time-2027-01-09-sealife-scholars-discuss-the-world-of-sp","name":"Sealife Scholars Discuss the World of Sperm Whales (+ Reception)","dateISO":"2027-01-09T14:00:00","time":"2:00 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-09/event/775084","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"Dive into the fascinating world of sperm whales with acclaimed marine scientist, author, and photographer Gaelin Rosenwaks. Through her striking photography and video, this presentation introduces…","date":"2027-01-09"},{"id":"feed-nerd-nite-nyc-2027-01-09-nerd-nite-nyc","name":"Nerd Nite NYC","dateISO":"2027-01-09T19:00:00","time":"7:00 PM","venue":"littlefield, Brooklyn","neighborhood":"","price":"$14.86-19.74","url":"https://www.eventbrite.com/e/nerd-nite-nyc-tickets-2004751283054","category":"talks_lectures","source":"Nerd Nite NYC","via":["feed: Nerd Nite NYC"],"why":"Join us back in Brooklyn at Littlefield for three fun-yet-informative presentations and TRIVIA!","date":"2027-01-09"},{"id":"feed-makeville-studio-2027-01-10-2-furniture-making-table-sc","name":"#2 Furniture Making: Table - SC","dateISO":"2027-01-10T10:00:00","time":"10:00 AM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-10"},{"id":"feed-makeville-studio-2027-01-10-plant-stand-workshop-bc","name":"Plant Stand Workshop - BC","dateISO":"2027-01-10T14:00:00","time":"2:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-10"},{"id":"feed-nyc-resistor-2027-01-10-make-along-make-a-pinhole-polaroid-camer","name":"Make Along: Make a Pinhole Polaroid Camera from a Beer or Soda Can!","dateISO":"2027-01-10T15:00:00","time":"3:00 PM","venue":"NYCResistor","neighborhood":"","price":"$28.52","url":"https://www.eventbrite.com/e/make-along-make-a-pinhole-polaroid-camera-from-a-beer-or-soda-can-tickets-2006847426676","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Learn how to make a pinhole polaroid camera with stuff you can find around the house, but don't worry, we'll provide all the materials.","date":"2027-01-10"},{"id":"feed-the-wisdom-bar-2027-01-11-grave-extortion-tales-of-the-ransomed-de","name":"Grave Extortion: Tales of the Ransomed Dead l The Wisdom Bar","dateISO":"2027-01-11T18:30:00","time":"6:30 PM","venue":"Threes Brewing Greenpoint, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/grave-extortion-tales-of-the-ransomed-dead-l-the-wisdom-bar-tickets-2005791932665","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Grave robbing, extortion, and fame. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-11"},{"id":"feed-makeville-studio-2027-01-11-2-start-woodworking-cutting-board-kj","name":"#2 Start Woodworking - Cutting Board KJ","dateISO":"2027-01-11T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-11"},{"id":"feed-makeville-studio-2027-01-11-bowls-for-beginners","name":"Bowls for Beginners","dateISO":"2027-01-11T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-11"},{"id":"feed-greenlight-bookstore-2027-01-11-new-release-book-group","name":"New Release Book Group","dateISO":"2027-01-11T19:00:00","time":"7:00 PM","venue":"Black Forest Brooklyn","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/new-release-book-group-tickets-2004975305110","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Our New Releases Book Group meets monthly to discuss contemporary and diverse fiction that have been released in the last six months!","date":"2027-01-11"},{"id":"feed-makeville-studio-2027-01-11-tiny-box-in-two-days","name":"Tiny Box in Two Days","dateISO":"2027-01-11T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-11"},{"id":"feed-greenlight-bookstore-2027-01-11-midnight-release-pajama-party-a-court-of","name":"Midnight Release Pajama Party: A Court of Forgotten Melody","dateISO":"2027-01-11T22:30:00","time":"10:30 PM","venue":"Greenlight Bookstore in Fort Greene","neighborhood":"","price":"$50.24","url":"https://www.eventbrite.com/e/midnight-release-pajama-party-a-court-of-forgotten-melody-tickets-2005041665596","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Celebrate the anticipated seventh book of Sarah J. Maas' #1 bestselling ACOTAR series and receive a copy the moment it's released!","date":"2027-01-11"},{"id":"feed-makeville-studio-2027-01-12-lathe-101","name":"Lathe 101","dateISO":"2027-01-12T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-12"},{"id":"feed-greenlight-bookstore-2027-01-12-queer-book-group","name":"Queer Book Group","dateISO":"2027-01-12T19:00:00","time":"7:00 PM","venue":"Hops Hill At Atlantic","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/queer-book-group-tickets-2004976492662","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Our Queer Book Group meets monthly to discuss contemporary fiction and nonfiction titles that relate to queer identity and more.","date":"2027-01-12"},{"id":"nyhist-tour-gallery-tour-you-should-be-dancing1","name":"Docent-led Gallery Tour: You Should Be Dancing","dateISO":"2027-01-13T15:00:00","time":"3:00 PM","venue":"The New York Historical","neighborhood":"Upper West Side","price":"Free with admission","url":"https://www.nyhistory.org/programs/gallery-tour-you-should-be-dancing1?date=2027-01-13","category":"tours_experiences","source":"The New York Historical","via":["The New York Historical"],"why":"Docent-led walk through the galleries on the theme 'You Should Be Dancing'.","date":"2027-01-13"},{"id":"feed-nyc-resistor-2027-01-13-learn-to-use-a-laser-cutter-to-cut-and-e","name":"Learn to Use a Laser Cutter to Cut and Etch Your Own Designs","dateISO":"2027-01-13T18:00:00","time":"6:00 PM","venue":"NYC Resistor","neighborhood":"","price":"$85","url":"https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2006137040893","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Harness the power of an Epilog 60 Watt Laser! In this class you'll learn everything you need.","date":"2027-01-13"},{"id":"feed-makeville-studio-2027-01-13-bowls-level-ii","name":"Bowls - Level II","dateISO":"2027-01-13T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-13"},{"id":"feed-makeville-studio-2027-01-13-wood-shop-basics-chopping-block-my","name":"Wood Shop Basics: Chopping Block - MY","dateISO":"2027-01-13T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-13"},{"id":"feed-club-free-time-2027-01-14-exploring-the-changing-role-of-the-archi","name":"Exploring the Changing Role of the Architect through History","dateISO":"2027-01-14T19:30:00","time":"7:30 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2027-01-14/event/774106","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"Tomas Rossant, Design Principal and founding principal of Ennead Architects, leads a provocative exploration of architecture's past, present, and future. Drawing on his firm's work, Tomas will trace…","date":"2027-01-14"},{"id":"feed-the-wisdom-bar-2027-01-15-the-philosophy-of-logic-truth-and-langua","name":"The Philosophy of Logic, Truth, and Language l The Wisdom Bar","dateISO":"2027-01-15T18:30:00","time":"6:30 PM","venue":"Threes Brewing Greenpoint, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/the-philosophy-of-logic-truth-and-language-l-the-wisdom-bar-tickets-2005911311731","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Truth Against Itself. How can something as innocent as the concept of truth lead us into contradiction? Expert-led lectures in NYC bars.","date":"2027-01-15"},{"id":"untapped-met-opera-backstage-2027-01-16","name":"Backstage Tour of the Met Opera","dateISO":"2027-01-16T10:30:00","time":"10:30 AM","venue":"Metropolitan Opera","neighborhood":"Lincoln Center","price":"","url":"https://www.untappedcities.com/r/8f24aade?m=e11bbaaa-b71a-405d-a1c7-6fd2e8b54758","category":"tours_experiences","source":"Untapped New York","via":["Untapped New York"],"why":"Behind-the-scenes tour of areas usually off-limits, including the armory, wig room and scenic carpentry shop. More dates available.","date":"2027-01-16"},{"id":"feed-club-free-time-2027-01-16-death-cafe-discussion-group","name":"Death Cafe Discussion Group","dateISO":"2027-01-16T15:30:00","time":"3:30 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-16/event/774181","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"An informal, group-directed discussion of death with no agenda, objectives or themes. The purpose of Death Cafe is \"to increase awareness of death with a view to helping people make the most of their…","date":"2027-01-16"},{"id":"feed-nyc-resistor-2027-01-16-school-s-inn-session-revival","name":"School’s Inn Session: Revival","dateISO":"2027-01-16T19:00:00","time":"7:00 PM","venue":"NYC Resistor","neighborhood":"","price":"$5","url":"https://www.eventbrite.com/e/schools-inn-session-revival-tickets-2006340462332","category":"music_nightlife","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Come hang at a uniquely attentive and supportive open mic, where we share our collective attention to all forms of artistic expression","date":"2027-01-16"},{"id":"feed-nyc-resistor-2027-01-17-learn-to-use-a-laser-cutter-to-cut-and-e","name":"Learn to Use a Laser Cutter to Cut and Etch Your Own Designs","dateISO":"2027-01-17T13:00:00","time":"1:00 PM","venue":"NYC Resistor","neighborhood":"","price":"$85","url":"https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2006847701498","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"Harness the power of an Epilog 60 Watt Laser! In this class you'll learn everything you need.","date":"2027-01-17"},{"id":"feed-the-wisdom-bar-2027-01-18-how-freak-shows-built-broadway-l-the-wis","name":"How Freak Shows Built Broadway l The Wisdom Bar","dateISO":"2027-01-18T18:30:00","time":"6:30 PM","venue":"Threes Brewing Greenpoint, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/how-freak-shows-built-broadway-l-the-wisdom-bar-tickets-2006076178853","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"How Freak Shows Built Broadway: Media's [Disability] History. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-18"},{"id":"feed-makeville-studio-2027-01-18-intro-to-hand-tools-mallet","name":"Intro to Hand Tools: Mallet","dateISO":"2027-01-18T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-18"},{"id":"feed-makeville-studio-2027-01-18-simple-plywood-storage","name":"Simple Plywood Storage","dateISO":"2027-01-18T19:00:00","time":"7:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-18"},{"id":"feed-greenlight-bookstore-2027-01-19-fiction-book-group","name":"Fiction Book Group","dateISO":"2027-01-19T19:00:00","time":"7:00 PM","venue":"Hops Hill At Atlantic","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/fiction-book-group-tickets-2004976811616","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Our Fiction Book Group meets monthly to discuss a broad range of contemporary fiction, with the occasional diversion into classics!","date":"2027-01-19"},{"id":"feed-greenlight-bookstore-2027-01-19-book-launch-jessica-winter-with-david-ro","name":"Book Launch: Jessica Winter with David Roth","dateISO":"2027-01-19T19:30:00","time":"7:30 PM","venue":"Greenlight Bookstore in Fort Greene","neighborhood":"","price":"Free","url":"https://www.eventbrite.com/e/book-launch-jessica-winter-with-david-roth-tickets-2004976876811","category":"talks_lectures","source":"Greenlight Bookstore","via":["feed: Greenlight Bookstore"],"why":"Critically acclaimed author Jessica Winter launches a shape-shifting nocturne on art-making, family, resistance, and insanity.","date":"2027-01-19"},{"id":"feed-the-wisdom-bar-2027-01-20-public-art-who-gets-to-decide-l-the-wisd","name":"Public Art: Who Gets to Decide? l The Wisdom Bar","dateISO":"2027-01-20T18:30:00","time":"6:30 PM","venue":"Downtime, Manhattan","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/public-art-who-gets-to-decide-l-the-wisdom-bar-tickets-2006077121673","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Never look at a piece of public art the same way again. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-20"},{"id":"feed-club-free-time-2027-01-21-artists-discuss-new-work-nbsp-of-digital","name":"Artists Discuss New Work of Digital Photography, Tactile Objects, \u0026 Mixed Media","dateISO":"2027-01-21T18:30:00","time":"6:30 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-21/event/774112","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"Unseen Crucible is an artistic interpretation of a visual artist at the frontier of loss. Utilizing an intensive process of digital photography, tactile objects, and mixed media, portraitist…","date":"2027-01-21"},{"id":"feed-the-wisdom-bar-2027-01-22-the-loneliness-epidemic-what-it-is-and-h","name":"The Loneliness Epidemic: What It Is and How to Fix It l The Wisdom Bar","dateISO":"2027-01-22T18:30:00","time":"6:30 PM","venue":"Nook, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/the-loneliness-epidemic-what-it-is-and-how-to-fix-it-l-the-wisdom-bar-tickets-2006078555963","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"How can we fight back against the loneliness epidemic? Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-22"},{"id":"tenement-documented-2027-01-25","name":"Documented: Immigrant New York—12 Neighborhoods Launch","dateISO":"2027-01-25T18:30:00","time":"6:30 PM","venue":"Tenement Museum","neighborhood":"Lower East Side","price":"","url":"https://go.tenement.org/e/987572/-york-12-neighborhoods-launch-/grbb6b/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM","category":"talks_lectures","source":"Tenement Museum","via":["Tenement Museum"],"why":"Documented's Ethar El-Katatney, Nancy Foner, Annie Polland and Mazin Sidahmed launch a 12-month look at NYC's immigrant neighborhoods.","date":"2027-01-25"},{"id":"feed-the-wisdom-bar-2027-01-25-the-science-of-the-sideshow-l-the-wisdom","name":"The Science of the Sideshow l The Wisdom Bar","dateISO":"2027-01-25T18:30:00","time":"6:30 PM","venue":"Flop House Comedy Club, Brooklyn","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/the-science-of-the-sideshow-l-the-wisdom-bar-tickets-2006103380213","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"The psychology, biology and physics of the working acts of the sideshow. Expert-led lectures in bars and creative spaces across NYC.","date":"2027-01-25"},{"id":"feed-club-free-time-2027-01-26-vogue-food-wine-food-network-magazine-fo","name":"Vogue, Food \u0026 Wine, \u0026 Food Network Magazine Food Stylists Discuss Their Craft","dateISO":"2027-01-26T18:30:00","time":"6:30 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-26/event/774118","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"A conversation with three professionals who transform food into compelling images. Victoria Granof is a legendary food stylist whose career began with a decade-long collaboration with the late Irving…","date":"2027-01-26"},{"id":"feed-club-free-time-2027-01-27-archaeology-scholar-explores-mercantile-","name":"Archaeology Scholar Explores Mercantile Trade in the Mediterranean \u0026 Climate Change","dateISO":"2027-01-27T18:30:00","time":"6:30 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-lecture/2027-01-27/event/774124","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"At Kommos in Crete, excavations uncovered one of the great ancient maritime hubs of the Mediterranean. Today it is threatened by climate change. Research indicates its role as the Minoan port to 18th…","date":"2027-01-27"},{"id":"feed-the-wisdom-bar-2027-01-29-sheroes-of-nyc-the-untold-history-of-wom","name":"SHEroes of NYC: The Untold History of Women in New York l The Wisdom Bar","dateISO":"2027-01-29T18:30:00","time":"6:30 PM","venue":"Room 52, Manhattan","neighborhood":"","price":"$36.97","url":"https://www.eventbrite.com/e/sheroes-of-nyc-the-untold-history-of-women-in-new-york-l-the-wisdom-bar-tickets-2006103781413","category":"talks_lectures","source":"The Wisdom Bar","via":["feed: The Wisdom Bar"],"why":"Women who pioneered major NYC projects and received very little--sometimes no credit. Expert-led lectures in NYC bars.","date":"2027-01-29"},{"id":"feed-club-free-time-2027-01-29-curator-discusses-andy-warhol-s-use-of-i","name":"Curator Discusses Andy Warhol's Use of Images To Create Iconography","dateISO":"2027-01-29T19:00:00","time":"7:00 PM","venue":"New York City ( NYC )","neighborhood":"","price":"Free","url":"https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-29/event/774127","category":"talks_lectures","source":"Club Free Time","via":["feed: Club Free Time"],"why":"How did Andy Warhol transform the instant, seemingly disposable Polaroid snapshot into something timeless? This event features a conversation with collector and curator Jim Hedges IV, exploring the…","date":"2027-01-29"},{"id":"feed-nyc-resistor-2027-01-30-mask-chains-101-masks-on","name":"Mask Chains 101","dateISO":"2027-01-30T14:00:00","time":"2:00 PM","venue":"NYC Resistor","neighborhood":"","price":"$25","url":"https://www.eventbrite.com/e/mask-chains-101-masks-on-tickets-2004486179121","category":"workshops_classes","source":"NYC Resistor","via":["feed: NYC Resistor"],"why":"You will learn the basics of wire wrapping your own mask chain and go home with your own wire wrapped flower mask chain.","date":"2027-01-30"},{"id":"feed-makeville-studio-2027-01-31-wood-shop-basics-utensils-my","name":"Wood Shop Basics: Utensils - MY","dateISO":"2027-01-31T14:00:00","time":"2:00 PM","venue":"Makeville Studio","neighborhood":"","price":"","url":"https://www.makeville.com/classes","urlIsFallback":true,"category":"workshops_classes","source":"Makeville Studio","via":["feed: Makeville Studio"],"why":"","date":"2027-01-31"},{"id":"tenement-immigration-today-2027-02-03","name":"Immigration Today with Caitlin Dickerson and Muzaffar Chishti","dateISO":"2027-02-03T18:30:00","time":"6:30 PM","venue":"Tenement Museum","neighborhood":"Lower East Side","price":"","url":"https://go.tenement.org/e/987572/ickerson-and-muzaffar-chishti-/grbb6m/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM","category":"talks_lectures","source":"Tenement Museum","via":["Tenement Museum"],"why":"Panel assessing the past year of US immigration policy and what comes next, with Annie Polland.","date":"2027-02-03"},{"id":"cbh-freedom-limits-2027-02-09","name":"Freedom and Its Limits: Black Life in NYC Before the Civil War","dateISO":"2027-02-09T18:30:00","time":"6:30 PM","venue":"Center for Brooklyn History","neighborhood":"Brooklyn Heights","price":"","url":"https://click.bklynlibraryinfo.org/?qs=ABl7ImQiOjUwOTgsInQiOjY1NzIsInMiOjd9AAcAAAAAC8g1IE3DEGVc8RVDkwynFmeGoMKSOGTZJ_WEuMCiJ61fU1af5vSW63RO-v3IxeL3jx8UgncHBqbp7NWFFXUP_Yl1aSpQ30iY82hdxQ","category":"talks_lectures","source":"Center for Brooklyn History","via":["Brooklyn Public Library"],"why":"Historians Carla Peterson and Alex Manevitz discuss free Black New Yorkers' pursuit of independence and self-determination before the Civil War, led by CBH Chief Historian Dominique Jean-Louis.","date":"2027-02-09"},{"id":"feed-gotham-center-2027-02-09-soho-in-flux-art-real-estate-amp-the-hou","name":"SoHo In Flux: Art, Real Estate \u0026 the Housing Crisis","dateISO":"2027-02-09T18:30:00","time":"6:30 PM","venue":"Gotham Center","neighborhood":"","price":"","url":"https://www.gothamcenter.org/upcoming-events/soho-in-flux-art-real-estate-amp-the-housing-crisis","category":"talks_lectures","source":"Gotham Center","via":["feed: Gotham Center"],"why":"","date":"2027-02-09"},{"id":"feed-nerd-nite-nyc-2027-02-13-nerd-nite","name":"Nerd Nite","dateISO":"2027-02-13T19:00:00","time":"7:00 PM","venue":"Caveat, Manhattan","neighborhood":"","price":"$20.29-25.54","url":"https://www.eventbrite.com/e/nerd-nite-tickets-2005997516572","category":"talks_lectures","source":"Nerd Nite NYC","via":["feed: Nerd Nite NYC"],"why":"Nerd Nite NYC is back at Caveat NYC with three fun-yet-informative presentations!","date":"2027-02-13"},{"id":"feed-gotham-center-2027-02-15-revolutionary-ink-new-york-printers-and-","name":"Revolutionary Ink: New York Printers and the Promise of Democracy, 1693–1804","dateISO":"2027-02-15T18:30:00","time":"6:30 PM","venue":"Gotham Center","neighborhood":"","price":"","url":"https://www.gothamcenter.org/upcoming-events/0u696tjdf385xbqg5gy4tm36niv6hm","category":"talks_lectures","source":"Gotham Center","via":["feed: Gotham Center"],"why":"","date":"2027-02-15"},{"id":"cbh-dutch-slavery-2027-02-18","name":"Hidden Histories of Dutch Colonial New York: Slavery, Legacy, and Memory","dateISO":"2027-02-18T18:30:00","time":"6:30 PM","venue":"Center for Brooklyn History","neighborhood":"Brooklyn Heights","price":"","url":"https://click.bklynlibraryinfo.org/?qs=ABl7ImQiOjUwOTgsInQiOjY1NzIsInMiOjd9AAcAAAAAC8g1IE3GKstd0XlPBTWMo4sbgrOdoRVljZ83TD8pgA3U4MQ3HjL218vt1iXrSVKtUlqns3ObPdcY6o_mgpAyNvh9ml7bgbiXDhxz3w","category":"talks_lectures","source":"Center for Brooklyn History","via":["Brooklyn Public Library"],"why":"Historians Andrea Mosterman and Nicole Maskiell and journalist Debra Bruno trace slavery in New York to its Dutch colonial origins.","date":"2027-02-18"},{"id":"feed-gotham-center-2027-02-23-rediscovering-a-legendary-abolitionist-g","name":"Rediscovering a Legendary Abolitionist: Graham Hodges on Henry Highland Garnet","dateISO":"2027-02-23T18:30:00","time":"6:30 PM","venue":"Gotham Center","neighborhood":"","price":"","url":"https://www.gothamcenter.org/upcoming-events/100th-anniversary-of-emancipation","category":"talks_lectures","source":"Gotham Center","via":["feed: Gotham Center"],"why":"","date":"2027-02-23"},{"id":"feed-gotham-center-2027-03-02-fighting-for-new-york-activism-for-healt","name":"Fighting for New York: Activism for Health and Social Justice Since the 1960s","dateISO":"2027-03-02T18:30:00","time":"6:30 PM","venue":"Gotham Center","neighborhood":"","price":"","url":"https://www.gothamcenter.org/upcoming-events/lvptljhplh9edim29ff6b2w335vlrx","category":"talks_lectures","source":"Gotham Center","via":["feed: Gotham Center"],"why":"","date":"2027-03-02"},{"id":"feed-gotham-center-2027-03-16-matters-of-sex-katharine-bement-davis-an","name":"Matters of Sex: Katharine Bement Davis and America's First Sexual Revolution","dateISO":"2027-03-16T18:30:00","time":"6:30 PM","venue":"Gotham Center","neighborhood":"","price":"","url":"https://www.gothamcenter.org/upcoming-events/911-25th","category":"talks_lectures","source":"Gotham Center","via":["feed: Gotham Center"],"why":"","date":"2027-03-16"}],"discovered_sources":[]}/**/;
+
+(function() {
+  'use strict';
+
+  var CATEGORY_ORDER = [
+    'tech_ai',
+    'music_nightlife',
+    'film_screenings',
+    'art_exhibitions',
+    'talks_lectures',
+    'workshops_classes',
+    'tours_experiences',
+    'sports_fitness',
+    'festivals_parties',
+    'miscellaneous'
+  ];
+
+  var CATEGORY_CONFIG = {
+    tech_ai:           { label: 'Tech & AI',            color: '#3b82f6' },
+    music_nightlife:   { label: 'Music & Nightlife',    color: '#6366f1' },
+    talks_lectures:    { label: 'Talks & Lectures',     color: '#8b5cf6' },
+    workshops_classes:  { label: 'Workshops & Classes',   color: '#f59e0b' },
+    tours_experiences:  { label: 'Tours & Experiences',   color: '#10b981' },
+    sports_fitness:     { label: 'Sports & Fitness',      color: '#22c55e' },
+    film_screenings:    { label: 'Film & Screenings',     color: '#ef4444' },
+    art_exhibitions:    { label: 'Art & Exhibitions',     color: '#ec4899' },
+    festivals_parties: { label: 'Festivals & Parties',  color: '#06b6d4' },
+    miscellaneous:     { label: 'Miscellaneous',        color: '#6b7280' }
+  };
+
+  var POSITIVE_SIGNALS = ['thumbs_up'];
+
+  var SHORT_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+                      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function formatDate(dateStr) {
+    var parts = dateStr.split('-');
+    var d = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+    return SHORT_DAYS[d.getDay()] + ', ' + SHORT_MONTHS[d.getMonth()] + ' ' + d.getDate();
+  }
+
+  function groupByCategory(events) {
+    var groups = {};
+    for (var i = 0; i < events.length; i++) {
+      var cat = events[i].category || 'other';
+      if (!groups[cat]) groups[cat] = [];
+      groups[cat].push(events[i]);
+    }
+    return groups;
+  }
+
+  function createEl(tag, className) {
+    var el = document.createElement(tag);
+    if (className) el.className = className;
+    return el;
+  }
+
+  // Destination for an event's title link. Prefer the real event URL; when one
+  // is missing, fall back to a web search for the event so the link still goes
+  // somewhere useful instead of dead-ending on this page.
+  // Real event page when we have one. When no source carried a link the build
+  // flags `urlMissing`; the card then shows an explicit "no event page found"
+  // note and links to a web search so the event is still reachable.
+  function eventHref(evt) {
+    var u = (evt && evt.url ? String(evt.url) : '').trim();
+    if (/^https?:\/\//i.test(u)) return u;
+    var q = [evt && evt.name, evt && evt.venue, 'NYC'].filter(Boolean).join(' ');
+    return 'https://www.google.com/search?q=' + encodeURIComponent(q);
+  }
+
+  // "feed: Green-Wood Cemetery" -> "Green-Wood Cemetery (calendar feed)";
+  // anything else came from an email newsletter -> "(email list)".
+  function sourceLabel(via) {
+    var v = String(via || '');
+    if (/^feed:\s*/i.test(v)) return v.replace(/^feed:\s*/i, '') + ' (calendar feed)';
+    return v + ' (email list)';
+  }
+  function eventSourceText(evt) {
+    var vias = (evt && evt.via && evt.via.length) ? evt.via : (evt && evt.source ? [evt.source] : []);
+    var seen = {}, parts = [];
+    for (var i = 0; i < vias.length; i++) {
+      var l = sourceLabel(vias[i]);
+      if (!seen[l]) { seen[l] = true; parts.push(l); }
+    }
+    return parts.length ? 'Source: ' + parts.join(', ') : '';
+  }
+
+  function runsThroughLabel(evt) {
+    if (!evt || !evt.runsThrough) return '';
+    var d = new Date(evt.runsThrough + 'T12:00:00');
+    if (isNaN(d)) return '';
+    return 'Runs through ' + formatDate(evt.runsThrough) + (evt.occurrences ? ' (' + evt.occurrences + ' dates)' : '');
+  }
+
+  function createTabButton(label, tabKey, count) {
+    var btn = createEl('button', 'tab');
+    btn.setAttribute('data-tab', tabKey);
+    btn.appendChild(document.createTextNode(label + ' '));
+    var countSpan = createEl('span', 'count');
+    countSpan.textContent = String(count);
+    btn.appendChild(countSpan);
+    return btn;
+  }
+
+  function createEventCard(evt) {
+    var card = createEl('div', 'event-card');
+    var catConfig = CATEGORY_CONFIG[evt.category];
+    if (catConfig) {
+      card.style.setProperty('--accent', catConfig.color);
+    }
+
+    // Header: name link + price badge
+    var header = createEl('div', 'event-header');
+
+    var nameLink = createEl('a', 'event-name');
+    nameLink.textContent = evt.name;
+    nameLink.href = eventHref(evt);
+    nameLink.target = '_blank';
+    nameLink.rel = 'noopener noreferrer';
+    header.appendChild(nameLink);
+
+    if (evt.price) {
+      var badge = createEl('span', 'price-badge');
+      var isFree = evt.price.toLowerCase() === 'free';
+      badge.className = 'price-badge ' + (isFree ? 'free' : 'paid');
+      badge.textContent = evt.price;
+      header.appendChild(badge);
+    }
+
+    card.appendChild(header);
+
+    // Meta line: only non-empty parts, joined by the CSS "·" separator. Skip the
+    // whole line when nothing is present so no empty element/blank line renders.
+    var metaParts = [];
+    if (evt.date) metaParts.push(formatDate(evt.date));
+    if (evt.time) metaParts.push(evt.time);
+    if (evt.venue) metaParts.push(evt.venue);
+    if (evt.neighborhood) metaParts.push(evt.neighborhood);
+    if (runsThroughLabel(evt)) metaParts.push(runsThroughLabel(evt));
+
+    if (metaParts.length > 0) {
+      var meta = createEl('div', 'event-meta');
+      for (var m = 0; m < metaParts.length; m++) {
+        var span = createEl('span');
+        span.textContent = metaParts[m];
+        meta.appendChild(span);
+      }
+      card.appendChild(meta);
+    }
+
+    // Why sentence
+    if (evt.why) {
+      var why = createEl('div', 'event-why');
+      why.textContent = evt.why;
+      card.appendChild(why);
+    }
+
+    // Action row: feedback + save
+    var feedbackRow = createEl('div', 'feedback-row');
+    var signals = [
+      { key: 'thumbs_up',   label: '\u25B2' },
+      { key: 'thumbs_down', label: '\u25BC' }
+    ];
+
+    for (var s = 0; s < signals.length; s++) {
+      var btn = createEl('button', 'feedback-btn');
+      btn.textContent = signals[s].label;
+      btn.setAttribute('data-event-id', evt.id);
+      btn.setAttribute('data-signal', signals[s].key);
+      btn.setAttribute('title', signals[s].key === 'thumbs_up' ? 'More like this' : 'Less like this');
+      feedbackRow.appendChild(btn);
+    }
+
+    var saveBtn = createEl('button', 'save-btn');
+    saveBtn.textContent = '\u2606';
+    saveBtn.setAttribute('data-event-id', evt.id);
+    saveBtn.setAttribute('title', 'Save event');
+    if (savedEvents[evt.id]) {
+      saveBtn.classList.add('saved');
+      saveBtn.textContent = '\u2605';
+    }
+    feedbackRow.appendChild(saveBtn);
+
+    card.appendChild(feedbackRow);
+
+    if (evt.urlMissing) {
+      var nolink = createEl('div', 'event-nolink');
+      nolink.textContent = 'No event page in the source; title links to a web search.';
+      card.appendChild(nolink);
+    }
+
+    var srcText = eventSourceText(evt);
+    if (srcText) {
+      var srcEl = createEl('div', 'event-source');
+      srcEl.textContent = srcText;
+      card.appendChild(srcEl);
+    }
+
+    return card;
+  }
+
+  // Saved events state (localStorage only — single-browser, static site)
+  var savedEvents = {};
+  try {
+    var saved = localStorage.getItem('events-digest-saved');
+    if (saved) savedEvents = JSON.parse(saved);
+  } catch(e) {}
+
+  // All events indexed by id for quick lookup
+  var allEventsById = {};
+
+  function persistSaved() {
+    try { localStorage.setItem('events-digest-saved', JSON.stringify(savedEvents)); } catch(e) {}
+  }
+
+  function renderEvents(events, container) {
+    container.textContent = '';
+    if (!events || events.length === 0) {
+      var empty = createEl('div', 'empty-state');
+      empty.textContent = 'No events yet.';
+      container.appendChild(empty);
+      return;
+    }
+
+    var groups = groupByCategory(events);
+
+    for (var c = 0; c < CATEGORY_ORDER.length; c++) {
+      var catKey = CATEGORY_ORDER[c];
+      var catEvents = groups[catKey];
+      if (!catEvents || catEvents.length === 0) continue;
+
+      var config = CATEGORY_CONFIG[catKey];
+
+      var section = createEl('div', 'category-section');
+      var header = createEl('div', 'category-header');
+      var label = createEl('div', 'category-label');
+      label.textContent = (config ? config.label : catKey) + ' (' + catEvents.length + ')';
+      var toggle = createEl('span', 'category-toggle');
+      toggle.textContent = '\u25BC';
+      header.appendChild(label);
+      header.appendChild(toggle);
+      section.appendChild(header);
+
+      var body = createEl('div', 'category-body');
+      for (var e = 0; e < catEvents.length; e++) {
+        body.appendChild(createEventCard(catEvents[e]));
+      }
+      section.appendChild(body);
+
+      header.addEventListener('click', (function(sec) {
+        return function() { sec.classList.toggle('collapsed'); };
+      })(section));
+
+      container.appendChild(section);
+    }
+
+    // Render any categories not in CATEGORY_ORDER
+    var knownKeys = {};
+    for (var k = 0; k < CATEGORY_ORDER.length; k++) knownKeys[CATEGORY_ORDER[k]] = true;
+    for (var otherKey in groups) {
+      if (groups.hasOwnProperty(otherKey) && !knownKeys[otherKey]) {
+        var otherSection = createEl('div', 'category-section');
+        var otherHeader = createEl('div', 'category-header');
+        var otherLabel = createEl('div', 'category-label');
+        otherLabel.textContent = otherKey;
+        otherHeader.appendChild(otherLabel);
+        otherSection.appendChild(otherHeader);
+        var otherBody = createEl('div', 'category-body');
+        for (var oe = 0; oe < groups[otherKey].length; oe++) {
+          otherBody.appendChild(createEventCard(groups[otherKey][oe]));
+        }
+        otherSection.appendChild(otherBody);
+        container.appendChild(otherSection);
+      }
+    }
+  }
+
+  function getUniqueDays(events) {
+    var seen = {};
+    var days = [];
+    for (var i = 0; i < events.length; i++) {
+      var d = events[i].date;
+      if (d && !seen[d]) {
+        seen[d] = true;
+        days.push(d);
+      }
+    }
+    days.sort();
+    return days;
+  }
+
+  function filterByDay(events, dateStr) {
+    if (!dateStr) return events;
+    var result = [];
+    for (var i = 0; i < events.length; i++) {
+      if (events[i].date === dateStr) result.push(events[i]);
+    }
+    return result;
+  }
+
+  function renderSavedSection() {
+    var container = document.getElementById('saved-container');
+    container.textContent = '';
+
+    var ids = Object.keys(savedEvents);
+    if (ids.length === 0) return;
+
+    var section = createEl('div', 'saved-section');
+    var headerEl = createEl('div', 'saved-header');
+    var labelEl = createEl('div', 'saved-label');
+    labelEl.textContent = 'Saved (' + ids.length + ')';
+    headerEl.appendChild(labelEl);
+    section.appendChild(headerEl);
+
+    for (var i = 0; i < ids.length; i++) {
+      var evt = allEventsById[ids[i]] || savedEvents[ids[i]];
+      if (!evt) continue;
+
+      var card = createEl('div', 'saved-card');
+
+      var nameLink = createEl('a', 'event-name');
+      nameLink.textContent = evt.name;
+      nameLink.href = eventHref(evt);
+      nameLink.target = '_blank';
+      nameLink.rel = 'noopener noreferrer';
+      card.appendChild(nameLink);
+
+      var metaSpan = createEl('span', 'saved-meta');
+      var parts = [];
+      if (evt.date) parts.push(formatDate(evt.date));
+      if (evt.time) parts.push(evt.time);
+      if (evt.venue) parts.push(evt.venue);
+      metaSpan.textContent = parts.join(' \u00b7 ');
+      card.appendChild(metaSpan);
+
+      var unsaveBtn = createEl('button', 'unsave-btn');
+      unsaveBtn.textContent = '\u2715';
+      unsaveBtn.setAttribute('data-unsave-id', ids[i]);
+      unsaveBtn.setAttribute('title', 'Remove from saved');
+      card.appendChild(unsaveBtn);
+
+      section.appendChild(card);
+    }
+
+    container.appendChild(section);
+  }
+
+  // Per-source summary: events shown per source (descending), then configured
+  // sources that yielded nothing — the quickest way to spot a broken feed or a
+  // newsletter that stopped arriving.
+  function renderSourceSummary(data, allEvents) {
+    var wrapper = document.getElementById('sources-container');
+    var rep = data.meta && data.meta.source_report;
+    if (!rep) return;
+
+    var shownBy = {};
+    for (var i = 0; i < allEvents.length; i++) {
+      var vias = (allEvents[i].via && allEvents[i].via.length) ? allEvents[i].via : [allEvents[i].source || 'unknown'];
+      var seen = {};
+      for (var v = 0; v < vias.length; v++) {
+        var l = sourceLabel(vias[v]);
+        if (seen[l]) continue;
+        seen[l] = true;
+        shownBy[l] = (shownBy[l] || 0) + 1;
+      }
+    }
+    var counts = (rep.counts || []).map(function(c) {
+      var label = sourceLabel(c.source);
+      return { label: label, collected: c.count, shown: shownBy[label] || 0 };
+    });
+    counts.sort(function(a, b) { return b.shown - a.shown || b.collected - a.collected; });
+
+    var section = createEl('div', 'sources-section');
+    var title = createEl('div', 'sources-title');
+    title.textContent = 'Sources';
+    section.appendChild(title);
+
+    var sub = createEl('div', 'sources-sub');
+    sub.textContent = 'Events shown per source (collected before exclusions in parentheses).';
+    section.appendChild(sub);
+
+    for (var c = 0; c < counts.length; c++) {
+      var row = createEl('div', 'source-row');
+      var name = createEl('span');
+      var m = /^(.*) \((email list|calendar feed)\)$/.exec(counts[c].label);
+      name.textContent = m ? m[1] + ' ' : counts[c].label;
+      if (m) { var kind = createEl('span', 'source-kind'); kind.textContent = '(' + m[2] + ')'; name.appendChild(kind); }
+      var cnt = createEl('span', 'count');
+      cnt.textContent = counts[c].shown + (counts[c].collected !== counts[c].shown ? ' (' + counts[c].collected + ')' : '');
+      row.appendChild(name); row.appendChild(cnt);
+      section.appendChild(row);
+    }
+
+    var empty = rep.empty || [];
+    var sub2 = createEl('div', 'sources-sub');
+    sub2.textContent = empty.length ? 'No events from ' + empty.length + ' configured source' + (empty.length === 1 ? '' : 's') + ' (possibly broken):' : 'Every configured source contributed.';
+    section.appendChild(sub2);
+    for (var e = 0; e < empty.length; e++) {
+      var er = createEl('div', 'source-row source-empty');
+      var en = createEl('span'); en.textContent = empty[e];
+      var ec = createEl('span', 'count'); ec.textContent = '0';
+      er.appendChild(en); er.appendChild(ec);
+      section.appendChild(er);
+    }
+    wrapper.appendChild(section);
+  }
+
+  function renderDiscoveredSources(sources) {
+    var wrapper = document.getElementById('sources-container');
+    if (!sources || sources.length === 0) return;
+
+    var section = createEl('div', 'sources-section');
+
+    var title = createEl('div', 'sources-title');
+    title.textContent = 'Discovered Sources';
+    section.appendChild(title);
+
+    for (var i = 0; i < sources.length; i++) {
+      var src = sources[i];
+      var item = createEl('div', 'source-item');
+
+      var name = createEl('a', 'source-name');
+      name.textContent = src.name;
+      name.href = src.url || '#';
+      name.target = '_blank';
+      name.rel = 'noopener noreferrer';
+      item.appendChild(name);
+
+      if (src.description) {
+        var desc = createEl('div', 'source-desc');
+        desc.textContent = src.description;
+        item.appendChild(desc);
+      }
+
+      section.appendChild(item);
+    }
+
+    wrapper.appendChild(section);
+  }
+
+  function init() {
+    var data = EVENTS_DATA;
+    var BUCKETS = [
+      { key: 'thisWeek', label: 'This Week' },
+      { key: 'thisWeekend', label: 'This Weekend' },
+      { key: 'nextWeek', label: 'Next Week' },
+      { key: 'nextWeekend', label: 'Next Weekend' },
+      { key: 'later', label: 'Later' }
+    ];
+    var bucketEvents = {
+      thisWeek: data.thisWeek || [],
+      thisWeekend: data.thisWeekend || [],
+      nextWeek: data.nextWeek || [],
+      nextWeekend: data.nextWeekend || [],
+      later: data.later || []
+    };
+    // Only buckets with events get a tab — hides empty buckets, including
+    // "This Weekend" on Sunday runs (the build emits it empty).
+    var activeBuckets = BUCKETS.filter(function(b) { return bucketEvents[b.key].length > 0; });
+
+    // Index all events by id
+    var all = [];
+    for (var bk = 0; bk < BUCKETS.length; bk++) all = all.concat(bucketEvents[BUCKETS[bk].key]);
+    for (var ai = 0; ai < all.length; ai++) {
+      allEventsById[all[ai].id] = all[ai];
+    }
+
+    // Title
+    var titleEl = document.getElementById('digest-title');
+    titleEl.textContent = (data.meta && data.meta.title) ? data.meta.title : 'Events Digest';
+
+    // Collection stats
+    var statsContainer = document.getElementById('collection-stats');
+    var shown = all.length;
+    var total = (data.meta && data.meta.total_collected) ? data.meta.total_collected : null;
+    if (total && total > shown) {
+      var statsBar = createEl('div', 'stats-bar');
+      var digestDate = (data.meta && data.meta.week_start) ? data.meta.week_start : '';
+      var allFileUrl = '/digests/' + digestDate + '-all.json';
+      var statsText = document.createTextNode('Showing ' + shown + ' of ' + total + ' events found. ');
+      statsBar.appendChild(statsText);
+      var allLink = createEl('a');
+      allLink.href = allFileUrl;
+      allLink.target = '_blank';
+      allLink.textContent = 'View all ' + total;
+      statsBar.appendChild(allLink);
+      statsContainer.appendChild(statsBar);
+    }
+
+    // Saved section
+    renderSavedSection();
+
+    // Tab nav
+    var tabNav = document.getElementById('tab-nav');
+    var panelsContainer = document.getElementById('tab-panels');
+    var dayFilterContainer = document.getElementById('day-filter-container');
+
+    var panelsByKey = {};
+    for (var bi = 0; bi < activeBuckets.length; bi++) {
+      var bdef = activeBuckets[bi];
+      tabNav.appendChild(createTabButton(bdef.label, bdef.key, bucketEvents[bdef.key].length));
+      var panel = createEl('div', 'tab-panel');
+      panel.setAttribute('data-panel', bdef.key);
+      panelsContainer.appendChild(panel);
+      panelsByKey[bdef.key] = panel;
+    }
+
+    var activeTab = activeBuckets.length ? activeBuckets[0].key : null;
+    var activeDayFilter = null; // null = all days
+    try {
+      var st = localStorage.getItem('events-digest-tab');
+      if (st && bucketEvents[st] && bucketEvents[st].length > 0) activeTab = st;
+    } catch(e) {}
+
+    function renderDayFilter(events) {
+      dayFilterContainer.textContent = '';
+      var days = getUniqueDays(events);
+      if (days.length <= 1) return; // no filter needed for 0-1 days
+
+      var filterRow = createEl('div', 'day-filter');
+
+      var allPill = createEl('button', 'day-pill' + (activeDayFilter === null ? ' active' : ''));
+      allPill.textContent = 'All';
+      allPill.setAttribute('data-day', '');
+      filterRow.appendChild(allPill);
+
+      for (var i = 0; i < days.length; i++) {
+        var pill = createEl('button', 'day-pill' + (activeDayFilter === days[i] ? ' active' : ''));
+        pill.textContent = formatDate(days[i]);
+        pill.setAttribute('data-day', days[i]);
+        filterRow.appendChild(pill);
+      }
+
+      dayFilterContainer.appendChild(filterRow);
+    }
+
+    function renderCurrentView() {
+      if (!activeTab) return;
+      var events = bucketEvents[activeTab] || [];
+      var panel = panelsByKey[activeTab];
+      if (!panel) return;
+
+      renderDayFilter(events);
+
+      var filtered = activeDayFilter ? filterByDay(events, activeDayFilter) : events;
+      renderEvents(filtered, panel);
+    }
+
+    function activateTab(tabName) {
+      activeTab = tabName;
+      activeDayFilter = null; // reset day filter on tab switch
+
+      var tabs = tabNav.querySelectorAll('.tab');
+      for (var t = 0; t < tabs.length; t++) {
+        var isActive = tabs[t].getAttribute('data-tab') === tabName;
+        if (isActive) tabs[t].classList.add('active');
+        else tabs[t].classList.remove('active');
+      }
+
+      var panels = panelsContainer.querySelectorAll('.tab-panel');
+      for (var p = 0; p < panels.length; p++) {
+        var isActivePanel = panels[p].getAttribute('data-panel') === tabName;
+        if (isActivePanel) panels[p].classList.add('active');
+        else panels[p].classList.remove('active');
+      }
+
+      try { localStorage.setItem('events-digest-tab', tabName); } catch(e) {}
+      renderCurrentView();
+    }
+
+    // Tab clicks
+    tabNav.addEventListener('click', function(e) {
+      var target = e.target;
+      while (target && target !== tabNav) {
+        if (target.classList && target.classList.contains('tab')) {
+          var tabName = target.getAttribute('data-tab');
+          if (tabName) activateTab(tabName);
+          return;
+        }
+        target = target.parentElement;
+      }
+    });
+
+    // Day filter clicks
+    dayFilterContainer.addEventListener('click', function(e) {
+      if (!e.target.classList || !e.target.classList.contains('day-pill')) return;
+      var dayVal = e.target.getAttribute('data-day');
+      activeDayFilter = dayVal || null;
+      renderCurrentView();
+    });
+
+    if (activeTab) activateTab(activeTab);
+
+    // Global click delegation for feedback, save, unsave
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+
+      // Feedback buttons
+      if (target.classList && target.classList.contains('feedback-btn')) {
+        var eventId = target.getAttribute('data-event-id');
+        var signal = target.getAttribute('data-signal');
+        var row = target.parentElement;
+        var siblings = row.querySelectorAll('.feedback-btn');
+        for (var i = 0; i < siblings.length; i++) {
+          siblings[i].classList.remove('selected-positive', 'selected-negative');
+        }
+        var isPositive = POSITIVE_SIGNALS.indexOf(signal) !== -1;
+        target.classList.add(isPositive ? 'selected-positive' : 'selected-negative');
+        // Feedback is session-only for now (static site, no backend).
+        return;
+      }
+
+      // Save button
+      if (target.classList && target.classList.contains('save-btn')) {
+        var saveId = target.getAttribute('data-event-id');
+        if (savedEvents[saveId]) {
+          delete savedEvents[saveId];
+          target.classList.remove('saved');
+          target.textContent = '\u2606';
+        } else {
+          savedEvents[saveId] = allEventsById[saveId] || { id: saveId };
+          target.classList.add('saved');
+          target.textContent = '\u2605';
+        }
+        persistSaved();
+        renderSavedSection();
+        return;
+      }
+
+      // Unsave button
+      if (target.classList && target.classList.contains('unsave-btn')) {
+        var unsaveId = target.getAttribute('data-unsave-id');
+        delete savedEvents[unsaveId];
+        persistSaved();
+        renderSavedSection();
+        // Also update the star in the main list if visible
+        var stars = document.querySelectorAll('.save-btn[data-event-id="' + unsaveId + '"]');
+        for (var si = 0; si < stars.length; si++) {
+          stars[si].classList.remove('saved');
+          stars[si].textContent = '\u2606';
+        }
+        return;
+      }
+    });
+
+    // Discovered sources
+    renderSourceSummary(data, all);
+    renderDiscoveredSources(data.discovered_sources || []);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+</body>
+</html>

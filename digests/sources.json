@@ -1,10 +1,6 @@
 {
   "counts": [
     {
-      "source": "ny-adventure-club",
-      "count": 33
-    },
-    {
       "source": "feed: Club Free Time",
       "count": 23
     },
@@ -25,67 +21,31 @@
       "count": 10
     },
     {
-      "source": "transit-museum",
-      "count": 9
-    },
-    {
-      "source": "nypl",
-      "count": 7
-    },
-    {
-      "source": "Brooklyn Brainery",
-      "count": 7
-    },
-    {
-      "source": "brooklyn-craft-co",
-      "count": 7
-    },
-    {
-      "source": "ny-historical",
-      "count": 6
-    },
-    {
-      "source": "center-for-brooklyn-history",
-      "count": 6
-    },
-    {
-      "source": "momi",
-      "count": 6
-    },
-    {
       "source": "feed: Gowanus Dredgers",
       "count": 6
-    },
-    {
-      "source": "aia-ny",
-      "count": 5
     },
     {
       "source": "feed: Gotham Center",
       "count": 5
     },
     {
-      "source": "Thought Gallery",
-      "count": 3
+      "source": "The New York Historical",
+      "count": 4
     },
     {
-      "source": "brooklyn-museum",
-      "count": 3
+      "source": "Museum of the Moving Image",
+      "count": 4
     },
     {
       "source": "feed: Lectures on Tap",
       "count": 3
     },
     {
-      "source": "mcny",
+      "source": "Brooklyn Public Library",
       "count": 2
     },
     {
-      "source": "bpl-presents",
-      "count": 2
-    },
-    {
-      "source": "governors-island",
+      "source": "Tenement Museum",
       "count": 2
     },
     {
@@ -93,11 +53,15 @@
       "count": 2
     },
     {
-      "source": "brooklyn-botanic-garden",
+      "source": "Brooklyn Botanic Garden",
       "count": 1
     },
     {
-      "source": "tenement-museum",
+      "source": "Thought Gallery",
+      "count": 1
+    },
+    {
+      "source": "Untapped New York",
       "count": 1
     },
     {
@@ -110,6 +74,7 @@
     }
   ],
   "empty": [
+    "Brooklyn Brainery",
     "Center for Fiction",
     "The Skint",
     "BRIC",
@@ -121,7 +86,7 @@
     "Rooftop Films",
     "Photoville"
   ],
-  "contributing": 27,
+  "contributing": 18,
   "feedErrors": [
     {
       "source": "Green-Wood Cemetery",

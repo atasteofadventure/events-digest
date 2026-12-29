@@ -1,12 +1,24 @@
 {
   "counts": [
     {
+      "source": "feed: NYC Parks",
+      "count": 62
+    },
+    {
+      "source": "NY Adventure Club",
+      "count": 35
+    },
+    {
       "source": "feed: Club Free Time",
-      "count": 23
+      "count": 34
     },
     {
       "source": "feed: Makeville Studio",
-      "count": 21
+      "count": 20
+    },
+    {
+      "source": "feed: NYC Resistor",
+      "count": 11
     },
     {
       "source": "feed: Greenlight Bookstore",
@@ -17,32 +29,52 @@
       "count": 11
     },
     {
-      "source": "feed: NYC Resistor",
-      "count": 10
+      "source": "Brooklyn Bridge Park",
+      "count": 9
+    },
+    {
+      "source": "The New York Historical",
+      "count": 8
+    },
+    {
+      "source": "feed: Fort Greene Park Conservancy",
+      "count": 6
     },
     {
       "source": "feed: Gowanus Dredgers",
       "count": 6
     },
     {
+      "source": "Thought Gallery",
+      "count": 5
+    },
+    {
+      "source": "New York Transit Museum",
+      "count": 5
+    },
+    {
       "source": "feed: Gotham Center",
       "count": 5
     },
     {
-      "source": "The New York Historical",
+      "source": "Rooftop Cinema Club",
       "count": 4
     },
     {
-      "source": "Museum of the Moving Image",
+      "source": "Time Out New York",
       "count": 4
+    },
+    {
+      "source": "Brooklyn Brainery",
+      "count": 4
+    },
+    {
+      "source": "Untapped New York",
+      "count": 3
     },
     {
       "source": "feed: Lectures on Tap",
       "count": 3
-    },
-    {
-      "source": "Brooklyn Public Library",
-      "count": 2
     },
     {
       "source": "Tenement Museum",
@@ -57,44 +89,31 @@
       "count": 1
     },
     {
-      "source": "Thought Gallery",
-      "count": 1
-    },
-    {
-      "source": "Untapped New York",
-      "count": 1
-    },
-    {
-      "source": "feed: Fort Greene Park Conservancy",
-      "count": 1
-    },
-    {
-      "source": "feed: NY Mycological Society",
+      "source": "The Explorers Club",
       "count": 1
     }
   ],
   "empty": [
-    "Brooklyn Brainery",
     "Center for Fiction",
     "The Skint",
     "BRIC",
     "Gary's Guide",
     "Cerebral Valley",
     "Green-Wood Cemetery",
+    "NY Mycological Society",
     "Creative Coding NYC",
-    "NYC Parks",
     "Rooftop Films",
     "Photoville"
   ],
-  "contributing": 18,
+  "contributing": 23,
   "feedErrors": [
     {
       "source": "Green-Wood Cemetery",
       "error": "HTTP 403"
     },
     {
-      "source": "NYC Parks",
-      "error": "HTTP 405"
+      "source": "NY Mycological Society",
+      "error": "HTTP 403"
     }
   ]
 }

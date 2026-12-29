@@ -1,242 +1,1298 @@
 [
   {
-    "id": "bbg-lightscape-2026",
-    "name": "Lightscape at Brooklyn Botanic Garden",
-    "dateISO": "2026-12-23T17:00:00",
+    "id": "sofar-sounds-at-roebling-rink2027-01-07t19-30-00",
+    "name": "Sofar Sounds at Roebling Rink",
+    "dateISO": "2027-01-07T19:30:00",
+    "time": "7:30 PM",
+    "venue": "Roebling Rink, Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Free (skate $16-$20)",
+    "url": "https://us.list-manage.com/MM9Z9R1WGLH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=n6r-zIGPOedkdhwtt6qk1gm8R81fTdskaFO4-O0uWAKglxsjox_rxChoIyYv",
+    "category": "music_nightlife",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Pop-up concerts with two surprise NYC artists; Thursdays Jan 7-28 (7:30-9pm session)."
+  },
+  {
+    "id": "rink-theme-night-disco2027-01-05t19-30-00",
+    "name": "Rink Theme Night: Disco",
+    "dateISO": "2027-01-05T19:30:00",
+    "time": "7:30 PM",
+    "venue": "Roebling Rink, Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Skate ticket",
+    "url": "https://us.list-manage.com/MM9Z9R1WGLH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=n6r-zIGPOedkdhwtt6qk1gm8R81fTdskaFO4-O0uWAKglxsjox_rxChoIyYv",
+    "category": "music_nightlife",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Disco-themed skate night with curated playlist; costumes encouraged."
+  },
+  {
+    "id": "rink-theme-night-80-s-night2027-01-08t19-30-00",
+    "name": "Rink Theme Night: 80's Night",
+    "dateISO": "2027-01-08T19:30:00",
+    "time": "7:30 PM",
+    "venue": "Roebling Rink, Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Skate ticket",
+    "url": "https://us.list-manage.com/MM9Z9R1WGLH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=n6r-zIGPOedkdhwtt6qk1gm8R81fTdskaFO4-O0uWAKglxsjox_rxChoIyYv",
+    "category": "music_nightlife",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "80's-themed skate night with curated playlist; costumes encouraged."
+  },
+  {
+    "id": "rink-theme-night-rodeo-at-the-rink2027-01-19t19-30-00",
+    "name": "Rink Theme Night: Rodeo at the Rink",
+    "dateISO": "2027-01-19T19:30:00",
+    "time": "7:30 PM",
+    "venue": "Roebling Rink, Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Skate ticket",
+    "url": "https://us.list-manage.com/MM9Z9R1WGLH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=n6r-zIGPOedkdhwtt6qk1gm8R81fTdskaFO4-O0uWAKglxsjox_rxChoIyYv",
+    "category": "music_nightlife",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Country-music themed skate night; costumes encouraged."
+  },
+  {
+    "id": "rink-theme-night-heated-rivalry-off-campus2027-01-26t19-30-0",
+    "name": "Rink Theme Night: Heated Rivalry / Off Campus",
+    "dateISO": "2027-01-26T19:30:00",
+    "time": "7:30 PM",
+    "venue": "Roebling Rink, Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Skate ticket",
+    "url": "https://us.list-manage.com/MM9Z9R1WGLH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=n6r-zIGPOedkdhwtt6qk1gm8R81fTdskaFO4-O0uWAKglxsjox_rxChoIyYv",
+    "category": "music_nightlife",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Hockey-romance themed skate night with curated playlist; costumes encouraged."
+  },
+  {
+    "id": "mulchfest-2027-chipping-weekend2027-01-09t10-00-00",
+    "name": "Mulchfest 2027: Chipping Weekend",
+    "dateISO": "2027-01-09T10:00:00",
     "time": "",
-    "venue": "Brooklyn Botanic Garden",
-    "neighborhood": "Prospect Heights",
-    "price": "",
-    "url": "https://enews.bbg.org/q/eK5bzA0tRLDv0XmyO_6vqX9MGAwdeerhKloZcOJc2FyYWguZmVsbGF5QGdtYWlsLmNvbcOIuC-E7K_FfaLOfX5zypovmDr0vgg",
-    "category": "festivals_parties",
-    "source": "Brooklyn Botanic Garden",
-    "via": [
-      "Brooklyn Botanic Garden"
-    ],
-    "why": "Illuminated evening trail of light installations through the garden, with treats like snowman kits, cookie decorating kits and spiced drinks. Runs through Jan 3."
-  },
-  {
-    "id": "cbh-freedom-limits-2027-02-09",
-    "name": "Freedom and Its Limits: Black Life in NYC Before the Civil War",
-    "dateISO": "2027-02-09T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Center for Brooklyn History",
-    "neighborhood": "Brooklyn Heights",
-    "price": "",
-    "url": "https://click.bklynlibraryinfo.org/?qs=ABl7ImQiOjUwOTgsInQiOjY1NzIsInMiOjd9AAcAAAAAC8g1IE3DEGVc8RVDkwynFmeGoMKSOGTZJ_WEuMCiJ61fU1af5vSW63RO-v3IxeL3jx8UgncHBqbp7NWFFXUP_Yl1aSpQ30iY82hdxQ",
-    "category": "talks_lectures",
-    "source": "Center for Brooklyn History",
-    "via": [
-      "Brooklyn Public Library"
-    ],
-    "why": "Historians Carla Peterson and Alex Manevitz discuss free Black New Yorkers' pursuit of independence and self-determination before the Civil War, led by CBH Chief Historian Dominique Jean-Louis."
-  },
-  {
-    "id": "cbh-dutch-slavery-2027-02-18",
-    "name": "Hidden Histories of Dutch Colonial New York: Slavery, Legacy, and Memory",
-    "dateISO": "2027-02-18T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Center for Brooklyn History",
-    "neighborhood": "Brooklyn Heights",
-    "price": "",
-    "url": "https://click.bklynlibraryinfo.org/?qs=ABl7ImQiOjUwOTgsInQiOjY1NzIsInMiOjd9AAcAAAAAC8g1IE3GKstd0XlPBTWMo4sbgrOdoRVljZ83TD8pgA3U4MQ3HjL218vt1iXrSVKtUlqns3ObPdcY6o_mgpAyNvh9ml7bgbiXDhxz3w",
-    "category": "talks_lectures",
-    "source": "Center for Brooklyn History",
-    "via": [
-      "Brooklyn Public Library"
-    ],
-    "why": "Historians Andrea Mosterman and Nicole Maskiell and journalist Debra Bruno trace slavery in New York to its Dutch colonial origins."
-  },
-  {
-    "id": "tg-christmas-carol-pac",
-    "name": "A Christmas Carol (immersive theater-in-the-round)",
-    "dateISO": "2026-12-23T19:00:00",
-    "time": "",
-    "venue": "PAC NYC, Perelman Performing Arts Center",
-    "neighborhood": "Financial District",
-    "price": "",
-    "url": "https://d5j56304.na1.hubspotlinks.com/Ctc/Y+113/d5j56304/VVt9jQ4GddwhW8r6sr09lnt_wW2bnPc75YHwSWMGxfV03lcr6W7lCdLW6lZ3mdW580Hd43-cD49N289wl5wYzsHW4WMPLp3F55PXW176YFd95VBk3Vp67b42W_8RYN1q6BSbd-rnkV4B-rk7HH7jVW735k5W5lFSrsW38RjH062mTPKW5h-XFl6ZJK8MV_hlDt8D07sYW8CpyGh7hWrqhW4zmWP6572CcYVd62px64LNhnW1rptdL8j_KDNW5mcjqV1-W9k3W1JZdDY44gspWW4FQCWM5MlRbSW6JfFbL8Lb9KWW7VKXcf5TGJHKN3ltfFPwy1P0VrZKqY10JDHzN6CnKVsc28-cW2Z55QS8xbmW7f2bhVfz04",
+    "venue": "Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Free",
+    "url": "https://us.list-manage.com/hSTQ_cwF6IA?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=IdJlaCddQoeZIbva7Zmpbl_umG_r45J6T7WZrGW07pyy1v8JL3fpdz6rwbY5",
     "category": "miscellaneous",
-    "source": "PAC NYC",
+    "source": "Brooklyn Bridge Park",
     "via": [
-      "Thought Gallery"
+      "Brooklyn Bridge Park"
     ],
-    "why": "Jack Thorne and Matthew Warchus's candlelit staging with Andy Karl as Scrooge, carols and handheld bells. Runs through Jan 3."
+    "why": "Recycle your Christmas tree into wood chips for the Park; Chipping Weekend Jan 9-10 (trees collected Dec 26-Jan 8)."
   },
   {
-    "id": "tenement-documented-2027-01-25",
-    "name": "Documented: Immigrant New York—12 Neighborhoods Launch",
-    "dateISO": "2027-01-25T18:30:00",
+    "id": "nature-journaling-winter-phenology2027-01-09t10-00-00",
+    "name": "Nature Journaling: Winter Phenology",
+    "dateISO": "2027-01-09T10:00:00",
+    "time": "10:00 AM",
+    "venue": "Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Free",
+    "url": "https://us.list-manage.com/Fbb0dq8WEBF?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=NPYeUXWcyXRlcQ_Z4elf1SsHPjPdbjShS0EqiAuYn5r5SmIKsC5Utt4bH5j6",
+    "category": "workshops_classes",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Free workshop on seasonal change through observation and creative journaling."
+  },
+  {
+    "id": "duck-walk-winter-birding2027-01-10t09-30-00",
+    "name": "Duck Walk: Winter Birding",
+    "dateISO": "2027-01-10T09:30:00",
+    "time": "9:30 AM",
+    "venue": "Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Free",
+    "url": "https://us.list-manage.com/10NzZvz2ADH?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=Nykp8FkZB6E4Lybx2E7DrCXWIFE2M2RYITIghAj9H-TiHNWkgjM1V4bX3Qlo",
+    "category": "tours_experiences",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Waterfront walk to spot winter waterfowl; binoculars to borrow."
+  },
+  {
+    "id": "winter-tree-identification-walk2027-01-23t10-00-00",
+    "name": "Winter Tree Identification Walk",
+    "dateISO": "2027-01-23T10:00:00",
+    "time": "10:00 AM",
+    "venue": "Brooklyn Bridge Park",
+    "neighborhood": "Brooklyn Bridge Park",
+    "price": "Free",
+    "url": "https://us.list-manage.com/odrfDLZULba?e=f1dda4130f&c2id=0a8fd4bc98c2d88e35aa89bbde74178d&m=OFfX8khjb9pAbWE1pbZ3S3TOXnS2N_0d5wgNgmwUym1ScwdBL1o1n3tDzulM",
+    "category": "tours_experiences",
+    "source": "Brooklyn Bridge Park",
+    "via": [
+      "Brooklyn Bridge Park"
+    ],
+    "why": "Identify trees by buds, bark and branches in winter."
+  },
+  {
+    "id": "exploring-the-grand-apartments-of-the-upper-west-side2026-12",
+    "name": "Exploring the Grand Apartments of the Upper West Side",
+    "dateISO": "2026-12-30T11:00:00",
+    "time": "Varies",
+    "venue": "Upper West Side",
+    "neighborhood": "Upper West Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006071470771",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour; also Jan 2 and Jan 24."
+  },
+  {
+    "id": "rare-look-inside-m-s-schmalberg-nyc-s-last-custom-fabric-flo",
+    "name": "Rare Look Inside M&S Schmalberg: NYC's Last Custom Fabric Flower Factory",
+    "dateISO": "2026-12-31T09:30:00",
+    "time": "9:30 AM",
+    "venue": "M&S Schmalberg",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2005791606690",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Visit NYC's last custom fabric flower factory."
+  },
+  {
+    "id": "exploring-new-york-penn-station-gilded-age-remnants-to-moyni",
+    "name": "Exploring New York Penn Station: Gilded Age Remnants to Moynihan Train Hall",
+    "dateISO": "2027-01-01T13:00:00",
+    "time": "1:00 PM",
+    "venue": "Penn Station / Moynihan Train Hall",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://www.nyadventureclub.com/event/1982786266097",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour from Gilded Age remnants to Moynihan Train Hall."
+  },
+  {
+    "id": "secret-parlor-jazz-new-year-s-day-variety-show-dinner-vintag",
+    "name": "Secret Parlor Jazz: New Year's Day Variety Show, Dinner & Vintage Films",
+    "dateISO": "2027-01-01T17:00:00",
+    "time": "5:00 PM",
+    "venue": "Secret parlor",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006130433129",
+    "category": "music_nightlife",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "New Year's Day variety show with dinner and vintage films."
+  },
+  {
+    "id": "brooklyn-heights-at-twilight-the-weird-wonderful-and-in-betw",
+    "name": "Brooklyn Heights at Twilight: The Weird, Wonderful, and In-Between",
+    "dateISO": "2027-01-02T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Brooklyn Heights",
+    "neighborhood": "Brooklyn Heights",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2005795542462",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Twilight walking tour of Brooklyn Heights."
+  },
+  {
+    "id": "exclusive-tour-inside-the-woolworth-building-nyc-s-cathedral",
+    "name": "Exclusive Tour Inside the Woolworth Building: NYC's Cathedral of Commerce",
+    "dateISO": "2027-01-02T12:00:00",
+    "time": "Varies",
+    "venue": "Woolworth Building",
+    "neighborhood": "Tribeca",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2005791582618",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Interior tour; weekends through Jan 31 and select weekdays at 6pm."
+  },
+  {
+    "id": "exploring-greenwich-village-s-music-history-from-dylan-to-sp",
+    "name": "Exploring Greenwich Village's Music History: From Dylan to Springsteen",
+    "dateISO": "2027-01-03T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Greenwich Village",
+    "neighborhood": "Greenwich Village",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2005795627717",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of the Village music scene."
+  },
+  {
+    "id": "inside-the-living-torah-museum-see-touch-wear-archaeological",
+    "name": "Inside The Living Torah Museum: See, Touch & Wear Archaeological Treasures",
+    "dateISO": "2027-01-03T13:00:00",
+    "time": "1:00 PM",
+    "venue": "Living Torah Museum",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/1982786305214",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Hands-on visit with archaeological artifacts."
+  },
+  {
+    "id": "exploring-grand-central-terminal-and-the-subterranean-lirr-s",
+    "name": "Exploring Grand Central Terminal and the Subterranean LIRR Station",
+    "dateISO": "2027-01-03T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Grand Central Terminal",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006378009637",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of Grand Central and the LIRR station beneath it; also Jan 23."
+  },
+  {
+    "id": "secret-parlor-jazz-home-cooked-tunes-bbq-dinner2027-01-03t14",
+    "name": "Secret Parlor Jazz: Home-Cooked Tunes & BBQ Dinner",
+    "dateISO": "2027-01-03T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Secret parlor",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/1996989633752",
+    "category": "music_nightlife",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Weekly Sunday jazz with BBQ dinner, through Feb 28."
+  },
+  {
+    "id": "the-secret-world-of-flowers-behind-the-scenes-floral-distric",
+    "name": "The Secret World of Flowers: Behind-the-Scenes Floral District Tour",
+    "dateISO": "2027-01-08T09:30:00",
+    "time": "9:30 AM",
+    "venue": "Flower District",
+    "neighborhood": "Chelsea",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006321318071",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Fridays Jan 8, 15, 22."
+  },
+  {
+    "id": "the-city-speaks-an-interactive-one-man-show-of-new-york-slan",
+    "name": "The City Speaks: An Interactive One-Man Show of New York Slang & Speech",
+    "dateISO": "2027-01-08T18:30:00",
     "time": "6:30 PM",
-    "venue": "Tenement Museum",
-    "neighborhood": "Lower East Side",
-    "price": "",
-    "url": "https://go.tenement.org/e/987572/-york-12-neighborhoods-launch-/grbb6b/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM",
+    "venue": "",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006321310047",
     "category": "talks_lectures",
-    "source": "Tenement Museum",
+    "source": "NY Adventure Club",
     "via": [
-      "Tenement Museum"
+      "NY Adventure Club"
     ],
-    "why": "Documented's Ethar El-Katatney, Nancy Foner, Annie Polland and Mazin Sidahmed launch a 12-month look at NYC's immigrant neighborhoods."
+    "why": "Interactive one-man show on NYC speech."
   },
   {
-    "id": "tenement-immigration-today-2027-02-03",
-    "name": "Immigration Today with Caitlin Dickerson and Muzaffar Chishti",
-    "dateISO": "2027-02-03T18:30:00",
-    "time": "6:30 PM",
-    "venue": "Tenement Museum",
-    "neighborhood": "Lower East Side",
-    "price": "",
-    "url": "https://go.tenement.org/e/987572/ickerson-and-muzaffar-chishti-/grbb6m/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM",
-    "category": "talks_lectures",
-    "source": "Tenement Museum",
+    "id": "exploring-the-james-a-farley-building-post-office-to-moyniha",
+    "name": "Exploring the James A. Farley Building: Post Office to Moynihan Train Hall",
+    "dateISO": "2027-01-09T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Farley Building",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/749990540897",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
     "via": [
-      "Tenement Museum"
+      "NY Adventure Club"
     ],
-    "why": "Panel assessing the past year of US immigration policy and what comes next, with Annie Polland."
+    "why": "Walking tour of the Farley Building."
   },
   {
-    "id": "nyhist-tour-gallery-tour-irish-literature2",
+    "id": "exclusive-trip-inside-the-loew-s-paradise-a-1929-movie-palac",
+    "name": "Exclusive Trip Inside the Loew's Paradise: A 1929 Movie Palace Reborn",
+    "dateISO": "2027-01-09T12:45:00",
+    "time": "12:45 PM",
+    "venue": "Loew's Paradise",
+    "neighborhood": "Bronx",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006122034007",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of a restored 1929 movie palace."
+  },
+  {
+    "id": "east-village-rocks-exploring-the-neighborhood-s-rock-music-l",
+    "name": "East Village, Rocks! Exploring the Neighborhood's Rock Music Legacy",
+    "dateISO": "2027-01-10T11:00:00",
+    "time": "11:00 AM",
+    "venue": "East Village",
+    "neighborhood": "East Village",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2000330892547",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of East Village rock history."
+  },
+  {
+    "id": "look-up-the-hidden-history-of-nyc-s-wooden-water-towers2027-",
+    "name": "Look Up! The Hidden History of NYC's Wooden Water Towers",
+    "dateISO": "2027-01-10T11:00:00",
+    "time": "11:00 AM",
+    "venue": "",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006071811791",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour on wooden water towers."
+  },
+  {
+    "id": "underground-manhattan-exploring-the-history-of-the-nyc-subwa",
+    "name": "Underground Manhattan: Exploring the History of the NYC Subway System",
+    "dateISO": "2027-01-10T14:00:00",
+    "time": "2:00 PM",
+    "venue": "",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006378013649",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Subway history tour."
+  },
+  {
+    "id": "exclusive-caviar-tasting-experience-the-urbani-truffle-lab-n",
+    "name": "Exclusive Caviar Tasting Experience @ The Urbani Truffle Lab NYC",
+    "dateISO": "2027-01-14T18:00:00",
+    "time": "6:00 PM",
+    "venue": "Urbani Truffle Lab",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006324909814",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Caviar tasting."
+  },
+  {
+    "id": "exploring-gilded-age-gramercy-walking-the-streets-to-inside-",
+    "name": "Exploring Gilded Age Gramercy: Walking the Streets to Inside The Players",
+    "dateISO": "2027-01-15T12:45:00",
+    "time": "12:45 PM",
+    "venue": "Gramercy / The Players",
+    "neighborhood": "Gramercy",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2005291194945",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walk plus visit inside The Players club."
+  },
+  {
+    "id": "exclusive-after-hours-tour-the-united-nations-headquarters20",
+    "name": "Exclusive After-Hours Tour @ The United Nations Headquarters",
+    "dateISO": "2027-01-15T17:00:00",
+    "time": "5:00 PM",
+    "venue": "United Nations HQ",
+    "neighborhood": "Turtle Bay",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006072112691",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "After-hours UN tour."
+  },
+  {
+    "id": "behind-the-scenes-the-national-arts-club-1844-tilden-mansion",
+    "name": "Behind-the-Scenes @ The National Arts Club & 1844 Tilden Mansion",
+    "dateISO": "2027-01-16T11:00:00",
+    "time": "11:00 AM",
+    "venue": "National Arts Club",
+    "neighborhood": "Gramercy",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006072675374",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of the club and Tilden Mansion."
+  },
+  {
+    "id": "exclusive-trip-inside-the-loew-s-valencia-a-movie-palace-und",
+    "name": "Exclusive Trip Inside the Loew's Valencia: A Movie Palace Under the Stars",
+    "dateISO": "2027-01-16T12:30:00",
+    "time": "12:30 PM",
+    "venue": "Loew's Valencia",
+    "neighborhood": "Queens",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2004955802778",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of a movie palace."
+  },
+  {
+    "id": "the-garbage-that-built-new-york-a-walk-through-nyc-s-trash-r",
+    "name": "The Garbage That Built New York: A Walk Through NYC's Trash & Rat History",
+    "dateISO": "2027-01-16T14:00:00",
+    "time": "2:00 PM",
+    "venue": "",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2003011257591",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of trash and rat history."
+  },
+  {
+    "id": "after-hours-tour-the-cathedral-of-st-john-the-divine-from-cr",
+    "name": "After-Hours Tour @ The Cathedral of St. John the Divine: From Crypt to Roof",
+    "dateISO": "2027-01-16T17:00:00",
+    "time": "5:00 PM",
+    "venue": "Cathedral of St. John the Divine",
+    "neighborhood": "Morningside Heights",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006072103664",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "After-hours cathedral tour."
+  },
+  {
+    "id": "tracing-the-battle-of-brooklyn-a-revolutionary-war-battlefie",
+    "name": "Tracing the Battle of Brooklyn: A Revolutionary War Battlefield Walk",
+    "dateISO": "2027-01-17T12:00:00",
+    "time": "12:00 PM",
+    "venue": "",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006072592125",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Revolutionary War battlefield walk."
+  },
+  {
+    "id": "art-of-the-second-avenue-subway-nyc-s-underground-museum-202",
+    "name": "Art of the Second Avenue Subway: NYC's Underground \"Museum\"",
+    "dateISO": "2027-01-17T13:00:00",
+    "time": "1:00 PM",
+    "venue": "Second Avenue Subway",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2002150825014",
+    "category": "art_exhibitions",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of subway station art."
+  },
+  {
+    "id": "gargoyles-of-greenwich-village-exploring-the-neighborhood-s-",
+    "name": "Gargoyles of Greenwich Village: Exploring the Neighborhood's Stone Bestiary",
+    "dateISO": "2027-01-17T14:00:00",
+    "time": "2:00 PM",
+    "venue": "Greenwich Village",
+    "neighborhood": "Greenwich Village",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2007732028544",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Gargoyle walking tour."
+  },
+  {
+    "id": "exclusive-whiskey-tasting-aboard-the-1885-tall-ship-wavertre",
+    "name": "Exclusive Whiskey Tasting Aboard the 1885 Tall Ship Wavertree",
+    "dateISO": "2027-01-22T18:45:00",
+    "time": "6:45 PM",
+    "venue": "Tall Ship Wavertree",
+    "neighborhood": "Seaport",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006312760475",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Whiskey tasting aboard a tall ship."
+  },
+  {
+    "id": "behind-the-scenes-new-york-society-library-nyc-s-oldest-libr",
+    "name": "Behind the Scenes @ New York Society Library: NYC's Oldest Library",
+    "dateISO": "2027-01-23T11:00:00",
+    "time": "11:00 AM",
+    "venue": "New York Society Library",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006322158585",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Behind-the-scenes tour; also 12:30 and 3pm."
+  },
+  {
+    "id": "exploring-the-grand-mansions-hidden-histories-of-park-slope2",
+    "name": "Exploring the Grand Mansions & Hidden Histories of Park Slope",
+    "dateISO": "2027-01-24T12:00:00",
+    "time": "12:00 PM",
+    "venue": "Park Slope",
+    "neighborhood": "Park Slope",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2006322168615",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Walking tour of Park Slope mansions."
+  },
+  {
+    "id": "exclusive-truffle-pasta-making-experience-the-urbani-truffle",
+    "name": "Exclusive Truffle Pasta Making Experience @ The Urbani Truffle Lab NYC",
+    "dateISO": "2027-01-28T18:00:00",
+    "time": "6:00 PM",
+    "venue": "Urbani Truffle Lab",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2003674532464",
+    "category": "workshops_classes",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Truffle pasta-making class."
+  },
+  {
+    "id": "behind-the-scenes-lincoln-center-extended-tour-inside-iconic",
+    "name": "Behind-the-Scenes @ Lincoln Center: Extended Tour Inside Iconic Halls",
+    "dateISO": "2027-01-29T14:45:00",
+    "time": "2:45 PM",
+    "venue": "Lincoln Center",
+    "neighborhood": "Lincoln Square",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2007025044937",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Extended tour of Lincoln Center halls."
+  },
+  {
+    "id": "inside-the-society-of-illustrators-norman-rockwell-painting-",
+    "name": "Inside the Society of Illustrators: Norman Rockwell Painting to Archives",
+    "dateISO": "2027-01-29T15:00:00",
+    "time": "3:00 PM",
+    "venue": "Society of Illustrators",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2007025128186",
+    "category": "art_exhibitions",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of the Society of Illustrators."
+  },
+  {
+    "id": "the-secret-eats-of-chinatown-manhattan-food-crawl2027-01-31t",
+    "name": "The Secret Eats of Chinatown, Manhattan Food Crawl",
+    "dateISO": "2027-01-31T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Chinatown",
+    "neighborhood": "Chinatown",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2004953013435",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Food crawl."
+  },
+  {
+    "id": "behind-the-scenes-temple-emanu-el2027-01-31t14-30-00",
+    "name": "Behind-the-Scenes @ Temple Emanu-El",
+    "dateISO": "2027-01-31T14:30:00",
+    "time": "2:30 PM",
+    "venue": "Temple Emanu-El",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://nyadventureclub.com/event/2007025296690",
+    "category": "tours_experiences",
+    "source": "NY Adventure Club",
+    "via": [
+      "NY Adventure Club"
+    ],
+    "why": "Tour of one of the world's largest synagogues."
+  },
+  {
+    "id": "art-deco-icons-of-nyc-tour2027-01-03t10-00-00",
+    "name": "Art Deco Icons of NYC Tour",
+    "dateISO": "2027-01-03T10:00:00",
+    "time": "10:00 AM",
+    "venue": "",
+    "neighborhood": "Manhattan",
+    "price": "Free for members",
+    "url": "https://www.untappedcities.com/r/1b5326d2?m=e11bbaaa-b71a-405d-a1c7-6fd2e8b54758",
+    "category": "tours_experiences",
+    "source": "Untapped New York",
+    "via": [
+      "Untapped New York"
+    ],
+    "why": "Tour of Chrysler Building, Rockefeller Center and more."
+  },
+  {
+    "id": "backstage-tour-of-the-met-opera2027-01-16t10-30-00",
+    "name": "Backstage Tour of the Met Opera",
+    "dateISO": "2027-01-16T10:30:00",
+    "time": "10:30 AM",
+    "venue": "Metropolitan Opera",
+    "neighborhood": "Lincoln Square",
+    "price": "$15 off for members",
+    "url": "https://www.untappedcities.com/r/95e9d890?m=e11bbaaa-b71a-405d-a1c7-6fd2e8b54758",
+    "category": "tours_experiences",
+    "source": "Untapped New York",
+    "via": [
+      "Untapped New York"
+    ],
+    "why": "Backstage access: armory, wig room, scenic carpentry shop."
+  },
+  {
+    "id": "secrets-of-grand-central-terminal-tour2026-12-30t10-00-00",
+    "name": "Secrets of Grand Central Terminal Tour",
+    "dateISO": "2026-12-30T10:00:00",
+    "time": "Daily",
+    "venue": "Grand Central Terminal",
+    "neighborhood": "Midtown",
+    "price": "Free for members",
+    "url": "https://www.untappedcities.com/r/ef480c8c?m=e11bbaaa-b71a-405d-a1c7-6fd2e8b54758",
+    "category": "tours_experiences",
+    "source": "Untapped New York",
+    "via": [
+      "Untapped New York"
+    ],
+    "why": "Daily tour of hidden tennis courts, lost theater and speakeasy."
+  },
+  {
+    "id": "docent-led-gallery-tour-irish-literature-history-myth-since-",
     "name": "Docent-led Gallery Tour: Irish Literature: History & Myth Since 1798",
     "dateISO": "2027-01-05T15:00:00",
     "time": "3:00 PM",
     "venue": "The New York Historical",
     "neighborhood": "Upper West Side",
-    "price": "Free with admission",
+    "price": "See event page",
     "url": "https://www.nyhistory.org/programs/gallery-tour-irish-literature2?date=2027-01-05",
     "category": "tours_experiences",
     "source": "The New York Historical",
     "via": [
       "The New York Historical"
     ],
-    "why": "Docent-led walk through the galleries on the theme 'Irish Literature: History & Myth Since 1798'."
+    "why": "Docent-led gallery tour."
   },
   {
-    "id": "nyhist-tour-gallery-tour-new-york-new-york5",
+    "id": "docent-led-gallery-tour-new-york-new-york2027-01-07t15-00-00",
     "name": "Docent-led Gallery Tour: New York, New York",
     "dateISO": "2027-01-07T15:00:00",
     "time": "3:00 PM",
     "venue": "The New York Historical",
     "neighborhood": "Upper West Side",
-    "price": "Free with admission",
+    "price": "See event page",
     "url": "https://www.nyhistory.org/programs/gallery-tour-new-york-new-york5?date=2027-01-07",
     "category": "tours_experiences",
     "source": "The New York Historical",
     "via": [
       "The New York Historical"
     ],
-    "why": "Docent-led walk through the galleries on the theme 'New York, New York'."
+    "why": "Docent-led gallery tour."
   },
   {
-    "id": "nyhist-tour-gallery-tour-the-weitzman-shoe-museum1",
+    "id": "docent-led-gallery-tour-the-weitzman-shoe-museum2027-01-08t1",
     "name": "Docent-led Gallery Tour: The Weitzman Shoe Museum",
     "dateISO": "2027-01-08T11:30:00",
     "time": "11:30 AM",
     "venue": "The New York Historical",
     "neighborhood": "Upper West Side",
-    "price": "Free with admission",
+    "price": "See event page",
     "url": "https://www.nyhistory.org/programs/gallery-tour-the-weitzman-shoe-museum1?date=2027-01-08",
     "category": "tours_experiences",
     "source": "The New York Historical",
     "via": [
       "The New York Historical"
     ],
-    "why": "Docent-led walk through the galleries on the theme 'The Weitzman Shoe Museum'."
+    "why": "Docent-led tour of the Weitzman shoe collection."
   },
   {
-    "id": "nyhist-tour-gallery-tour-you-should-be-dancing1",
+    "id": "docent-led-gallery-tour-you-should-be-dancing2027-01-13t15-0",
     "name": "Docent-led Gallery Tour: You Should Be Dancing",
     "dateISO": "2027-01-13T15:00:00",
     "time": "3:00 PM",
     "venue": "The New York Historical",
     "neighborhood": "Upper West Side",
-    "price": "Free with admission",
+    "price": "See event page",
     "url": "https://www.nyhistory.org/programs/gallery-tour-you-should-be-dancing1?date=2027-01-13",
     "category": "tours_experiences",
     "source": "The New York Historical",
     "via": [
       "The New York Historical"
     ],
-    "why": "Docent-led walk through the galleries on the theme 'You Should Be Dancing'."
+    "why": "Docent-led gallery tour."
   },
   {
-    "id": "momi-eyes-wide-shut-2026-12-26",
-    "name": "Eyes Wide Shut (35mm)",
-    "dateISO": "2026-12-26T19:00:00",
-    "time": "",
-    "venue": "Museum of the Moving Image",
-    "neighborhood": "Astoria",
-    "price": "",
-    "url": "https://movingimage.org/event/eyes-wide-shut-2026/2026-12-26/",
-    "category": "film_screenings",
-    "source": "Museum of the Moving Image",
+    "id": "hollywood-s-bombshell-duo-marilyn-monroe-jean-louis2027-01-1",
+    "name": "Hollywood's Bombshell Duo: Marilyn Monroe & Jean Louis",
+    "dateISO": "2027-01-12T18:00:00",
+    "time": "6:00 PM",
+    "venue": "The New York Historical",
+    "neighborhood": "Upper West Side",
+    "price": "See event page",
+    "url": "https://www.nyhistory.org/programs/hollywoods-bombshell-duo-marilyn-monroe--jean-louis?date=2027-01-12",
+    "category": "talks_lectures",
+    "source": "The New York Historical",
     "via": [
-      "Museum of the Moving Image"
+      "The New York Historical"
     ],
-    "why": "35mm screening of Kubrick's final film as part of the Kubrick retrospective."
+    "why": "Deep dive into designer Jean Louis and his relationship with Marilyn Monroe, incl. the 1962 \"Happy Birthday\" dress."
   },
   {
-    "id": "momi-80s-getaway-2026-12-29",
-    "name": "'80s Getaway Marathon",
-    "dateISO": "2026-12-29T10:00:00",
-    "time": "",
-    "venue": "Museum of the Moving Image",
-    "neighborhood": "Astoria",
-    "price": "Marathon pass",
-    "url": "https://movingimage.org/series/80s-getaway-marathon/",
-    "category": "film_screenings",
-    "source": "Museum of the Moving Image",
+    "id": "all-the-presidents-wars-25-years-of-america-s-war-on-terror2",
+    "name": "All the Presidents' Wars: 25 Years of America's War on Terror",
+    "dateISO": "2027-01-12T18:30:00",
+    "time": "6:30 PM",
+    "venue": "The New York Historical",
+    "neighborhood": "Upper West Side",
+    "price": "See event page",
+    "url": "https://www.nyhistory.org/programs/all-the-presidents-wars-25-years-of-americas-war-on-terror?date=2027-01-12",
+    "category": "talks_lectures",
+    "source": "The New York Historical",
     "via": [
-      "Museum of the Moving Image"
+      "The New York Historical"
     ],
-    "why": "All-day marathon of six 1980s classics: The Great Muppet Caper, Clue, Ferris Bueller's Day Off, Say Anything…, Stand by Me and Risky Business."
+    "why": "Peter Bergen and David Rubenstein on how counterterrorism strategy has evolved since 9/11 (Ravenel Curry III Lecture; hybrid)."
   },
   {
-    "id": "momi-cozy-consoles",
-    "name": "Cozy Classic Consoles",
-    "dateISO": "2026-12-23T12:00:00",
+    "id": "january-6-five-years-later2027-01-14t18-30-00",
+    "name": "January 6: Five Years Later",
+    "dateISO": "2027-01-14T18:30:00",
+    "time": "6:30 PM",
+    "venue": "The New York Historical",
+    "neighborhood": "Upper West Side",
+    "price": "See event page",
+    "url": "https://www.nyhistory.org/programs/january-6-five-years-later?date=2027-01-14",
+    "category": "talks_lectures",
+    "source": "The New York Historical",
+    "via": [
+      "The New York Historical"
+    ],
+    "why": "Richard Pildes, Jack Rakove and Sonia Mittal on January 6 prosecutions and constitutional reckoning (hybrid)."
+  },
+  {
+    "id": "the-trump-economy-in-charts-with-steven-rattner2027-01-20t18",
+    "name": "The Trump Economy in Charts with Steven Rattner",
+    "dateISO": "2027-01-20T18:30:00",
+    "time": "6:30 PM",
+    "venue": "The New York Historical",
+    "neighborhood": "Upper West Side",
+    "price": "See event page",
+    "url": "https://www.nyhistory.org/programs/the-trump-economy-in-charts-with-steven-rattner?date=2027-01-20",
+    "category": "talks_lectures",
+    "source": "The New York Historical",
+    "via": [
+      "The New York Historical"
+    ],
+    "why": "Steven Rattner examines economic decisions and their effects (hybrid)."
+  },
+  {
+    "id": "the-princess-bride-40th-anniversary2027-01-14t20-00-00",
+    "name": "The Princess Bride: 40th Anniversary",
+    "dateISO": "2027-01-14T20:00:00",
     "time": "",
-    "venue": "Museum of the Moving Image",
-    "neighborhood": "Astoria",
-    "price": "Free",
-    "url": "https://movingimage.org/event/cozy-classic-consoles/",
+    "venue": "Rooftop Cinema Club Midtown",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://rooftopcinemaclub.com/us/new-york/midtown/screenings/the-princess-bride-27232",
+    "category": "film_screenings",
+    "source": "Rooftop Cinema Club",
+    "via": [
+      "Rooftop Cinema Club"
+    ],
+    "why": "Rooftop screening of the 1987 classic (extra date added)."
+  },
+  {
+    "id": "steel-magnolias-happy-birthday-dolly2027-01-20t20-00-00",
+    "name": "Steel Magnolias + Happy Birthday Dolly",
+    "dateISO": "2027-01-20T20:00:00",
+    "time": "",
+    "venue": "Rooftop Cinema Club Midtown",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://rooftopcinemaclub.com/us/new-york/midtown/screenings/steel-magnolias-26672",
+    "category": "film_screenings",
+    "source": "Rooftop Cinema Club",
+    "via": [
+      "Rooftop Cinema Club"
+    ],
+    "why": "Rooftop screening for Dolly Parton's birthday."
+  },
+  {
+    "id": "the-twilight-saga-eclipse2027-01-22t20-00-00",
+    "name": "The Twilight Saga: Eclipse",
+    "dateISO": "2027-01-22T20:00:00",
+    "time": "",
+    "venue": "Rooftop Cinema Club Midtown",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://rooftopcinemaclub.com/us/new-york/midtown/screenings/the-twilight-saga-eclipse-26673",
+    "category": "film_screenings",
+    "source": "Rooftop Cinema Club",
+    "via": [
+      "Rooftop Cinema Club"
+    ],
+    "why": "Rooftop screening."
+  },
+  {
+    "id": "northern-exposure-mini-marathon2027-01-28t20-00-00",
+    "name": "Northern Exposure Mini Marathon",
+    "dateISO": "2027-01-28T20:00:00",
+    "time": "",
+    "venue": "Rooftop Cinema Club Midtown",
+    "neighborhood": "Midtown",
+    "price": "See event page",
+    "url": "https://rooftopcinemaclub.com/us/new-york/midtown/screenings/northern-exposure-26674",
+    "category": "film_screenings",
+    "source": "Rooftop Cinema Club",
+    "via": [
+      "Rooftop Cinema Club"
+    ],
+    "why": "Back-to-back episodes of Northern Exposure."
+  },
+  {
+    "id": "lightscape-at-brooklyn-botanic-garden-new-year-s-edition-202",
+    "name": "Lightscape at Brooklyn Botanic Garden (New Year's edition)",
+    "dateISO": "2026-12-30T17:00:00",
+    "time": "Evening",
+    "venue": "Brooklyn Botanic Garden",
+    "neighborhood": "Prospect Heights",
+    "price": "Ticketed",
+    "url": "https://www.bbg.org/lightscape",
+    "category": "festivals_parties",
+    "source": "Brooklyn Botanic Garden",
+    "via": [
+      "Brooklyn Botanic Garden"
+    ],
+    "why": "Illuminated trail with a million lights, festive music and indoor Lightscape Bar; open Dec 31 and Jan 1, runs through Jan 3."
+  },
+  {
+    "id": "the-funny-thing-about-spiritual-life-meditation-truths2026-1",
+    "name": "The Funny Thing About Spiritual Life: Meditation Truths",
+    "dateISO": "2026-12-29T19:00:00",
+    "time": "Evening",
+    "venue": "Room 52",
+    "neighborhood": "Manhattan",
+    "price": "See event page",
+    "url": "https://www.thoughtgallery.org",
+    "category": "talks_lectures",
+    "source": "Room 52",
+    "via": [
+      "Thought Gallery"
+    ],
+    "why": "Meditation teacher Billy Rosenbeck on why meditation works in the middle of life's mess (The Wisdom Bar)."
+  },
+  {
+    "id": "how-the-art-market-sets-a-price2026-12-30t19-00-00",
+    "name": "How the Art Market Sets a Price",
+    "dateISO": "2026-12-30T19:00:00",
+    "time": "Evening",
+    "venue": "Solas",
+    "neighborhood": "East Village",
+    "price": "See event page",
+    "url": "https://www.thoughtgallery.org",
+    "category": "talks_lectures",
+    "source": "Solas",
+    "via": [
+      "Thought Gallery"
+    ],
+    "why": "Guess real artwork sale prices while learning what turns demand into numbers."
+  },
+  {
+    "id": "why-workplaces-fail-lectures-on-tap-2026-12-30t19-00-00",
+    "name": "Why Workplaces Fail (Lectures on Tap)",
+    "dateISO": "2026-12-30T19:00:00",
+    "time": "Evening",
+    "venue": "Caveat",
+    "neighborhood": "Lower East Side",
+    "price": "See event page",
+    "url": "https://www.thoughtgallery.org",
+    "category": "talks_lectures",
+    "source": "Caveat",
+    "via": [
+      "Thought Gallery"
+    ],
+    "why": "Organizational psychologist Jake Tuber on how company culture shapes how hard people work."
+  },
+  {
+    "id": "concert-for-peace2026-12-31t19-00-00",
+    "name": "Concert for Peace",
+    "dateISO": "2026-12-31T19:00:00",
+    "time": "Evening",
+    "venue": "Cathedral of St. John the Divine",
+    "neighborhood": "Morningside Heights",
+    "price": "See event page",
+    "url": "https://www.thoughtgallery.org",
+    "category": "music_nightlife",
+    "source": "Cathedral of St. John the Divine",
+    "via": [
+      "Thought Gallery"
+    ],
+    "why": "Annual concert since 1984 with David Briggs, Susanna Phillips, Paul Winter and Jason Robert Brown."
+  },
+  {
+    "id": "the-dead-1904-immersive-theater-through-jan-3-2026-12-30t19-",
+    "name": "The Dead, 1904 (immersive theater, through Jan 3)",
+    "dateISO": "2026-12-30T19:00:00",
+    "time": "Evening",
+    "venue": "American Irish Historical Society",
+    "neighborhood": "Upper East Side",
+    "price": "See event page",
+    "url": "https://www.thoughtgallery.org",
     "category": "miscellaneous",
-    "source": "Museum of the Moving Image",
+    "source": "American Irish Historical Society",
     "via": [
-      "Museum of the Moving Image"
+      "Thought Gallery"
     ],
-    "why": "Free playable showcase of rotating 80s and 90s video games on classic consoles. Runs through Jan 3."
+    "why": "Immersive Joyce adaptation at a Gilded Age mansion with Judy Kaye and Mary Beth Peil; runs through Jan 3."
   },
   {
-    "id": "momi-strange-bodies",
-    "name": "Strange Bodies: Puppetry and the Moving Image",
-    "dateISO": "2026-12-23T12:00:00",
-    "time": "",
-    "venue": "Museum of the Moving Image",
+    "id": "transit-trivia2027-01-29t18-00-00",
+    "name": "Transit Trivia",
+    "dateISO": "2027-01-29T18:00:00",
+    "time": "6:00 PM",
+    "venue": "Pig Beach BBQ",
     "neighborhood": "Astoria",
-    "price": "",
-    "url": "https://movingimage.org/event/strange-bodies/",
-    "category": "art_exhibitions",
-    "source": "Museum of the Moving Image",
+    "price": "$25 ($20 members)",
+    "url": "https://www.nytransitmuseum.org/program/transit-trivia2027/",
+    "category": "miscellaneous",
+    "source": "New York Transit Museum",
     "via": [
-      "Museum of the Moving Image"
+      "New York Transit Museum"
     ],
-    "why": "Exhibition of puppets from hand puppets to stop-motion, including Jack and Sally from The Nightmare Before Christmas, with a rotating program of puppetry shorts."
+    "why": "Team trivia showdown on transit knowledge, teams of 2-6, 21+."
   },
   {
-    "id": "untapped-met-opera-backstage-2027-01-16",
-    "name": "Backstage Tour of the Met Opera",
-    "dateISO": "2027-01-16T10:30:00",
-    "time": "10:30 AM",
-    "venue": "Metropolitan Opera",
-    "neighborhood": "Lincoln Center",
-    "price": "",
-    "url": "https://www.untappedcities.com/r/8f24aade?m=e11bbaaa-b71a-405d-a1c7-6fd2e8b54758",
+    "id": "transit-walk-deep-dive-grand-central-s-tracks-and-trains2027",
+    "name": "Transit Walk: Deep Dive: Grand Central's Tracks and Trains",
+    "dateISO": "2027-01-17T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Grand Central Terminal",
+    "neighborhood": "Midtown",
+    "price": "$40 ($35 members)",
+    "url": "https://www.nytransitmuseum.org/program/grandcentral-1-17/",
     "category": "tours_experiences",
-    "source": "Untapped New York",
+    "source": "New York Transit Museum",
     "via": [
-      "Untapped New York"
+      "New York Transit Museum"
     ],
-    "why": "Behind-the-scenes tour of areas usually off-limits, including the armory, wig room and scenic carpentry shop. More dates available."
+    "why": "Walking tour of Grand Central's expansion through Grand Central Madison; also 2pm and Feb 20."
+  },
+  {
+    "id": "transit-walk-art-and-design-secrets-of-penn-station-and-moyn",
+    "name": "Transit Walk: Art and Design Secrets of Penn Station and Moynihan Train Hall",
+    "dateISO": "2027-01-22T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Penn Station",
+    "neighborhood": "Midtown",
+    "price": "$40 ($35 members)",
+    "url": "https://www.nytransitmuseum.org/program/penn-1-22/",
+    "category": "tours_experiences",
+    "source": "New York Transit Museum",
+    "via": [
+      "New York Transit Museum"
+    ],
+    "why": "Walking tour of Penn Station remnants and new public art; also 2pm."
+  },
+  {
+    "id": "transit-walk-in-service-with-christopher-payne-and-mta-arts-",
+    "name": "Transit Walk: In Service with Christopher Payne and MTA Arts & Design (Barclays to Bowling Green)",
+    "dateISO": "2027-01-23T11:00:00",
+    "time": "11:00 AM",
+    "venue": "Subway stations",
+    "neighborhood": "Manhattan/Brooklyn",
+    "price": "$40 ($35 members)",
+    "url": "https://www.nytransitmuseum.org/program/in-service-jan/",
+    "category": "art_exhibitions",
+    "source": "New York Transit Museum",
+    "via": [
+      "New York Transit Museum"
+    ],
+    "why": "Tour of Payne's MTA photographs with the artist and curator Maggie Murtha."
+  },
+  {
+    "id": "animating-masstransiscope-with-bill-brand2027-02-11t18-00-00",
+    "name": "Animating Masstransiscope with Bill Brand",
+    "dateISO": "2027-02-11T18:00:00",
+    "time": "6:00 PM",
+    "venue": "New York Transit Museum",
+    "neighborhood": "Downtown Brooklyn",
+    "price": "$25 ($20 members)",
+    "url": "https://www.nytransitmuseum.org/program/masstransiscope/",
+    "category": "workshops_classes",
+    "source": "New York Transit Museum",
+    "via": [
+      "New York Transit Museum"
+    ],
+    "why": "Artist Bill Brand on Masstransiscope plus hands-on animated flip book workshop."
+  },
+  {
+    "id": "lincoln-center-contemporary-dance-festival2027-01-06t19-00-0",
+    "name": "Lincoln Center Contemporary Dance Festival",
+    "dateISO": "2027-01-06T19:00:00",
+    "time": "Evening",
+    "venue": "Lincoln Center",
+    "neighborhood": "Lincoln Square",
+    "price": "Pay what you wish",
+    "url": "https://r.email2-newsletters.timeout.com/mk/cl/f/sh/8qyleR3u7gaKqnI80ZPwpOKmsgaUzRyT2Uj/joxBCyVQ9172",
+    "category": "music_nightlife",
+    "source": "Lincoln Center",
+    "via": [
+      "Time Out New York"
+    ],
+    "why": "NYC dance companies, Jan 6-20."
+  },
+  {
+    "id": "brazilian-jazz-sundays2027-01-03t18-30-00",
+    "name": "Brazilian Jazz Sundays",
+    "dateISO": "2027-01-03T18:30:00",
+    "time": "6:30 PM",
+    "venue": "Club Room",
+    "neighborhood": "SoHo",
+    "price": "See event page",
+    "url": "https://r.email-newsletters.timeout.com/mk/cl/f/sh/8qyleR3u7gaLMxsn9Kx9RunvT7Umr1vJ7vl/e37cBpnUCByk",
+    "category": "music_nightlife",
+    "source": "Club Room",
+    "via": [
+      "Time Out New York"
+    ],
+    "why": "Three sets of bossa nova with candlelight and cocktails every Sunday."
+  },
+  {
+    "id": "nye-roller-disco-at-xanadu-with-the-rapture2026-12-31t21-00-",
+    "name": "NYE Roller Disco at Xanadu with The Rapture",
+    "dateISO": "2026-12-31T21:00:00",
+    "time": "Evening",
+    "venue": "Xanadu",
+    "neighborhood": "",
+    "price": "Ticketed",
+    "url": "https://r.email-newsletters.timeout.com/mk/cl/f/sh/8qyleR3u7giuhtQHwRLbiC3lDX9pmljauOn/bslcKbDg5_-l",
+    "category": "festivals_parties",
+    "source": "Xanadu",
+    "via": [
+      "Time Out New York"
+    ],
+    "why": "NYE roller disco with The Rapture, a bathroom rave and champagne toast."
+  },
+  {
+    "id": "nye-party-on-the-dumbo-waterfront2026-12-31t21-00-00",
+    "name": "NYE Party on the Dumbo Waterfront",
+    "dateISO": "2026-12-31T21:00:00",
+    "time": "Evening",
+    "venue": "Time Out Market New York",
+    "neighborhood": "DUMBO",
+    "price": "Ticketed",
+    "url": "https://r.email2-newsletters.timeout.com/mk/cl/f/sh/8qyleR3u7gYD3P5a5pOF0MxbcRzJUAv4lkX/HwYRQYY_Cp8z",
+    "category": "festivals_parties",
+    "source": "Time Out Market",
+    "via": [
+      "Time Out New York"
+    ],
+    "why": "New Year's Eve parties across three floors."
+  },
+  {
+    "id": "documented-immigrant-new-york-12-neighborhoods-launch2027-01",
+    "name": "Documented: Immigrant New York–12 Neighborhoods Launch",
+    "dateISO": "2027-01-25T18:30:00",
+    "time": "6:30 PM",
+    "venue": "Tenement Museum",
+    "neighborhood": "Lower East Side",
+    "price": "See event page",
+    "url": "https://go.tenement.org/e/987572/-york-12-neighborhoods-launch-/grbb6b/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM",
+    "category": "talks_lectures",
+    "source": "Tenement Museum",
+    "via": [
+      "Tenement Museum"
+    ],
+    "why": "Documented editor Ethar El-Katatney, Nancy Foner, Annie Polland and Mazin Sidahmed launch a 12-month look at NYC immigrant neighborhoods."
+  },
+  {
+    "id": "immigration-today-with-caitlin-dickerson-and-muzaffar-chisht",
+    "name": "Immigration Today with Caitlin Dickerson and Muzaffar Chishti",
+    "dateISO": "2027-02-03T18:30:00",
+    "time": "6:30 PM",
+    "venue": "Tenement Museum",
+    "neighborhood": "Lower East Side",
+    "price": "See event page",
+    "url": "https://go.tenement.org/e/987572/ickerson-and-muzaffar-chishti-/grbb6m/1394175243/h/loIYYL94ZD9iE2-dEVaw2vJeU40Zn6H6IsepycJxvFM",
+    "category": "talks_lectures",
+    "source": "Tenement Museum",
+    "via": [
+      "Tenement Museum"
+    ],
+    "why": "Panel assessing the past year and next year of US immigration policy with Annie Polland."
+  },
+  {
+    "id": "needle-felted-landscapes2027-01-09t19-00-00",
+    "name": "Needle Felted Landscapes",
+    "dateISO": "2027-01-09T19:00:00",
+    "time": "",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "http://brooklynbrainery.com/courses/needle-felted-landscapes",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": [
+      "Brooklyn Brainery"
+    ],
+    "why": "Class listed as filling fast; check page for time."
+  },
+  {
+    "id": "vision-board-crafting-personal-tarot-readings2027-01-17t19-0",
+    "name": "Vision Board Crafting & Personal Tarot Readings",
+    "dateISO": "2027-01-17T19:00:00",
+    "time": "",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "http://brooklynbrainery.com/courses/vision-board-crafting-personal-tarot-readings",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": [
+      "Brooklyn Brainery"
+    ],
+    "why": "Class listed as filling fast; check page for time."
+  },
+  {
+    "id": "learn-to-juggle-or-get-better-2027-01-19t19-00-00",
+    "name": "Learn to Juggle (or Get Better)!",
+    "dateISO": "2027-01-19T19:00:00",
+    "time": "",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "http://brooklynbrainery.com/courses/learn-to-juggle-or-get-better",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": [
+      "Brooklyn Brainery"
+    ],
+    "why": "Class listed as filling fast; check page for time."
+  },
+  {
+    "id": "intro-to-taphophilia-how-to-become-an-nyc-cemetery-explorer2",
+    "name": "Intro to Taphophilia: How to Become an NYC Cemetery Explorer",
+    "dateISO": "2027-01-21T19:00:00",
+    "time": "",
+    "venue": "Brooklyn Brainery",
+    "neighborhood": "Brooklyn",
+    "price": "See event page",
+    "url": "http://brooklynbrainery.com/courses/intro-to-taphophilia-how-to-become-an-nyc-cemetery-explorer",
+    "category": "workshops_classes",
+    "source": "Brooklyn Brainery",
+    "via": [
+      "Brooklyn Brainery"
+    ],
+    "why": "Class listed as filling fast; check page for time."
+  },
+  {
+    "id": "world-oceans-week-kickoff-vip-reception-june-6-closes-with-s",
+    "name": "World Oceans Week (kickoff VIP reception June 6; closes with Saltwater Soirée June 11)",
+    "dateISO": "2027-06-06T18:00:00",
+    "time": "",
+    "venue": "The Explorers Club / Asia Society",
+    "neighborhood": "Upper East Side",
+    "price": "Ticketing TBA",
+    "url": "https://www.explorers.org",
+    "category": "festivals_parties",
+    "source": "The Explorers Club",
+    "via": [
+      "The Explorers Club"
+    ],
+    "why": "Week with Sylvia Earle and Project CETI's David Gruber, June 6-11, 2027."
   }
 ]

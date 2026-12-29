@@ -1,5 +1,45 @@
 {
-  "generated": "2026-12-22T22:07:36",
+  "generated": "2026-12-29T22:08:22",
   "verdictsApplied": 0,
-  "merges": []
+  "merges": [
+    {
+      "day": "2027-01-01",
+      "kept": "New Year's Day Super Hike",
+      "keptVia": [
+        "feed: NYC Parks"
+      ],
+      "dup": "New Year's Day Hike",
+      "dupVia": [
+        "feed: NYC Parks"
+      ],
+      "reason": "jaccard",
+      "score": 0.75
+    },
+    {
+      "day": "2027-01-02",
+      "kept": "Gather Around the Campfire: New Year's Reflections",
+      "keptVia": [
+        "feed: Fort Greene Park Conservancy"
+      ],
+      "dup": "Gather Around the Campfire: New Year's Reflections",
+      "dupVia": [
+        "feed: NYC Parks"
+      ],
+      "reason": "dice",
+      "score": 1
+    },
+    {
+      "day": "2026-12-29",
+      "kept": "The Funny Thing About Spiritual Life: Meditation Truths",
+      "keptVia": [
+        "Thought Gallery"
+      ],
+      "dup": "The Funny Thing About Spiritual Life: Meditation Truths l The Wisdom Bar",
+      "dupVia": [
+        "feed: The Wisdom Bar"
+      ],
+      "reason": "dice",
+      "score": 0.88
+    }
+  ]
 }

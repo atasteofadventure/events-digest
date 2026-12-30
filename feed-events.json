@@ -1,38 +1,6 @@
 {
-  "generated": "2026-12-23T01:32:13.563Z",
+  "generated": "2026-12-30T02:01:24.935Z",
   "events": [
-    {
-      "id": "feed-fort-greene-park-conservancy-2026-12-26-mulchfest",
-      "name": "Mulchfest",
-      "dateISO": "2026-12-26T06:00:00",
-      "time": "6:00 AM",
-      "venue": "Fort Greene Park Conservancy",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.fortgreenepark.org/calendar/mulchfest-2026-mzy7t",
-      "category": "miscellaneous",
-      "source": "Fort Greene Park Conservancy",
-      "via": [
-        "feed: Fort Greene Park Conservancy"
-      ],
-      "why": "Join NYC Parks in the holiday tradition of recycling your Christmas tree. We’ll chip your tree into wood chips to nourish trees and make NYC even greener. Drop off your tree at the Myrtle Ave and…"
-    },
-    {
-      "id": "feed-fort-greene-park-conservancy-2026-12-28-kids-week-fire-making",
-      "name": "Kids Week: Fire Making",
-      "dateISO": "2026-12-28T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Fort Greene Park Conservancy",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.fortgreenepark.org/calendar/urbanparkrangers122826",
-      "category": "miscellaneous",
-      "source": "Fort Greene Park Conservancy",
-      "via": [
-        "feed: Fort Greene Park Conservancy"
-      ],
-      "why": "Even when school's out, our parks are still the city's natural classroom! Bring your kids to parks throughout the city for Kids Week during Winter Recess. With programs led by our Urban Park Rangers…"
-    },
     {
       "id": "feed-fort-greene-park-conservancy-2027-01-02-gather-around-the-campfire-new-year-s-re",
       "name": "Gather Around the Campfire: New Year's Reflections",
@@ -194,10 +162,27 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-13-bowls-level-ii",
-      "name": "Bowls - Level II",
-      "dateISO": "2027-01-13T19:00:00",
+      "id": "feed-makeville-studio-2027-01-12-lathe-101",
+      "name": "Lathe 101",
+      "dateISO": "2027-01-12T19:00:00",
       "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-09-furniture-making-step-stool-jan",
+      "name": "Furniture Making: Step Stool JAN",
+      "dateISO": "2027-01-09T10:00:00",
+      "time": "10:00 AM",
       "venue": "Makeville Studio",
       "neighborhood": "",
       "price": "",
@@ -228,27 +213,10 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-05-women-furniture-making-table-bc",
-      "name": "Women+ Furniture Making: Table - BC",
-      "dateISO": "2027-01-05T19:00:00",
+      "id": "feed-makeville-studio-2027-01-13-bowls-level-ii",
+      "name": "Bowls - Level II",
+      "dateISO": "2027-01-13T19:00:00",
       "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-10-2-furniture-making-table-sc",
-      "name": "#2 Furniture Making: Table - SC",
-      "dateISO": "2027-01-10T10:00:00",
-      "time": "10:00 AM",
       "venue": "Makeville Studio",
       "neighborhood": "",
       "price": "",
@@ -296,9 +264,9 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-18-intro-to-hand-tools-mallet",
-      "name": "Intro to Hand Tools: Mallet",
-      "dateISO": "2027-01-18T19:00:00",
+      "id": "feed-makeville-studio-2027-01-07-1-furniture-making-table-kj",
+      "name": "#1 Furniture Making: Table - KJ",
+      "dateISO": "2027-01-07T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -313,94 +281,9 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-16-bowls-for-beginners",
-      "name": "Bowls for Beginners",
-      "dateISO": "2027-01-16T14:00:00",
-      "time": "2:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-18-simple-plywood-storage",
-      "name": "Simple Plywood Storage",
-      "dateISO": "2027-01-18T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-16-lathe-101-lg",
-      "name": "Lathe 101 - LG",
-      "dateISO": "2027-01-16T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-12-lathe-101",
-      "name": "Lathe 101",
-      "dateISO": "2027-01-12T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-09-furniture-making-step-stool-jan",
-      "name": "Furniture Making: Step Stool JAN",
-      "dateISO": "2027-01-09T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Makeville Studio",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.makeville.com/classes",
-      "urlIsFallback": true,
-      "category": "workshops_classes",
-      "source": "Makeville Studio",
-      "via": [
-        "feed: Makeville Studio"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-makeville-studio-2027-01-04-router-101-cutting-board",
-      "name": "Router 101 - Cutting Board",
-      "dateISO": "2027-01-04T19:00:00",
+      "id": "feed-makeville-studio-2027-01-06-carving-for-beginners",
+      "name": "Carving for Beginners",
+      "dateISO": "2027-01-06T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -418,6 +301,40 @@
       "id": "feed-makeville-studio-2027-01-10-plant-stand-workshop-bc",
       "name": "Plant Stand Workshop - BC",
       "dateISO": "2027-01-10T14:00:00",
+      "time": "2:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-10-2-furniture-making-table-sc",
+      "name": "#2 Furniture Making: Table - SC",
+      "dateISO": "2027-01-10T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-16-bowls-for-beginners",
+      "name": "Bowls for Beginners",
+      "dateISO": "2027-01-16T14:00:00",
       "time": "2:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -466,9 +383,9 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-11-bowls-for-beginners",
-      "name": "Bowls for Beginners",
-      "dateISO": "2027-01-11T19:00:00",
+      "id": "feed-makeville-studio-2027-01-04-router-101-cutting-board",
+      "name": "Router 101 - Cutting Board",
+      "dateISO": "2027-01-04T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -483,9 +400,26 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-06-carving-for-beginners",
-      "name": "Carving for Beginners",
-      "dateISO": "2027-01-06T19:00:00",
+      "id": "feed-makeville-studio-2027-01-18-intro-to-hand-tools-mallet",
+      "name": "Intro to Hand Tools: Mallet",
+      "dateISO": "2027-01-18T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-18-simple-plywood-storage",
+      "name": "Simple Plywood Storage",
+      "dateISO": "2027-01-18T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -517,9 +451,43 @@
       "why": ""
     },
     {
-      "id": "feed-makeville-studio-2027-01-07-1-furniture-making-table-kj",
-      "name": "#1 Furniture Making: Table - KJ",
-      "dateISO": "2027-01-07T19:00:00",
+      "id": "feed-makeville-studio-2027-01-16-lathe-101-lg",
+      "name": "Lathe 101 - LG",
+      "dateISO": "2027-01-16T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-05-women-furniture-making-table-bc",
+      "name": "Women+ Furniture Making: Table - BC",
+      "dateISO": "2027-01-05T19:00:00",
+      "time": "7:00 PM",
+      "venue": "Makeville Studio",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://www.makeville.com/classes",
+      "urlIsFallback": true,
+      "category": "workshops_classes",
+      "source": "Makeville Studio",
+      "via": [
+        "feed: Makeville Studio"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-makeville-studio-2027-01-11-bowls-for-beginners",
+      "name": "Bowls for Beginners",
+      "dateISO": "2027-01-11T19:00:00",
       "time": "7:00 PM",
       "venue": "Makeville Studio",
       "neighborhood": "",
@@ -614,38 +582,20 @@
       "why": ""
     },
     {
-      "id": "feed-club-free-time-2026-12-23-quiet-reading-meet-up",
-      "name": "Quiet Reading Meet Up",
-      "dateISO": "2026-12-23T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
+      "id": "feed-gotham-center-2027-03-30-gastrodiplomacy-the-rise-of-chinese-food",
+      "name": "Gastrodiplomacy: The Rise of Chinese Food in NYC after the Exclusion Act",
+      "dateISO": "2027-03-30T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Gotham Center",
       "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2026-12-23/event/771556",
+      "price": "",
+      "url": "https://www.gothamcenter.org/upcoming-events/gastrodiplomacy-the-rise-of-chinese-food-in-nyc-after-the-exclusion-act",
       "category": "talks_lectures",
-      "source": "Club Free Time",
+      "source": "Gotham Center",
       "via": [
-        "feed: Club Free Time"
+        "feed: Gotham Center"
       ],
-      "why": "Bring a book or check one out of the library to read to yourself for one hour. After that, spend an hour socializing with those around you!",
-      "literary": true
-    },
-    {
-      "id": "feed-club-free-time-2026-12-29-mystery-book-discussion-in-a-fifth-ave-m",
-      "name": "Mystery Book Discussion in a Fifth Ave Mansion",
-      "dateISO": "2026-12-29T18:00:00",
-      "time": "6:00 PM",
-      "venue": "New York City ( NYC )",
-      "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-club/2026-12-29/event/775087",
-      "category": "talks_lectures",
-      "source": "Club Free Time",
-      "via": [
-        "feed: Club Free Time"
-      ],
-      "why": "You are invited to discuss The Mistletoe Murder by PD James. To miss this would be a crime.About the book: Four previously uncollected stories from one of the great mystery writers of our time (two…",
-      "literary": true
+      "why": ""
     },
     {
       "id": "feed-club-free-time-2026-12-30-quiet-reading-meet-up",
@@ -661,7 +611,7 @@
       "via": [
         "feed: Club Free Time"
       ],
-      "why": "Bring a book or check one out of the library to read to yourself for one hour. After that, spend an hour socializing with those around you!",
+      "why": "",
       "literary": true
     },
     {
@@ -679,6 +629,23 @@
         "feed: Club Free Time"
       ],
       "why": "Museum experts, including curators, conservators, scientists, and scholars, lead a deep dive into a selection of exhibition objects in the galleries. Hear new insights and untold stories from museum…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-06-quiet-reading-meet-up",
+      "name": "Quiet Reading Meet Up",
+      "dateISO": "2027-01-06T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-06/event/776692",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "",
+      "literary": true
     },
     {
       "id": "feed-club-free-time-2027-01-07-peabody-award-winner-shares-his-latest-n",
@@ -746,6 +713,38 @@
       "why": "Dive into the fascinating world of sperm whales with acclaimed marine scientist, author, and photographer Gaelin Rosenwaks. Through her striking photography and video, this presentation introduces…"
     },
     {
+      "id": "feed-club-free-time-2027-01-09-panel-conversation-on-the-trends-develop",
+      "name": "Panel Conversation on the Trends & Developments in Physical Theater",
+      "dateISO": "2027-01-09T17:00:00",
+      "time": "5:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-09/event/777085",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "A roundtable discussion about the state of physical theater in 2026 and where it's headed in 2027. What are the trends, developments, and predictions for the year ahead? This panel will kick off the…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-12-theatre-makers-discuss-breaking-down-the",
+      "name": "Theatre-Makers Discuss Breaking Down the Fourth Wall",
+      "dateISO": "2027-01-12T15:15:00",
+      "time": "3:15 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-12/event/777091",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "LubDub Theatre Co. convenes a gathering of adventurous artists whose practices unsettle the relationship between performer and audience. Moving between immersive worlds, participatory rituals, and…"
+    },
+    {
       "id": "feed-club-free-time-2027-01-12-keeping-up-with-your-2027-new-year-s-res",
       "name": "Keeping Up with Your 2027 New Year's Resolutions",
       "dateISO": "2027-01-12T19:00:00",
@@ -760,6 +759,23 @@
         "feed: Club Free Time"
       ],
       "why": "Marketing executive turned author Jobert E. Abueva will go over the origin story of The Janus Plan, provide an overview of the six steps, and walk you through a quick exercise in walking this new…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-13-quiet-reading-meet-up",
+      "name": "Quiet Reading Meet Up",
+      "dateISO": "2027-01-13T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-13/event/776698",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "",
       "literary": true
     },
     {
@@ -781,7 +797,7 @@
     },
     {
       "id": "feed-club-free-time-2027-01-13-award-winning-playwright-celebrates-his-",
-      "name": "Award-WInning Playwright Celebrates His Debut Novel",
+      "name": "Award-Winning Playwright Celebrates His Debut Novel",
       "dateISO": "2027-01-13T19:00:00",
       "time": "7:00 PM",
       "venue": "New York City ( NYC )",
@@ -795,6 +811,22 @@
       ],
       "why": "Jon Robin Baitz shares his new book, Yes/Maybe/Never with Frank Rich. About the book: At the center of Yes/Maybe/Never is Timmy, a gifted, unstable young man living alone in a cabin near the Canadian…",
       "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-14-theater-artists-share-insights-on-their-",
+      "name": "Theater Artists Share Insights on Their Creative Processes",
+      "dateISO": "2027-01-14T17:00:00",
+      "time": "5:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-14/event/777094",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "When inspiration strikes, where do you begin? How do you structure your creation process? What resources do you call upon, and how do you manage the various demands of industry? A diverse panel of…"
     },
     {
       "id": "feed-club-free-time-2027-01-14-new-yorker-featured-writer-shares-her-li",
@@ -844,6 +876,22 @@
         "feed: Club Free Time"
       ],
       "why": ""
+    },
+    {
+      "id": "feed-club-free-time-2027-01-15-theater-artists-discuss-puppetry-in-the-",
+      "name": "Theater Artists Discuss Puppetry in the Field",
+      "dateISO": "2027-01-15T17:00:00",
+      "time": "5:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-15/event/777097",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Physical theatre centers the human body. Puppet theatre brings to life inanimate objects. Why are training and performance techniques for both theatre forms so aligned and similar? This event…"
     },
     {
       "id": "feed-club-free-time-2027-01-15-prize-winning-photographer-discusses-her",
@@ -896,6 +944,54 @@
       "why": "An informal, group-directed discussion of death with no agenda, objectives or themes. The purpose of Death Cafe is \"to increase awareness of death with a view to helping people make the most of their…"
     },
     {
+      "id": "feed-club-free-time-2027-01-17-theatre-artists-discuss-how-the-body-is-",
+      "name": "Theatre Artists Discuss How the Body is Depicted in Performance Practices",
+      "dateISO": "2027-01-17T12:00:00",
+      "time": "12:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-17/event/777115",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Physical theater centers the body, thereby inherently calling upon the body's geographical and cultural context. How do migration, language, cultural displacement, and belonging shape embodied…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-17-cutting-edge-artists-share-their-ideas-p",
+      "name": "Cutting-Edge Artists Share Their Ideas & Projects",
+      "dateISO": "2027-01-17T13:30:00",
+      "time": "1:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-17/event/777001",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "A short series of curated panels presented in collaboration with the Center for International Theatre Development (CITD). Cutting-edge artists share projects still in development or ready to tour…"
+    },
+    {
+      "id": "feed-club-free-time-2027-01-17-theatre-creatives-discuss-the-world-of-i",
+      "name": "Theatre Creatives Discuss the World of Immersive Performance",
+      "dateISO": "2027-01-17T15:30:00",
+      "time": "3:30 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-discussion/2027-01-17/event/777004",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "This conversation explores how artists and institutions are using immersive technologies to expand the possibilities of live performance. Featuring director and interactive artist Peter Flaherty…"
+    },
+    {
       "id": "feed-club-free-time-2027-01-19-national-book-award-winning-poet-s-work-",
       "name": "National Book Award-Winning Poet's Work: Reading & Analyzing Frank O'Hara",
       "dateISO": "2027-01-19T14:30:00",
@@ -945,8 +1041,25 @@
       "why": "A conversation with Roxane Gay, Mariame Kaba, and Keeanga-Yamahtta Taylor. In this conversation, they will try to imagine a justice that can restore rather than ravage. Roxane Gay is the author of…"
     },
     {
+      "id": "feed-club-free-time-2027-01-19-book-launch-delulu-behavior-therapy-sign",
+      "name": "Book Launch: Delulu Behavior Therapy (+ Signing)",
+      "dateISO": "2027-01-19T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-19/event/776734",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Isabel Timerman celebrates her new book, Delulu Behavior Therapy. She will be in conversation with Jeffrey Fulvimari, followed by a signing.About the book: A how-to guide for everything a girl needs…",
+      "literary": true
+    },
+    {
       "id": "feed-club-free-time-2027-01-19-comic-artist-shares-her-new-comic-cookbo",
-      "name": "Comic Artist SHares Her New Comic Cookbook: Let’s Make Sichuan!",
+      "name": "Comic Artist Shares Her New Comic Cookbook: Let's Make Sichuan!",
       "dateISO": "2027-01-19T18:00:00",
       "time": "6:00 PM",
       "venue": "New York City ( NYC )",
@@ -958,12 +1071,28 @@
       "via": [
         "feed: Club Free Time"
       ],
-      "why": "Linda Yi in conversation with Kaitlin Leung. Comic artist, home cook, and Panda Cub Diner founder Linda Yi introduces readers to Sichuan cuisine through comics in Let’s Make Sichuan!: A Comic Book…",
+      "why": "Linda Yi in conversation with Kaitlin Leung. Comic artist, home cook, and Panda Cub Diner founder Linda Yi introduces readers to Sichuan cuisine through comics in Let's Make Sichuan!: A Comic Book…",
       "literary": true
     },
     {
+      "id": "feed-club-free-time-2027-01-19-harper-s-art-director-discusses-her-care",
+      "name": "Harper's Art Director Discusses Her Career",
+      "dateISO": "2027-01-19T19:00:00",
+      "time": "7:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-talk/2027-01-19/event/776755",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "A talk by Kathryn Humphries. Humphries is the art director of Harper’s Magazine, where she directs the interior art and design of the magazine. At Harper’s, she collaborates with photographers…"
+    },
+    {
       "id": "feed-club-free-time-2027-01-20-pushcart-prize-winning-poet-shares-her-n",
-      "name": "Pushcart Prize-Winning Poet SHares Her New Collection",
+      "name": "Pushcart Prize-Winning Poet Shares Her New Collection",
       "dateISO": "2027-01-20T18:00:00",
       "time": "6:00 PM",
       "venue": "New York City ( NYC )",
@@ -976,6 +1105,23 @@
         "feed: Club Free Time"
       ],
       "why": "Celebrating the publication of A Fire in Her Brain with poet Jennifer Franklin, who will be in conversation with author Idra Novey, a novelist, poet, and translator.About the Book: A profound and…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-20-quiet-reading-meet-up",
+      "name": "Quiet Reading Meet Up",
+      "dateISO": "2027-01-20T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-20/event/776704",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "",
       "literary": true
     },
     {
@@ -1095,7 +1241,7 @@
     },
     {
       "id": "feed-club-free-time-2027-01-26-award-winning-novelist-shares-her-new-st",
-      "name": "Award-Winning Novelist SHares Her New Story Collection, Ox Ghost Snake Demon",
+      "name": "Award-Winning Novelist Shares Her New Story Collection, Ox Ghost Snake Demon",
       "dateISO": "2027-01-26T19:00:00",
       "time": "7:00 PM",
       "venue": "New York City ( NYC )",
@@ -1108,6 +1254,23 @@
         "feed: Club Free Time"
       ],
       "why": "Jade Song in Conversation with Alice Evelyn Yang. About the Book: A provocative and surreal collection of twelve short stories, each inspired by a Chinese zodiac animal.",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-27-new-yorker-featured-author-shares-his-ne",
+      "name": "New Yorker-Featured Author Shares His New Book, Life Before Dolphins",
+      "dateISO": "2027-01-27T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-27/event/777319",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "Kirmen Uribe discusses his new novel with Pulitzer Prize-winning author Hisham Matar. About the book: A moving novel that blends truth and fiction to probe increasingly urgent questions of migration…",
       "literary": true
     },
     {
@@ -1125,6 +1288,23 @@
         "feed: Club Free Time"
       ],
       "why": "An evening celebrating the publication of Morton Kaish: The Light Beyond (Abbeville Press), the first monograph devoted to this artist’s life and work, with a conversation featuring author David…",
+      "literary": true
+    },
+    {
+      "id": "feed-club-free-time-2027-01-27-quiet-reading-meet-up",
+      "name": "Quiet Reading Meet Up",
+      "dateISO": "2027-01-27T18:00:00",
+      "time": "6:00 PM",
+      "venue": "New York City ( NYC )",
+      "neighborhood": "",
+      "price": "Free",
+      "url": "https://www.clubfreetime.com/new-york-city-nyc/free-book-discussion/2027-01-27/event/776707",
+      "category": "talks_lectures",
+      "source": "Club Free Time",
+      "via": [
+        "feed: Club Free Time"
+      ],
+      "why": "",
       "literary": true
     },
     {
@@ -1176,454 +1356,6 @@
       "why": "How did Andy Warhol transform the instant, seemingly disposable Polaroid snapshot into something timeless? This event features a conversation with collector and curator Jim Hedges IV, exploring the…"
     },
     {
-      "id": "feed-nyc-parks-2026-12-23-line-dance-fitness",
-      "name": "Line Dance Fitness",
-      "dateISO": "2026-12-23T08:00:00",
-      "time": "8:00 AM",
-      "venue": "Golden Age Classroom B (in Brownsville Playground)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=12f7c37f-945e-4ac3-91f1-e404c53bb5ac&occurrenceDate=20261223",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-23-44th-annual-wreath-interpretations-at-th",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "dateISO": "2026-12-23T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Arsenal (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/23/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-23-a-christmas-carol-at-the-merchant-s-hous",
-      "name": "A Christmas Carol at the Merchant's House",
-      "dateISO": "2026-12-23T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Merchant's House Museum",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://ci.ovationtix.com/35240/production/1288280",
-      "category": "miscellaneous",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-24-44th-annual-wreath-interpretations-at-th",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "dateISO": "2026-12-24T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Arsenal (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/24/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-24-a-christmas-carol-at-the-merchant-s-hous",
-      "name": "A Christmas Carol at the Merchant's House",
-      "dateISO": "2026-12-24T16:00:00",
-      "time": "4:00 PM",
-      "venue": "Merchant's House Museum",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://ci.ovationtix.com/35240/production/1288280",
-      "category": "miscellaneous",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-24-christmas-caroling",
-      "name": "Christmas Caroling",
-      "dateISO": "2026-12-24T17:00:00",
-      "time": "5:00 PM",
-      "venue": "Garibaldi Plaza (in Washington Square Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/24/christmas-caroling",
-      "category": "miscellaneous",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Spend Christmas Eve singing classic carols in the park with the Washington Square Association."
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-25-44th-annual-wreath-interpretations-at-th",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "dateISO": "2026-12-25T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Arsenal (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/25/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-25-old-stone-house-open-hours",
-      "name": "Old Stone House: Open Hours",
-      "dateISO": "2026-12-25T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Old Stone House (in Washington Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/25/old-stone-house-open-hours",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-line-dance-fitness",
-      "name": "Line Dance Fitness",
-      "dateISO": "2026-12-26T07:00:00",
-      "time": "7:00 AM",
-      "venue": "Golden Age Classroom B (in Brownsville Playground)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=4cc4430e-a0fd-4e58-adf9-e602a8408d16&occurrenceDate=20261226",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-no-excuses-circuit-training",
-      "name": "No Excuses Circuit Training",
-      "dateISO": "2026-12-26T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Dance Room (in St. John's Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=55ae0fb4-518e-4fba-b1d1-43b8aa9c0eeb&occurrenceDate=20261226",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "A high-energy beginner-friendly workout that combines strength and endurance exercises performed in timed stations with minimal rest. Participants rotate through movements targeting different muscle…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-zumba",
-      "name": "Zumba",
-      "dateISO": "2026-12-26T10:00:00",
-      "time": "10:00 AM",
-      "venue": "Gymnasium (in St. John's Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=886428a5-f895-4fae-af54-b92260ca121d&occurrenceDate=20261226",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Zumba is a fusion of Latin, International and popular music dance themes creating a dynamic, exciting, effective fitness system! The routines feature aerobic, fitness interval training with a…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-old-stone-house-open-hours",
-      "name": "Old Stone House: Open Hours",
-      "dateISO": "2026-12-26T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Old Stone House (in Washington Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/26/old-stone-house-open-hours",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-birds-of-a-feather-count-together-a-fami",
-      "name": "Birds of a Feather, Count Together! A Family Winter Bird Count",
-      "dateISO": "2026-12-26T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Audubon Center at the Boathouse (in Prospect Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.eventbrite.com/e/birds-of-a-feather-count-together-a-family-winter-bird-count-tickets-2005057245195?aff=oddtdtcreator",
-      "category": "tours_experiences",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Who’s hiding among the bare branches? Who’s splashing in the icy waters? And whose calls can you hear on a chilly winter day? Bundle up and join Prospect Park Alliance for a fun, free birdwatching…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-chair-yoga",
-      "name": "Chair Yoga",
-      "dateISO": "2026-12-26T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Ballroom (in John J Carty Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=b7346f56-a4dc-4c02-8468-978e11891ebc&occurrenceDate=20261226",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Connect with yourself in Chair Yoga, a class to be enjoyed by all- but designed for those who prefer to be seated. Experience a fun and light-hearted class that provides a seated flow. The goal is to…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-outdoor-skills-animal-tracking",
-      "name": "Outdoor Skills: Animal Tracking",
-      "dateISO": "2026-12-26T13:00:00",
-      "time": "1:00 PM",
-      "venue": "Audubon Center at the Boathouse (in Prospect Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/26/outdoor-skills-animal-tracking",
-      "category": "tours_experiences",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Join the Urban Park Rangers for a guided hike focused on beginner wildlife tracking and species identification. Discover how to spot and interpret the subtle clues animals leave behind — from tracks…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-26-astronomy-the-winter-sky",
-      "name": "Astronomy: The Winter Sky",
-      "dateISO": "2026-12-26T17:00:00",
-      "time": "5:00 PM",
-      "venue": "West 218th Street and Indian Road (in Inwood Hill Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/26/astronomy-the-winter-sky",
-      "category": "miscellaneous",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Winter is a prime season for stargazing. The cold air clears the night sky of clouds and creates ideal conditions for seeing the stars, planets, and other celestial highlights."
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-27-strength-cardio-circuit-training",
-      "name": "Strength & Cardio Circuit Training",
-      "dateISO": "2026-12-27T09:30:00",
-      "time": "9:30 AM",
-      "venue": "Dance Room (in St. John's Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=8989a499-4c44-4d93-82d0-923adb48e6e0&occurrenceDate=20261227",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "This circuit training class combines bodyweight resistance training and conditioning to provide you with a dynamic full body workout. Whether you are a beginneror looking for a challenge; this class…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-27-old-stone-house-open-hours",
-      "name": "Old Stone House: Open Hours",
-      "dateISO": "2026-12-27T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Old Stone House (in Washington Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/27/old-stone-house-open-hours",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-27-birds-of-a-feather-count-together-a-fami",
-      "name": "Birds of a Feather, Count Together! A Family Winter Bird Count",
-      "dateISO": "2026-12-27T12:00:00",
-      "time": "12:00 PM",
-      "venue": "Audubon Center at the Boathouse (in Prospect Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://www.eventbrite.com/e/birds-of-a-feather-count-together-a-family-winter-bird-count-tickets-2005057245195?aff=oddtdtcreator",
-      "category": "tours_experiences",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Who’s hiding among the bare branches? Who’s splashing in the icy waters? And whose calls can you hear on a chilly winter day? Bundle up and join Prospect Park Alliance for a fun, free birdwatching…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-27-central-park-benches-highlights-hike",
-      "name": "Central Park Benches Highlights Hike",
-      "dateISO": "2026-12-27T13:00:00",
-      "time": "1:00 PM",
-      "venue": "West 72nd and Central Park West (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/27/central-park-benches-highlights-hike",
-      "category": "tours_experiences",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Central Park is said to feature 10,000 park benches. Join the Rangers as we discuss park design through an often overlooked but always appreciated feature - the park bench. This great symbol of…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-27-seasonal-plants-of-the-holiday-season",
-      "name": "Seasonal Plants of the Holiday Season",
-      "dateISO": "2026-12-27T13:00:00",
-      "time": "1:00 PM",
-      "venue": "Salt Marsh Nature Center (in Marine Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/27/seasonal-plants-of-the-holiday-season",
-      "category": "tours_experiences",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Join the Urban Park Rangers to explore the iconic plants that shape winter holiday traditions. From holly to mistletoe and beyond, learn about the life cycles, symbolism, and natural history behind…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-28-44th-annual-wreath-interpretations-at-th",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "dateISO": "2026-12-28T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Arsenal (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/28/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-28-bodyweight-interval-training",
-      "name": "Bodyweight Interval Training",
-      "dateISO": "2026-12-28T18:00:00",
-      "time": "6:00 PM",
-      "venue": "Multi-Use Room C (in McCarren Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3be52eac-1bd7-48ed-b185-3408187b973b&occurrenceDate=20261228",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": "Bodyweight Interval Training is an energetic yet low impact exercise class that will get your muscles moving! This mix of cardio and bodyweight strength exercises is a great way to get a full body…"
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-29-total-body-fitness",
-      "name": "Total Body Fitness",
-      "dateISO": "2026-12-29T08:00:00",
-      "time": "8:00 AM",
-      "venue": "Gymnasium (in St. John's Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20261229",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-29-44th-annual-wreath-interpretations-at-th",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "dateISO": "2026-12-29T09:00:00",
-      "time": "9:00 AM",
-      "venue": "Arsenal (in Central Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/29/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
-      "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-29-knit-crochet-and-chat",
-      "name": "Knit, Crochet and Chat",
-      "dateISO": "2026-12-29T10:30:00",
-      "time": "10:30 AM",
-      "venue": "Rotunda (in J. Hood Wright Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/29/knit-crochet-and-chat",
-      "category": "workshops_classes",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-29-hatha-flow",
-      "name": "Hatha Flow",
-      "dateISO": "2026-12-29T18:00:00",
-      "time": "6:00 PM",
-      "venue": "Dance Room (in St. John's Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=da516c0c-3f11-4af8-bc89-00c250763a03&occurrenceDate=20261229",
-      "category": "sports_fitness",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-29-a-christmas-carol-at-the-merchant-s-hous",
-      "name": "A Christmas Carol at the Merchant's House",
-      "dateISO": "2026-12-29T19:00:00",
-      "time": "7:00 PM",
-      "venue": "Merchant's House Museum",
-      "neighborhood": "",
-      "price": "",
-      "url": "https://ci.ovationtix.com/35240/production/1288280",
-      "category": "miscellaneous",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
       "id": "feed-nyc-parks-2026-12-30-line-dance-fitness",
       "name": "Line Dance Fitness",
       "dateISO": "2026-12-30T08:00:00",
@@ -1649,22 +1381,6 @@
       "price": "",
       "url": "http://www.nycgovparks.org/events/2026/12/30/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-30-knit-crochet-and-chat",
-      "name": "Knit, Crochet and Chat",
-      "dateISO": "2026-12-30T10:30:00",
-      "time": "10:30 AM",
-      "venue": "Rotunda (in J. Hood Wright Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/30/knit-crochet-and-chat",
-      "category": "workshops_classes",
       "source": "NYC Parks",
       "via": [
         "feed: NYC Parks"
@@ -1736,6 +1452,22 @@
       "why": ""
     },
     {
+      "id": "feed-nyc-parks-2026-12-31-total-body-fitness",
+      "name": "Total Body Fitness",
+      "dateISO": "2026-12-31T08:00:00",
+      "time": "8:00 AM",
+      "venue": "Gymnasium (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20261231",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
       "id": "feed-nyc-parks-2026-12-31-44th-annual-wreath-interpretations-at-th",
       "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
       "dateISO": "2026-12-31T09:00:00",
@@ -1745,22 +1477,6 @@
       "price": "",
       "url": "http://www.nycgovparks.org/events/2026/12/31/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "category": "art_exhibitions",
-      "source": "NYC Parks",
-      "via": [
-        "feed: NYC Parks"
-      ],
-      "why": ""
-    },
-    {
-      "id": "feed-nyc-parks-2026-12-31-knit-crochet-and-chat",
-      "name": "Knit, Crochet and Chat",
-      "dateISO": "2026-12-31T10:30:00",
-      "time": "10:30 AM",
-      "venue": "Rotunda (in J. Hood Wright Park)",
-      "neighborhood": "",
-      "price": "",
-      "url": "http://www.nycgovparks.org/events/2026/12/31/knit-crochet-and-chat",
-      "category": "workshops_classes",
       "source": "NYC Parks",
       "via": [
         "feed: NYC Parks"
@@ -2168,9 +1884,425 @@
       "why": ""
     },
     {
-      "id": "feed-nyc-resistor-2026-12-24-public-craft-night-mondays-and-thursdays",
+      "id": "feed-nyc-parks-2027-01-05-themed-ice-skating-nights-at-roebling-ri",
+      "name": "Themed Ice Skating Nights at Roebling Rink",
+      "dateISO": "2027-01-05T19:30:00",
+      "time": "7:30 PM",
+      "venue": "Roebling Rink at Brooklyn Bridge Park (in Brooklyn Bridge Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/05/themed-ice-skating-nights-at-roebling-rink",
+      "category": "miscellaneous",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "On Tuesday evenings in January, join for themed ice skating nights at Roebling Rink at Brooklyn Bridge Park ! During the 7:30-9:00pm sessions each Tuesday, enjoy curated playlists and costumes or…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-06-line-dance-fitness",
+      "name": "Line Dance Fitness",
+      "dateISO": "2027-01-06T08:00:00",
+      "time": "8:00 AM",
+      "venue": "Golden Age Classroom B (in Brownsville Playground)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=12f7c37f-945e-4ac3-91f1-e404c53bb5ac&occurrenceDate=20270106",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-06-44th-annual-wreath-interpretations-at-th",
+      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
+      "dateISO": "2027-01-06T09:00:00",
+      "time": "9:00 AM",
+      "venue": "Arsenal (in Central Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/06/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
+      "category": "art_exhibitions",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-06-knit-crochet-and-chat",
+      "name": "Knit, Crochet and Chat",
+      "dateISO": "2027-01-06T10:30:00",
+      "time": "10:30 AM",
+      "venue": "Rotunda (in J. Hood Wright Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/06/knit-crochet-and-chat",
+      "category": "workshops_classes",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-06-spotlight-tour-horticulture",
+      "name": "Spotlight tour: Horticulture",
+      "dateISO": "2027-01-06T10:30:00",
+      "time": "10:30 AM",
+      "venue": "The High Line",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://eventbrite.com/cc/high-line-spotlight-tour-4864577/",
+      "category": "tours_experiences",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Join us for an immersive 90-minute garden-focused tour led by knowledgeable High Line docent Barbara Rohdie. Discover the winter and spring magic of the High Line’s unique landscape, where…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-06-nature-book-club",
+      "name": "Nature Book Club",
+      "dateISO": "2027-01-06T17:00:00",
+      "time": "5:00 PM",
+      "venue": "West 218th Street and Indian Road (in Inwood Hill Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/06/nature-book-club",
+      "category": "tours_experiences",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Join the Urban Park Rangers for a monthly discussion of a nature-themed book. This month's book will be Is a River Alive? by Robert Macfarlane. Please have the book read before the meeting…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-07-total-body-fitness",
+      "name": "Total Body Fitness",
+      "dateISO": "2027-01-07T08:00:00",
+      "time": "8:00 AM",
+      "venue": "Gymnasium (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20270107",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-07-44th-annual-wreath-interpretations-at-th",
+      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
+      "dateISO": "2027-01-07T09:00:00",
+      "time": "9:00 AM",
+      "venue": "Arsenal (in Central Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/07/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
+      "category": "art_exhibitions",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-07-knit-crochet-and-chat",
+      "name": "Knit, Crochet and Chat",
+      "dateISO": "2027-01-07T10:30:00",
+      "time": "10:30 AM",
+      "venue": "Rotunda (in J. Hood Wright Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/07/knit-crochet-and-chat",
+      "category": "workshops_classes",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-07-brooklyn-bridge-park-x-sofar-sounds-janu",
+      "name": "Brooklyn Bridge Park x Sofar Sounds: January Concerts at Roebling Rink",
+      "dateISO": "2027-01-07T19:30:00",
+      "time": "7:30 PM",
+      "venue": "Roebling Rink at Brooklyn Bridge Park (in Brooklyn Bridge Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://eventvesta.com/events/178008/t/tickets",
+      "category": "miscellaneous",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "This January, Brooklyn Bridge Park x Sofar Sounds partner again to bring pop-up concerts to Roebling Rink at Brooklyn Bridge Park! Join on Thursday evenings, January 7–January 28, 2027, during the…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-08-line-dance-fitness",
+      "name": "Line Dance Fitness",
+      "dateISO": "2027-01-08T08:00:00",
+      "time": "8:00 AM",
+      "venue": "Golden Age Classroom B (in Brownsville Playground)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=12f7c37f-945e-4ac3-91f1-e404c53bb5ac&occurrenceDate=20270108",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-08-knit-crochet-and-chat",
+      "name": "Knit, Crochet and Chat",
+      "dateISO": "2027-01-08T10:30:00",
+      "time": "10:30 AM",
+      "venue": "Rotunda (in J. Hood Wright Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/08/knit-crochet-and-chat",
+      "category": "workshops_classes",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-08-old-stone-house-open-hours",
+      "name": "Old Stone House: Open Hours",
+      "dateISO": "2027-01-08T12:00:00",
+      "time": "12:00 PM",
+      "venue": "Old Stone House (in Washington Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/08/old-stone-house-open-hours",
+      "category": "art_exhibitions",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-line-dance-fitness",
+      "name": "Line Dance Fitness",
+      "dateISO": "2027-01-09T07:00:00",
+      "time": "7:00 AM",
+      "venue": "Golden Age Classroom B (in Brownsville Playground)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=4cc4430e-a0fd-4e58-adf9-e602a8408d16&occurrenceDate=20270109",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-no-excuses-circuit-training",
+      "name": "No Excuses Circuit Training",
+      "dateISO": "2027-01-09T09:00:00",
+      "time": "9:00 AM",
+      "venue": "Dance Room (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=bc34c795-6c2f-45f3-8ff9-d77f202000f7&occurrenceDate=20270109",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "A high-energy beginner-friendly workout that combines strength and endurance exercises performed in timed stations with minimal rest. Participants rotate through movements targeting different muscle…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-zumba",
+      "name": "Zumba",
+      "dateISO": "2027-01-09T10:00:00",
+      "time": "10:00 AM",
+      "venue": "Gymnasium (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=886428a5-f895-4fae-af54-b92260ca121d&occurrenceDate=20270109",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Zumba is a fusion of Latin, International and popular music dance themes creating a dynamic, exciting, effective fitness system! The routines feature aerobic, fitness interval training with a…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-old-stone-house-open-hours",
+      "name": "Old Stone House: Open Hours",
+      "dateISO": "2027-01-09T12:00:00",
+      "time": "12:00 PM",
+      "venue": "Old Stone House (in Washington Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/09/old-stone-house-open-hours",
+      "category": "art_exhibitions",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-canceled-chair-yoga",
+      "name": "CANCELED: Chair Yoga",
+      "dateISO": "2027-01-09T12:00:00",
+      "time": "12:00 PM",
+      "venue": "Ballroom (in John J Carty Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=b7346f56-a4dc-4c02-8468-978e11891ebc&occurrenceDate=20270109",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Connect with yourself in Chair Yoga, a class to be enjoyed by all- but designed for those who prefer to be seated. Experience a fun and light-hearted class that provides a seated flow. The goal is to…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-09-historic-new-york-the-highbridge-water-t",
+      "name": "Historic New York: The Highbridge Water Tower",
+      "dateISO": "2027-01-09T13:00:00",
+      "time": "1:00 PM",
+      "venue": "West 174 Street and Amsterdam Avenue (in Highbridge Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/09/historic-new-york-the-highbridge-water-tower",
+      "category": "tours_experiences",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Join the Urban Park Rangers on a tour inside the iconic Highbridge Water Tower to learn about the history of New York City's water supply and enjoy the panoramic views from the top of the 200-foot…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-10-strength-cardio-circuit-training",
+      "name": "Strength & Cardio Circuit Training",
+      "dateISO": "2027-01-10T09:30:00",
+      "time": "9:30 AM",
+      "venue": "Dance Room (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=8989a499-4c44-4d93-82d0-923adb48e6e0&occurrenceDate=20270110",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "This circuit training class combines bodyweight resistance training and conditioning to provide you with a dynamic full body workout. Whether you are a beginneror looking for a challenge; this class…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-10-old-stone-house-open-hours",
+      "name": "Old Stone House: Open Hours",
+      "dateISO": "2027-01-10T12:00:00",
+      "time": "12:00 PM",
+      "venue": "Old Stone House (in Washington Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/10/old-stone-house-open-hours",
+      "category": "art_exhibitions",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-11-bodyweight-interval-training",
+      "name": "Bodyweight Interval Training",
+      "dateISO": "2027-01-11T18:00:00",
+      "time": "6:00 PM",
+      "venue": "Multi-Use Room C (in McCarren Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3be52eac-1bd7-48ed-b185-3408187b973b&occurrenceDate=20270111",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "Bodyweight Interval Training is an energetic yet low impact exercise class that will get your muscles moving! This mix of cardio and bodyweight strength exercises is a great way to get a full body…"
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-12-total-body-fitness",
+      "name": "Total Body Fitness",
+      "dateISO": "2027-01-12T08:00:00",
+      "time": "8:00 AM",
+      "venue": "Gymnasium (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20270112",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-12-knit-crochet-and-chat",
+      "name": "Knit, Crochet and Chat",
+      "dateISO": "2027-01-12T10:30:00",
+      "time": "10:30 AM",
+      "venue": "Rotunda (in J. Hood Wright Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/12/knit-crochet-and-chat",
+      "category": "workshops_classes",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-12-hatha-flow",
+      "name": "Hatha Flow",
+      "dateISO": "2027-01-12T18:00:00",
+      "time": "6:00 PM",
+      "venue": "Dance Room (in St. John's Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=33527738-ffa7-4a3c-8339-c6b8faa2de17&occurrenceDate=20270112",
+      "category": "sports_fitness",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-nyc-parks-2027-01-12-themed-ice-skating-nights-at-roebling-ri",
+      "name": "Themed Ice Skating Nights at Roebling Rink",
+      "dateISO": "2027-01-12T19:30:00",
+      "time": "7:30 PM",
+      "venue": "Roebling Rink at Brooklyn Bridge Park (in Brooklyn Bridge Park)",
+      "neighborhood": "",
+      "price": "",
+      "url": "http://www.nycgovparks.org/events/2027/01/12/themed-ice-skating-nights-at-roebling-rink",
+      "category": "miscellaneous",
+      "source": "NYC Parks",
+      "via": [
+        "feed: NYC Parks"
+      ],
+      "why": "On Tuesday evenings in January, join for themed ice skating nights at Roebling Rink at Brooklyn Bridge Park ! During the 7:30-9:00pm sessions each Tuesday, enjoy curated playlists and costumes or…"
+    },
+    {
+      "id": "feed-nyc-resistor-2026-12-31-public-craft-night-mondays-and-thursdays",
       "name": "Public Craft Night Mondays and Thursdays!",
-      "dateISO": "2026-12-24T18:30:00",
+      "dateISO": "2026-12-31T18:30:00",
       "time": "6:30 PM",
       "venue": "NYC Resistor",
       "neighborhood": "",
@@ -2248,20 +2380,20 @@
       "why": "Start creating beautiful interactive, and immersive generative media by learning the underlying logic and workflows of the program."
     },
     {
-      "id": "feed-nyc-resistor-2027-01-10-switching-to-linux",
-      "name": "Switching to Linux",
-      "dateISO": "2027-01-10T12:00:00",
-      "time": "12:00 PM",
+      "id": "feed-nyc-resistor-2027-01-09-simple-pneumatics-an-intro-to-air-powere",
+      "name": "Simple Pneumatics: An intro to air-powered projects with Arduino",
+      "dateISO": "2027-01-09T13:00:00",
+      "time": "1:00 PM",
       "venue": "NYC Resistor",
       "neighborhood": "",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/switching-to-linux-tickets-2007569786273",
+      "price": "$150",
+      "url": "https://www.eventbrite.com/e/simple-pneumatics-an-intro-to-air-powered-projects-with-arduino-tickets-2007770782458",
       "category": "workshops_classes",
       "source": "NYC Resistor",
       "via": [
         "feed: NYC Resistor"
       ],
-      "why": "This event offers hands-on and personalized knowledge for beginners who are interested in switching to Linux."
+      "why": "Learn the basics of programming pumps and valves to control positive pressure, vacuum & ambient air."
     },
     {
       "id": "feed-nyc-resistor-2027-01-10-make-along-make-a-pinhole-polaroid-camer",
@@ -2326,22 +2458,6 @@
         "feed: NYC Resistor"
       ],
       "why": "Come hang at a uniquely attentive and supportive open mic, where we share our collective attention to all forms of artistic expression"
-    },
-    {
-      "id": "feed-nyc-resistor-2027-01-17-learn-to-use-a-laser-cutter-to-cut-and-e",
-      "name": "Learn to Use a Laser Cutter to Cut and Etch Your Own Designs",
-      "dateISO": "2027-01-17T13:00:00",
-      "time": "1:00 PM",
-      "venue": "NYC Resistor",
-      "neighborhood": "",
-      "price": "$85",
-      "url": "https://www.eventbrite.com/e/learn-to-use-a-laser-cutter-to-cut-and-etch-your-own-designs-tickets-2006847701498",
-      "category": "workshops_classes",
-      "source": "NYC Resistor",
-      "via": [
-        "feed: NYC Resistor"
-      ],
-      "why": "Harness the power of an Epilog 60 Watt Laser! In this class you'll learn everything you need."
     },
     {
       "id": "feed-greenlight-bookstore-2027-01-05-fantasy-book-group",
@@ -2504,14 +2620,14 @@
       "why": "Our Black Lit group meets monthly to amplify the works of past and present Black voices of all genres!"
     },
     {
-      "id": "feed-greenlight-bookstore-2027-01-26-book-launch-hanna-kozlowska",
-      "name": "Book Launch: Hanna Kozlowska",
+      "id": "feed-greenlight-bookstore-2027-01-26-book-launch-hanna-kozlowska-with-alyssa-",
+      "name": "Book Launch: Hanna Kozlowska with Alyssa Shelasky",
       "dateISO": "2027-01-26T19:30:00",
       "time": "7:30 PM",
       "venue": "Greenlight Bookstore in Fort Greene",
       "neighborhood": "",
       "price": "Free",
-      "url": "https://www.eventbrite.com/e/book-launch-hanna-kozlowska-tickets-2004977870784",
+      "url": "https://www.eventbrite.com/e/book-launch-hanna-kozlowska-with-alyssa-shelasky-tickets-2004977870784",
       "category": "talks_lectures",
       "source": "Greenlight Bookstore",
       "via": [
@@ -2520,14 +2636,14 @@
       "why": "Hannah Kozlowska launches a riveting read for anyone who’s ever received a “u up?” text and wondered how dating got to this point..."
     },
     {
-      "id": "feed-lectures-on-tap-2026-12-28-lectures-on-tap-the-evolutionary-psychol",
-      "name": "Lectures on Tap-\"The Evolutionary Psychology of Beauty & Attraction\"",
-      "dateISO": "2026-12-28T18:30:00",
+      "id": "feed-lectures-on-tap-2026-12-30-lectures-on-tap-organizational-psycholog",
+      "name": "Lectures on Tap-\"Organizational Psychologist Explains: Why Workplaces Fail\"",
+      "dateISO": "2026-12-30T18:30:00",
       "time": "6:30 PM",
-      "venue": "West Village, Manhattan",
+      "venue": "Lower East Side, Manhattan",
       "neighborhood": "",
       "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-evolutionary-psychology-of-beauty-attraction-tickets-2004692022805",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-organizational-psychologist-explains-why-workplaces-fail-tickets-2004718069712",
       "category": "talks_lectures",
       "source": "Lectures on Tap",
       "via": [
@@ -2536,14 +2652,30 @@
       "why": ""
     },
     {
-      "id": "feed-lectures-on-tap-2026-12-29-lectures-on-tap-dark-medical-history-the",
-      "name": "Lectures on Tap-\"Dark Medical History: The Pseudoscience of Reading Skulls\"",
-      "dateISO": "2026-12-29T18:30:00",
+      "id": "feed-lectures-on-tap-2027-01-28-lectures-on-tap-the-neuroscience-of-visu",
+      "name": "Lectures on Tap - \"The Neuroscience of Visual Perception\"",
+      "dateISO": "2027-01-28T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Lower East Side, Manhattan",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-neuroscience-of-visual-perception-tickets-2006136789140",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-07-lectures-on-tap-sports-betting-regulatio",
+      "name": "Lectures on Tap - \"Sports Betting: Regulation, Risks, and Responsibility\"",
+      "dateISO": "2027-01-07T18:30:00",
       "time": "6:30 PM",
       "venue": "Midtown Manhattan",
       "neighborhood": "",
       "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-dark-medical-history-the-pseudoscience-of-reading-skulls-tickets-2004692161219",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-sports-betting-regulation-risks-and-responsibility-tickets-2006417717404",
       "category": "talks_lectures",
       "source": "Lectures on Tap",
       "via": [
@@ -2552,14 +2684,30 @@
       "why": ""
     },
     {
-      "id": "feed-lectures-on-tap-2026-12-28-lectures-on-tap-the-history-of-disney",
-      "name": "Lectures on Tap - \"The History of Disney\"",
-      "dateISO": "2026-12-28T18:30:00",
+      "id": "feed-lectures-on-tap-2027-01-04-lectures-on-tap-gaslighting-101-how-to-s",
+      "name": "Lectures on Tap-\"Gaslighting 101: How to Spot it Before You Lose Your Mind\"",
+      "dateISO": "2027-01-04T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Carroll Gardens, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-gaslighting-101-how-to-spot-it-before-you-lose-your-mind-tickets-2006729569161",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-07-lectures-on-tap-radiation-the-risks-and-",
+      "name": "Lectures on Tap- \"Radiation: The Risks and Rewards of a Double-Edged Sword\"",
+      "dateISO": "2027-01-07T18:30:00",
       "time": "6:30 PM",
       "venue": "Williamsburg, Brooklyn",
       "neighborhood": "",
       "price": "$41.32",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-history-of-disney-tickets-2004727823887",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-radiation-the-risks-and-rewards-of-a-double-edged-sword-tickets-2006730136859",
       "category": "talks_lectures",
       "source": "Lectures on Tap",
       "via": [
@@ -2568,20 +2716,132 @@
       "why": ""
     },
     {
-      "id": "feed-the-wisdom-bar-2026-12-29-the-funny-thing-about-spiritual-life-med",
-      "name": "The Funny Thing About Spiritual Life: Meditation Truths l The Wisdom Bar",
-      "dateISO": "2026-12-29T18:30:00",
+      "id": "feed-lectures-on-tap-2027-01-12-lectures-on-tap-the-bone-wars-the-rivalr",
+      "name": "Lectures on Tap - \"The Bone Wars: The Rivalry That Shaped Paleontology\"",
+      "dateISO": "2027-01-12T18:30:00",
       "time": "6:30 PM",
-      "venue": "Room 52, Manhattan",
+      "venue": "Williamsburg, Brooklyn",
       "neighborhood": "",
-      "price": "$19.38-36.97",
-      "url": "https://www.eventbrite.com/e/the-funny-thing-about-spiritual-life-meditation-truths-l-the-wisdom-bar-tickets-2004024820184",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-bone-wars-the-rivalry-that-shaped-paleontology-tickets-2006731047583",
       "category": "talks_lectures",
-      "source": "The Wisdom Bar",
+      "source": "Lectures on Tap",
       "via": [
-        "feed: The Wisdom Bar"
+        "feed: Lectures on Tap"
       ],
-      "why": "The Funny Thing About Spiritual Life: Magic and Misadventures in Meditation. Expert-led lectures in bars and creative spaces across NYC."
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-14-lectures-on-tap-why-guns-don-t-make-us-s",
+      "name": "Lectures on Tap - \"Why Guns Don’t Make Us Safer (And What Does)\"",
+      "dateISO": "2027-01-14T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Williamsburg, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-why-guns-dont-make-us-safer-and-what-does-tickets-2006732040553",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-20-lectures-on-tap-how-we-discover-distant-",
+      "name": "Lectures on Tap - \"How We Discover Distant Worlds\"",
+      "dateISO": "2027-01-20T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Prospect Park South, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-how-we-discover-distant-worlds-tickets-2006732177964",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-26-lectures-on-tap-awakened-consciousness-e",
+      "name": "Lectures on Tap - \"Awakened Consciousness: Early Paleolithic Art Explored\"",
+      "dateISO": "2027-01-26T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Williamsburg, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-awakened-consciousness-early-paleolithic-art-explored-tickets-2006733131817",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-27-lectures-on-tap-the-dsm-how-mental-disor",
+      "name": "Lectures on Tap - \"The DSM: How Mental Disorders Get Defined\"",
+      "dateISO": "2027-01-27T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Williamsburg, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-dsm-how-mental-disorders-get-defined-tickets-2006733848962",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-28-lectures-on-tap-how-to-overcome-fear-acc",
+      "name": "Lectures on Tap - \"How to Overcome Fear (According to Data)\"",
+      "dateISO": "2027-01-28T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Prospect Park South, Brooklyn",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-how-to-overcome-fear-according-to-data-tickets-2006734029502",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-13-lectures-on-tap-opera-what-you-wanted-to",
+      "name": "Lectures on Tap-\"Opera: What You Wanted To Know But Were Too Afraid To Ask\"",
+      "dateISO": "2027-01-13T18:30:00",
+      "time": "6:30 PM",
+      "venue": "NoHo, Manhattan",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-opera-what-you-wanted-to-know-but-were-too-afraid-to-ask-tickets-2006926198284",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
+    },
+    {
+      "id": "feed-lectures-on-tap-2027-01-29-lectures-on-tap-did-ancient-egypt-invent",
+      "name": "Lectures on Tap - \"Did Ancient Egypt Invent Belief in One God?\"",
+      "dateISO": "2027-01-29T18:30:00",
+      "time": "6:30 PM",
+      "venue": "Flatiron District, Manhattan",
+      "neighborhood": "",
+      "price": "$41.32",
+      "url": "https://www.eventbrite.com/e/lectures-on-tap-did-ancient-egypt-invent-belief-in-one-god-tickets-2006928193251",
+      "category": "talks_lectures",
+      "source": "Lectures on Tap",
+      "via": [
+        "feed: Lectures on Tap"
+      ],
+      "why": ""
     },
     {
       "id": "feed-the-wisdom-bar-2027-01-04-1942-the-war-on-new-york-city-s-monument",
@@ -2726,22 +2986,6 @@
         "feed: The Wisdom Bar"
       ],
       "why": "The psychology, biology and physics of the working acts of the sideshow. Expert-led lectures in bars and creative spaces across NYC."
-    },
-    {
-      "id": "feed-the-wisdom-bar-2027-01-29-sheroes-of-nyc-the-untold-history-of-wom",
-      "name": "SHEroes of NYC: The Untold History of Women in New York l The Wisdom Bar",
-      "dateISO": "2027-01-29T18:30:00",
-      "time": "6:30 PM",
-      "venue": "Room 52, Manhattan",
-      "neighborhood": "",
-      "price": "$36.97",
-      "url": "https://www.eventbrite.com/e/sheroes-of-nyc-the-untold-history-of-women-in-new-york-l-the-wisdom-bar-tickets-2006103781413",
-      "category": "talks_lectures",
-      "source": "The Wisdom Bar",
-      "via": [
-        "feed: The Wisdom Bar"
-      ],
-      "why": "Women who pioneered major NYC projects and received very little--sometimes no credit. Expert-led lectures in NYC bars."
     },
     {
       "id": "feed-nerd-nite-nyc-2027-01-09-nerd-nite-nyc",
